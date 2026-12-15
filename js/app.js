@@ -1,0 +1,573 @@
+import * as store from './store.js';
+import { schedule, isDue, MASTERED, nextDueLabel } from './srs.js';
+import { C, AREAS, TIERS, loadContent, standLabel, lessonMinutes } from './content.js';
+import { renderCard } from './quiz.js';
+import { esc, shuffle, el, toast, relTime } from './util.js';
+
+const view = document.getElementById('view');
+let cleanupFns = [];
+const onLeave = fn => cleanupFns.push(fn);
+const S = () => store.get();
+
+// ---------------------------------------------------------------- Router
+const routes = {
+  heute: viewToday,
+  pfad: viewPath,
+  lektion: viewLesson,
+  wiederholen: viewReview,
+  smalltalk: viewSmalltalk,
+  begriffe: viewTermPractice,
+  schwach: viewWeakPractice,
+  news: viewNews,
+  profil: viewProfile,
+};
+
+function route() {
+  cleanupFns.splice(0).forEach(fn => fn());
+  document.body.classList.remove('in-session');
+  const [name, ...args] = (location.hash.replace(/^#\/?/, '') || 'heute').split('/');
+  const fn = routes[name] || viewToday;
+  document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('active', a.dataset.tab === name ||
+    (name === 'lektion' && a.dataset.tab === 'pfad') || (name === 'begriffe' && a.dataset.tab === 'smalltalk')));
+  view.innerHTML = '';
+  window.scrollTo(0, 0);
+  fn(...args.map(decodeURIComponent));
+}
+const go = hash => { if (location.hash === hash) route(); else location.hash = hash; };
+
+// ---------------------------------------------------------------- Helfer
+const knownCards = () => Object.entries(S().cards).filter(([id]) => C.cardById[id]);
+const dueCards = () => knownCards().filter(([, cs]) => isDue(cs)).map(([id]) => C.cardById[id]);
+const nextLesson = () => C.lessons.find(l => !S().lessons[l.id]);
+const lessonDone = l => !!S().lessons[l.id];
+const lessonMastery = l => {
+  const cards = l.cards || [];
+  if (!cards.length) return 0;
+  return cards.filter(c => (S().cards[c.id]?.s || 0) >= MASTERED).length / cards.length;
+};
+const areaChip = area => `<span class="chip ${area}">${esc(AREAS[area]?.short || area)}</span>`;
+
+function lessonRow(l, { next = false } = {}) {
+  const done = lessonDone(l);
+  const m = Math.round(lessonMastery(l) * 100);
+  const state = done ? (m >= 80 ? '⭐' : '✓') : next ? '▶' : '';
+  return `
+    <a class="card tap lesson-row ${l.area} ${done ? 'done' : ''} ${next ? 'next' : ''}" href="#/lektion/${encodeURIComponent(l.id)}">
+      <div class="row">
+        <div class="icon-bubble">${esc(l.icon || '⚽')}</div>
+        <div class="grow">
+          <div class="title">${esc(l.title)}</div>
+          <div class="small muted">${areaChip(l.area)} ${TIERS[l.tier]?.name || ''} · ${lessonMinutes(l)} Min.
+            ${done && m > 0 ? ` · ${m} % sitzen` : ''}${l.volatile ? ' · <span title="zeitabhängig">🕒</span>' : ''}</div>
+        </div>
+        <div class="state">${state}</div>
+      </div>
+    </a>`;
+}
+
+function ring(value, goal) {
+  const r = 36, c = 2 * Math.PI * r, p = Math.min(1, goal ? value / goal : 0);
+  return `<div class="ring">
+    <svg width="84" height="84" viewBox="0 0 84 84">
+      <circle cx="42" cy="42" r="${r}" fill="none" stroke="var(--surface-2)" stroke-width="9"/>
+      <circle cx="42" cy="42" r="${r}" fill="none" stroke="var(--brand)" stroke-width="9" stroke-linecap="round"
+        stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - p)}"/>
+    </svg>
+    <div class="lbl">${p >= 1 ? '✓' : `${value}`}<small>${p >= 1 ? 'geschafft' : `von ${goal}`}</small></div>
+  </div>`;
+}
+
+function allPhrases() {
+  return Object.entries(C.areas).flatMap(([area, d]) => (d.smalltalk?.phrases || []).map(p => ({ ...p, area })));
+}
+
+// ---------------------------------------------------------------- Heute
+function viewToday() {
+  const st = S();
+  const t = store.today();
+  const goal = st.settings.goal;
+  const due = dueCards();
+  const next = nextLesson();
+  const streak = store.streak();
+  const doneLessons = C.lessons.filter(lessonDone).length;
+  const phrases = allPhrases();
+  const tip = phrases.length ? phrases[[...store.dayKey()].reduce((n, ch) => n + ch.charCodeAt(0), 0) % phrases.length] : null;
+  const newTerms = C.termCards.filter(c => !st.cards[c.id]).length;
+
+  view.innerHTML = `
+    <h1>Hallo! 👋</h1>
+    <div class="card hero">
+      ${ring(t.n, goal)}
+      <div class="grow">
+        <div class="streak">${streak ? `🔥 ${streak} ${streak === 1 ? 'Tag' : 'Tage'} in Folge` : 'Starte deine Serie!'}</div>
+        <div class="small muted">Tagesziel: ${goal} Antworten (≈ 15 Min.)</div>
+        <div class="small muted">${doneLessons} von ${C.lessons.length} Lektionen erledigt</div>
+      </div>
+    </div>
+
+    ${due.length ? `
+      <a class="card tap cta-card" href="#/wiederholen">
+        <div class="row"><div class="icon-bubble">🔁</div>
+          <div class="grow"><b>Wiederholen</b><div class="small muted">${due.length} ${due.length === 1 ? 'Karte ist' : 'Karten sind'} fällig – zuerst erledigen</div></div>
+          <div>›</div></div>
+      </a>` : ''}
+
+    ${next ? `
+      <div class="section-title">Als Nächstes</div>
+      ${lessonRow(next, { next: true })}
+    ` : `<div class="card"><b>🏆 Alle Lektionen geschafft!</b><p class="small muted">Bleib mit den täglichen Wiederholungen dran, damit alles sitzt.</p></div>`}
+
+    ${newTerms && doneLessons >= 2 ? `
+      <a class="card tap" href="#/begriffe">
+        <div class="row"><div class="icon-bubble">🗣️</div>
+          <div class="grow"><b>Fan-Sprache üben</b><div class="small muted">${newTerms} neue Smalltalk-Begriffe</div></div><div>›</div></div>
+      </a>` : ''}
+
+    ${tip ? `
+      <div class="section-title">Smalltalk-Satz des Tages</div>
+      <div class="card tip">
+        <div class="small muted">${areaChip(tip.area)} ${esc(tip.situation)}</div>
+        <div class="say">${esc(tip.say)}</div>
+        ${tip.why ? `<div class="small muted">${esc(tip.why)}</div>` : ''}
+      </div>` : ''}
+  `;
+}
+
+// ---------------------------------------------------------------- Lernpfad
+let pathFilter = 'alle';
+function viewPath(filter) {
+  if (filter) pathFilter = filter;
+  const next = nextLesson();
+  const list = C.lessons.filter(l => pathFilter === 'alle' || l.area === pathFilter);
+  const filters = [['alle', 'Alle'], ...Object.values(AREAS).filter(a => C.areas[a.key]).map(a => [a.key, a.short])];
+  view.innerHTML = `
+    <h1>Lernpfad</h1>
+    <p class="muted small">Empfohlene Reihenfolge: erst alle „Muss“-Lektionen, dann „Sollte“, dann „Kann“. Du kannst aber jede Lektion jederzeit öffnen.</p>
+    <div class="segmented">${filters.map(([k, n]) => `<button data-f="${k}" class="${k === pathFilter ? 'active' : ''}">${esc(n)}</button>`).join('')}</div>
+    ${Object.values(TIERS).map(tier => {
+      const ls = list.filter(l => l.tier === tier.key);
+      if (!ls.length) return '';
+      const done = ls.filter(lessonDone).length;
+      return `
+        <div class="section-title tier-head"><span>${tier.name}</span><span>${done}/${ls.length}</span></div>
+        <p class="small muted" style="margin:-4px 4px 10px">${tier.hint}</p>
+        ${ls.map(l => lessonRow(l, { next: l === next })).join('')}`;
+    }).join('')}
+  `;
+  view.querySelectorAll('.segmented button').forEach(b => b.onclick = () => { pathFilter = b.dataset.f; viewPath(); });
+}
+
+// ---------------------------------------------------------------- Lektion
+function viewLesson(id) {
+  const l = C.lessonById[id];
+  if (!l) return go('#/pfad');
+  document.body.classList.add('in-session');
+  let i = 0;
+  const n = l.story.length;
+
+  const draw = () => {
+    const s = l.story[i];
+    const last = i === n - 1;
+    view.innerHTML = `
+      <div class="topbar">
+        <button class="close" aria-label="Schließen">✕</button>
+        <div class="bar ${l.area}"><span style="width:${((i + 1) / (n + 1)) * 100}%"></span></div>
+      </div>
+      <div class="card story-card ${l.area}">
+        <div class="story-head">
+          <div class="icon-bubble ${l.area}">${esc(l.icon || '⚽')}</div>
+          <div class="grow"><div class="small muted">${esc(l.title)}</div><h2 style="margin:0">${esc(s.h)}</h2></div>
+        </div>
+        ${l.volatile ? `<p><span class="chip stand">🕒 ${esc(standLabel(l.area))}</span></p>` : ''}
+        <div class="t">${esc(s.t).replace(/\n/g, '<br>')}</div>
+        ${last && l.sources?.length ? `<details class="sources" style="margin-top:auto;padding-top:16px"><summary>Quellen</summary>${
+          l.sources.map(u => `<div><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a></div>`).join('')}</details>` : ''}
+      </div>
+      <div class="dots">${l.story.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('')}</div>
+    `;
+    view.querySelector('.close').onclick = () => go('#/pfad');
+    setBar([
+      ...(i > 0 ? [{ label: 'Zurück', cls: 'secondary', onClick: () => { i--; draw(); } }] : []),
+      last
+        ? { label: `Quiz starten (${l.cards.length})`, onClick: startQuiz }
+        : { label: 'Weiter', onClick: () => { i++; draw(); } },
+    ]);
+  };
+
+  const startQuiz = () => runSession({
+    cards: shuffle(l.cards.map(c => C.cardById[c.id])),
+    area: l.area,
+    onFinish: res => {
+      const prev = S().lessons[l.id];
+      S().lessons[l.id] = { done: prev?.done || Date.now(), score: res.firstOk, total: res.total, last: Date.now() };
+      store.save();
+      const nl = nextLesson();
+      resultScreen(res, {
+        title: l.title,
+        buttons: [
+          ...(nl ? [{ label: 'Nächste Lektion', onClick: () => go(`#/lektion/${encodeURIComponent(nl.id)}`) }] : []),
+          { label: 'Zum Lernpfad', cls: 'secondary', onClick: () => go('#/pfad') },
+        ],
+      });
+    },
+  });
+
+  draw();
+}
+
+// Fester Button-Bereich unten (für Lektionen und Ergebnisse)
+function setBar(buttons) {
+  document.querySelector('.action-bar.page')?.remove();
+  const bar = el('<div class="action-bar page"><div class="inner"><div class="btn-row"></div></div></div>');
+  const row = bar.querySelector('.btn-row');
+  for (const b of buttons) {
+    const btn = el(`<button class="btn ${b.cls || ''}">${esc(b.label)}</button>`);
+    btn.onclick = b.onClick;
+    row.append(btn);
+  }
+  document.body.append(bar);
+  onLeave(() => bar.remove());
+}
+
+// ---------------------------------------------------------------- Abfrage-Sitzung
+function runSession({ cards, area, onFinish }) {
+  document.querySelector('.action-bar.page')?.remove();
+  document.body.classList.add('in-session');
+  const queue = [...cards];
+  const total = cards.length;
+  const first = new Map();
+  let solved = 0;
+  let cleanupCard = null;
+  onLeave(() => cleanupCard?.());
+
+  view.innerHTML = `
+    <div class="topbar">
+      <button class="close" aria-label="Abbrechen">✕</button>
+      <div class="bar ${area || ''}"><span style="width:0%"></span></div>
+    </div>
+    <div class="card qcard"></div>`;
+  const bar = view.querySelector('.bar > span');
+  const box = view.querySelector('.qcard');
+  view.querySelector('.close').onclick = () => {
+    if (confirm('Abbrechen? Deine bisherigen Antworten bleiben gespeichert.')) { cleanupCard?.(); go('#/heute'); }
+  };
+
+  const next = () => {
+    bar.style.width = `${(solved / total) * 100}%`;
+    if (!queue.length) {
+      const firstOk = [...first.values()].filter(Boolean).length;
+      return onFinish({ total, firstOk });
+    }
+    const card = queue.shift();
+    window.scrollTo(0, 0);
+    cleanupCard = renderCard(box, card, grade => {
+      const st = S();
+      st.cards[card.id] = schedule(st.cards[card.id], grade);
+      store.countAnswer(grade > 0);
+      if (!first.has(card.id)) first.set(card.id, grade > 0);
+      store.save();
+      if (grade === 0) queue.splice(Math.min(3, queue.length), 0, card); // falsche Karte kommt gleich nochmal
+      else solved++;
+      next();
+    });
+  };
+  next();
+}
+
+function resultScreen({ total, firstOk }, { title, buttons }) {
+  const pct = total ? Math.round((firstOk / total) * 100) : 100;
+  const emoji = pct >= 90 ? '🏆' : pct >= 70 ? '💪' : pct >= 50 ? '👍' : '📚';
+  const msg = pct >= 90 ? 'Hervorragend!' : pct >= 70 ? 'Stark!' : pct >= 50 ? 'Gut gemacht!' : 'Dranbleiben – die Wiederholung festigt das!';
+  view.innerHTML = `
+    <div class="result-big">${emoji}</div>
+    <h1 style="text-align:center">${msg}</h1>
+    ${title ? `<p class="muted" style="text-align:center">${esc(title)}</p>` : ''}
+    <div class="stat-grid">
+      <div class="stat"><b>${firstOk}/${total}</b><span>beim ersten Versuch richtig</span></div>
+      <div class="stat"><b>${store.today().n}</b><span>Antworten heute (Ziel ${S().settings.goal})</span></div>
+    </div>
+    <p class="small muted" style="margin-top:14px">Falsch beantwortete Karten kommen in 10 Minuten wieder, richtige morgen – danach in wachsenden Abständen (3, 7, 14 … Tage).</p>
+  `;
+  setBar(buttons);
+}
+
+// ---------------------------------------------------------------- Wiederholen
+function viewReview() {
+  const due = dueCards();
+  if (!due.length) {
+    const upcoming = knownCards().map(([, cs]) => cs.due).sort((a, b) => a - b)[0];
+    view.innerHTML = `
+      <h1>Wiederholen</h1>
+      <div class="card empty">✅ Nichts fällig.<br>
+        <span class="small">${upcoming ? `Nächste Wiederholung: ${nextDueLabel({ due: upcoming })}` : 'Schließe eine Lektion ab, dann landen ihre Karten hier.'}</span></div>
+      <a class="btn block" href="#/heute">Zurück</a>`;
+    return;
+  }
+  // Themen mischen (Interleaving), höchstens 40 Karten pro Runde
+  const cards = shuffle(due).slice(0, 40);
+  runSession({
+    cards,
+    onFinish: res => resultScreen(res, {
+      title: 'Wiederholung',
+      buttons: [
+        ...(dueCards().length ? [{ label: 'Weiter wiederholen', onClick: () => go('#/wiederholen') }] : []),
+        { label: 'Fertig', cls: dueCards().length ? 'secondary' : '', onClick: () => go('#/heute') },
+      ],
+    }),
+  });
+}
+
+// ---------------------------------------------------------------- Smalltalk
+let stFilter = 'alle';
+function viewSmalltalk() {
+  const areas = Object.keys(C.areas).filter(a => stFilter === 'alle' || a === stFilter);
+  const pick = key => areas.flatMap(a => (C.areas[a].smalltalk?.[key] || []).map(x => ({ ...x, area: a })));
+  const terms = pick('terms').sort((a, b) => a.term.localeCompare(b.term, 'de'));
+  const phrases = pick('phrases');
+  const donts = pick('donts');
+  const filters = [['alle', 'Alle'], ...Object.values(AREAS).filter(a => C.areas[a.key]).map(a => [a.key, a.short])];
+  const learned = C.termCards.filter(c => S().cards[c.id]).length;
+
+  view.innerHTML = `
+    <h1>Smalltalk</h1>
+    <p class="muted small">Fan-Sprache, Sätze für Gespräche und Fettnäpfchen, die du vermeiden solltest.</p>
+    <div class="segmented">${filters.map(([k, n]) => `<button data-f="${k}" class="${k === stFilter ? 'active' : ''}">${esc(n)}</button>`).join('')}</div>
+
+    <a class="card tap cta-card" href="#/begriffe/${stFilter}">
+      <div class="row"><div class="icon-bubble">🗣️</div>
+        <div class="grow"><b>Begriffe üben</b><div class="small muted">${learned} von ${C.termCards.length} Begriffen gelernt</div></div><div>›</div></div>
+    </a>
+
+    <div class="section-title">Begriffe (${terms.length})</div>
+    <div class="card">${terms.map(t => `
+      <details class="term"><summary><span>${esc(t.term)}</span></summary>
+        <div class="meaning">${areaChip(t.area)} ${esc(t.meaning)}</div>
+        ${t.example ? `<div class="small muted" style="margin-top:4px">„${esc(t.example)}“</div>` : ''}
+      </details>`).join('') || '<div class="empty">Noch keine Begriffe.</div>'}</div>
+
+    <div class="section-title">Sätze für Gespräche (${phrases.length})</div>
+    ${phrases.map(p => `
+      <div class="card">
+        <div class="small muted">${areaChip(p.area)} ${esc(p.situation)}</div>
+        <div class="say">${esc(p.say)}</div>
+        ${p.why ? `<div class="small muted">${esc(p.why)}</div>` : ''}
+      </div>`).join('')}
+
+    <div class="section-title">Lieber nicht … (${donts.length})</div>
+    ${donts.map(d => `
+      <div class="card">
+        <div>${areaChip(d.area)} <b>🚫 ${esc(d.dont)}</b></div>
+        <div class="small muted" style="margin-top:4px">${esc(d.why)}</div>
+      </div>`).join('')}
+  `;
+  view.querySelectorAll('.segmented button').forEach(b => b.onclick = () => { stFilter = b.dataset.f; viewSmalltalk(); });
+}
+
+function viewTermPractice(filter = 'alle') {
+  const pool = C.termCards.filter(c => filter === 'alle' || c.area === filter);
+  const st = S();
+  const fresh = shuffle(pool.filter(c => !st.cards[c.id]));
+  const due = shuffle(pool.filter(c => isDue(st.cards[c.id])));
+  const cards = [...due, ...fresh].slice(0, 8);
+  if (!cards.length) {
+    view.innerHTML = `<h1>Begriffe üben</h1><div class="card empty">✅ Alle Begriffe gelernt und nichts fällig.<br><span class="small">Sie kommen in der Wiederholung wieder.</span></div>
+      <a class="btn block" href="#/smalltalk">Zurück</a>`;
+    return;
+  }
+  runSession({
+    cards,
+    onFinish: res => resultScreen(res, {
+      title: 'Fan-Sprache',
+      buttons: [
+        { label: 'Noch eine Runde', onClick: () => go(`#/begriffe/${filter}`) },
+        { label: 'Fertig', cls: 'secondary', onClick: () => go('#/smalltalk') },
+      ],
+    }),
+  });
+}
+
+function weakCards() {
+  return knownCards().filter(([, cs]) => cs.ko > 0)
+    .sort((a, b) => (b[1].ko + b[1].lapses) - (a[1].ko + a[1].lapses) || a[1].s - b[1].s)
+    .map(([id, cs]) => ({ card: C.cardById[id], cs }));
+}
+
+function viewWeakPractice() {
+  const cards = weakCards().slice(0, 10).map(w => w.card);
+  if (!cards.length) return go('#/profil');
+  runSession({
+    cards: shuffle(cards),
+    onFinish: res => resultScreen(res, { title: 'Schwachstellen', buttons: [{ label: 'Fertig', onClick: () => go('#/profil') }] }),
+  });
+}
+
+// ---------------------------------------------------------------- News
+const NEWS_SOURCES = {
+  koeln: [
+    ['fc.de – offizielle Vereinsseite', 'https://fc.de'],
+    ['kicker – 1. FC Köln', 'https://www.kicker.de/1-fc-koeln/startseite'],
+    ['EXPRESS – 1. FC Köln', 'https://www.express.de/sport/1-fc-koeln'],
+    ['GEISSBLOG', 'https://geissblog.koeln'],
+  ],
+  bvb: [
+    ['bvb.de – offizielle Vereinsseite', 'https://www.bvb.de'],
+    ['kicker – Borussia Dortmund', 'https://www.kicker.de/borussia-dortmund/startseite'],
+    ['Ruhr Nachrichten – BVB', 'https://www.ruhrnachrichten.de/bvb/'],
+  ],
+  allgemein: [
+    ['Bundesliga-Tabelle', 'https://www.bundesliga.com/de/bundesliga/tabelle'],
+    ['kicker – Bundesliga', 'https://www.kicker.de/bundesliga/startseite'],
+    ['Sportschau – Fußball', 'https://www.sportschau.de/fussball'],
+    ['DFB', 'https://www.dfb.de'],
+  ],
+};
+let newsFilter = 'koeln';
+async function viewNews() {
+  const filters = Object.values(AREAS).map(a => [a.key, a.short]);
+  view.innerHTML = `
+    <h1>News</h1>
+    <p class="muted small">Aktuelle Schlagzeilen zum Lesen – sie werden nicht abgefragt. Das Gelernte bleibt auf dem geprüften Stand.</p>
+    <div class="segmented">${filters.map(([k, n]) => `<button data-f="${k}" class="${k === newsFilter ? 'active' : ''}">${esc(n)}</button>`).join('')}</div>
+    <div class="card news-list"><div class="empty">Lade Schlagzeilen …</div></div>
+    <div class="section-title">Direkt zu den Quellen</div>
+    <div class="card">${NEWS_SOURCES[newsFilter].map(([n, u]) =>
+      `<a class="news-item" href="${u}" target="_blank" rel="noopener"><div class="t">${esc(n)} ↗</div><div class="small muted">${esc(new URL(u).host)}</div></a>`).join('')}</div>
+  `;
+  view.querySelectorAll('.segmented button').forEach(b => b.onclick = () => { newsFilter = b.dataset.f; viewNews(); });
+
+  const box = view.querySelector('.news-list');
+  let data = null;
+  try {
+    const r = await fetch('news.json', { cache: 'no-store' });
+    if (r.ok) data = await r.json();
+  } catch { /* offline: Service Worker liefert ggf. die letzte Kopie */ }
+  if (!box.isConnected) return;
+  const items = data?.items?.[newsFilter] || [];
+  if (!items.length) {
+    box.innerHTML = `<div class="empty">Gerade keine Schlagzeilen verfügbar${navigator.onLine ? '' : ' (offline)'}.<br><span class="small">Nutze die Quellen unten.</span></div>`;
+    return;
+  }
+  box.innerHTML = `
+    <div class="small muted" style="margin-bottom:4px">Aktualisiert ${esc(relTime(data.updated))}</div>
+    ${items.slice(0, 25).map(n => `
+      <a class="news-item" href="${esc(n.link)}" target="_blank" rel="noopener">
+        <div class="t">${esc(n.title)}</div>
+        <div class="small muted">${esc(n.source || '')}${n.date ? ' · ' + esc(relTime(n.date)) : ''}</div>
+      </a>`).join('')}`;
+}
+
+// ---------------------------------------------------------------- Fortschritt
+function viewProfile() {
+  const st = S();
+  const known = knownCards();
+  const mastered = known.filter(([, cs]) => cs.s >= MASTERED).length;
+  const totalCards = Object.keys(C.cardById).length;
+  const days = Object.values(st.days);
+  const answers = days.reduce((n, d) => n + d.n, 0);
+  const ok = days.reduce((n, d) => n + d.ok, 0);
+  const weak = weakCards().slice(0, 5);
+
+  view.innerHTML = `
+    <h1>Fortschritt</h1>
+    <div class="stat-grid">
+      <div class="stat"><b>🔥 ${store.streak()}</b><span>Tage in Folge</span></div>
+      <div class="stat"><b>${days.filter(d => d.n).length}</b><span>Lerntage insgesamt</span></div>
+      <div class="stat"><b>${known.length}/${totalCards}</b><span>Karten gelernt</span></div>
+      <div class="stat"><b>${mastered}</b><span>Karten sitzen (≥ 7 Tage)</span></div>
+      <div class="stat"><b>${answers}</b><span>Antworten gesamt</span></div>
+      <div class="stat"><b>${answers ? Math.round((ok / answers) * 100) : 0} %</b><span>Trefferquote</span></div>
+    </div>
+
+    <div class="section-title">Lektionen nach Bereich</div>
+    <div class="card stack">
+      ${Object.values(AREAS).filter(a => C.areas[a.key]).map(a => {
+        const ls = C.lessons.filter(l => l.area === a.key);
+        const d = ls.filter(lessonDone).length;
+        return `<div><div class="row small"><span class="grow">${areaChip(a.key)} ${esc(a.name)}</span><span>${d}/${ls.length}</span></div>
+          <div class="bar ${a.key}" style="margin-top:6px"><span style="width:${ls.length ? (d / ls.length) * 100 : 0}%"></span></div></div>`;
+      }).join('')}
+    </div>
+
+    <div class="section-title">Schwachstellen</div>
+    ${weak.length ? `
+      <div class="card">
+        ${weak.map(w => `<div class="news-item"><div class="t">${esc(w.card.q || w.card.term)}</div>
+          <div class="small muted">${areaChip(w.card.area)} ${w.cs.ko}× falsch · nächste Abfrage ${nextDueLabel(w.cs)}</div></div>`).join('')}
+      </div>
+      <a class="btn block" href="#/schwach">Schwachstellen üben</a>` : `<div class="card empty small">Noch keine – weiter so!</div>`}
+
+    <div class="section-title">Einstellungen</div>
+    <div class="card stack">
+      <div class="row"><label class="grow" for="goal">Tagesziel (Antworten)</label>
+        <select id="goal">${[[15, '15 (≈ 8 Min.)'], [30, '30 (≈ 15 Min.)'], [45, '45 (≈ 25 Min.)']].map(([v, n]) =>
+          `<option value="${v}" ${v === st.settings.goal ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
+    </div>
+
+    <div class="section-title">Lernstand sichern</div>
+    <div class="card stack">
+      <p class="small muted">Dein Lernstand liegt nur auf diesem Handy. Sichere ihn ab und zu als Datei – z. B. bevor du Browserdaten löschst.</p>
+      <div class="btn-row">
+        <button class="btn secondary" id="exp">Sichern</button>
+        <button class="btn secondary" id="imp">Zurückspielen</button>
+      </div>
+      <input type="file" id="file" accept="application/json,.json" class="hidden">
+      <button class="btn ghost block" id="reset">Lernstand zurücksetzen</button>
+    </div>
+
+    <div class="section-title">Über die Inhalte</div>
+    <div class="card small">
+      ${Object.values(AREAS).filter(a => C.areas[a.key]).map(a => `<div>${areaChip(a.key)} ${esc(standLabel(a.key))}</div>`).join('')}
+      <p class="muted" style="margin-top:10px">Zeitabhängige Inhalte (Kader, Trainer, Tabelle) sind mit 🕒 markiert.
+        Offline: <b id="offline">${navigator.serviceWorker?.controller ? 'bereit ✓' : 'wird eingerichtet …'}</b></p>
+    </div>
+  `;
+
+  view.querySelector('#goal').onchange = e => { st.settings.goal = Number(e.target.value); store.save(); toast('Tagesziel gespeichert'); };
+  view.querySelector('#exp').onclick = () => {
+    const blob = new Blob([store.exportData()], { type: 'application/json' });
+    const a = el(`<a download="fussball-lernen-${store.dayKey()}.json"></a>`);
+    a.href = URL.createObjectURL(blob);
+    document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  };
+  const file = view.querySelector('#file');
+  view.querySelector('#imp').onclick = () => file.click();
+  file.onchange = async () => {
+    const f = file.files[0];
+    if (!f) return;
+    try {
+      store.importData(await f.text());
+      toast('Lernstand zurückgespielt');
+      viewProfile();
+    } catch (e) { toast(`Fehler: ${e.message}`); }
+  };
+  view.querySelector('#reset').onclick = () => {
+    if (confirm('Wirklich den gesamten Lernstand löschen? Das kann nicht rückgängig gemacht werden.')) {
+      store.reset(); toast('Lernstand zurückgesetzt'); viewProfile();
+    }
+  };
+}
+
+// ---------------------------------------------------------------- Start
+async function start() {
+  store.load();
+  try {
+    await loadContent();
+  } catch (e) {
+    view.innerHTML = `<div class="empty">Inhalte konnten nicht geladen werden.<br>${esc(e.message)}</div>`;
+    return;
+  }
+  if (!C.lessons.length) {
+    view.innerHTML = `<div class="empty">Keine Lerninhalte gefunden.</div>`;
+    return;
+  }
+  window.addEventListener('hashchange', route);
+  route();
+
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js').catch(e => console.warn('Service Worker', e));
+  }
+  navigator.storage?.persist?.().catch(() => {});
+}
+
+start();
