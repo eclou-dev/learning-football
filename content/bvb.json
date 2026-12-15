@@ -1,0 +1,1661 @@
+{
+  "area": "bvb",
+  "title": "Borussia Dortmund",
+  "stand": "2026-12-15",
+  "lessons": [
+    {
+      "id": "bvb-01",
+      "tier": "muss",
+      "title": "Steckbrief: Die Rebellen vom Borsigplatz",
+      "icon": "🟡",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Gegründet aus Trotz",
+          "t": "Am 19. Dezember 1909 trafen sich junge Männer aus der katholischen Dreifaltigkeitsgemeinde in der Kneipe „Zum Wildschütz“ am Borsigplatz in der Dortmunder Nordstadt. Ihr Kaplan war gegen den Fußballverein – viele sprangen ab, als er auftauchte. 18 blieben standhaft und gründeten den Klub trotzdem. Der BVB ist also aus einer kleinen Rebellion entstanden, und genau dieses Trotzige gehört bis heute zum Selbstbild."
+        },
+        {
+          "h": "Ein Bierplakat gab den Namen",
+          "t": "Woher kommt „Borussia“? Im Wildschütz wurde Bier der Dortmunder Borussia-Brauerei ausgeschenkt, und beim Blick auf deren Werbung war der Name gefunden – eher Zufall als Preußen-Patriotismus. Offiziell heißt der Verein „Ballspielverein Borussia 09 e.V. Dortmund“. Daher die Abkürzung BVB, und die 09 steht fürs Gründungsjahr."
+        },
+        {
+          "h": "Schwarz-Gelb und die Wiege des Vereins",
+          "t": "Die Vereinsfarben sind Schwarz und Gelb – deshalb heißen Spieler und Fans „die Schwarzgelben“ oder einfach „die Borussen“. Der Borsigplatz, ein großer Kreisverkehr in der Nordstadt, ist bis heute die Wiege des Klubs: Nach großen Titeln fährt der Mannschaftskorso dorthin. 2012 feierten rund eine halbe Million Menschen die Meister. Das Fanlied „Am Borsigplatz geboren“ erinnert an diesen Ursprung."
+        }
+      ],
+      "cards": [
+        {
+          "id": "bvb-01-1",
+          "type": "mc",
+          "q": "In welchem Jahr wurde Borussia Dortmund gegründet?",
+          "options": [
+            "1909",
+            "1900",
+            "1919",
+            "1904"
+          ],
+          "answer": 0,
+          "explain": "Gründungstag ist der 19. Dezember 1909 – deshalb die „09“ im offiziellen Vereinsnamen."
+        },
+        {
+          "id": "bvb-01-2",
+          "type": "cloze",
+          "q": "Gegründet wurde der BVB in der Kneipe „Zum Wildschütz“ am ___.",
+          "options": [
+            "Borsigplatz",
+            "Alten Markt",
+            "Westfalenpark",
+            "Phoenix-See"
+          ],
+          "answer": 0,
+          "explain": "Der Borsigplatz in der Nordstadt ist die Wiege des Vereins – dorthin führt bis heute der Titelkorso."
+        },
+        {
+          "id": "bvb-01-4",
+          "type": "tf",
+          "q": "Der Name „Borussia“ geht auf eine Dortmunder Brauerei zurück.",
+          "answer": true,
+          "explain": "Im Gründungslokal wurde Bier der Borussia-Brauerei ausgeschenkt – deren Werbung lieferte den Namen."
+        },
+        {
+          "id": "bvb-01-6",
+          "type": "flash",
+          "q": "Was passiert am Borsigplatz, wenn der BVB einen großen Titel gewinnt?",
+          "a": "Der Mannschaftskorso fährt zum Gründungsort Borsigplatz, wo Hunderttausende Fans feiern – 2012 waren es rund eine halbe Million."
+        }
+      ],
+      "sources": [
+        "https://www.bvb.de/de/de/der-bvb/die-bvb-historie/jahrzehnte/1909-die-gruenderjahre.html",
+        "https://www.bvb.de/News/Uebersicht/Das-Produkt-einer-handfesten-Rebellion",
+        "https://www.bvb.de/de/de/der-bvb/glossar/borsigplatz.html",
+        "https://www.bvb.de/de/en/borussia-dortmund/glossary/songbook/am-borsigplatz-geboren.html",
+        "https://www.dortmund.de/newsroom/nachrichten/stadt-dortmund-informiert-ueber-moegliche-bvb-meisterfeier.html",
+        "https://bundesliga.com/en/bundesliga/news/what-does-borussia-mean-dortmund-monchengladbach-name-explained-3337"
+      ]
+    },
+    {
+      "id": "bvb-02",
+      "tier": "muss",
+      "title": "Westfalenstadion und Gelbe Wand",
+      "icon": "🏟️",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Ein Stadion für die WM 1974",
+          "t": "Das Westfalenstadion wurde 1974 eröffnet – gebaut für die Weltmeisterschaft in Deutschland. Nach mehreren Ausbauten fasst es heute gut 81.000 Zuschauer und ist damit das größte Stadion Deutschlands. Offiziell trägt es seit 2005 den Sponsornamen „Signal Iduna Park“. Viele Fans sagen trotzdem einfach „Westfalenstadion“ – im Gespräch liegst du damit nie falsch."
+        },
+        {
+          "h": "Die Gelbe Wand",
+          "t": "Das Herz des Stadions ist die Südtribüne, kurz „die Süd“: Rund 25.000 Menschen stehen hier dicht an dicht – die größte Stehplatztribüne Europas. Wegen der gelben Trikots, Schals und Fahnen heißt sie „die Gelbe Wand“. Für viele Fans ist ein Platz auf der Süd wichtiger als ein bequemer Sitzplatz mit bester Sicht."
+        },
+        {
+          "h": "Gänsehaut vor dem Anpfiff",
+          "t": "Vor jedem Heimspiel singt das ganze Stadion „You'll Never Walk Alone“. Das Lied kennt man eigentlich aus Liverpool, doch Mitte der 1990er machte die Coverversion einer Dortmunder Band es auch beim BVB zur Hymne. Wenn 81.000 Menschen die Schals hochhalten, verstehst du, warum das Stadion international als eines der stimmungsvollsten der Welt gilt."
+        }
+      ],
+      "cards": [
+        {
+          "id": "bvb-02-1",
+          "type": "mc",
+          "q": "Wie nennt man die Südtribüne im Dortmunder Stadion?",
+          "options": [
+            "Gelbe Wand",
+            "Schwarze Mauer",
+            "Nordkurve",
+            "Kurve der Treuen"
+          ],
+          "answer": 0,
+          "explain": "Die Südtribüne ist wegen der gelben Fanfarben als „Gelbe Wand“ weltberühmt."
+        },
+        {
+          "id": "bvb-02-2",
+          "type": "cloze",
+          "q": "Das Westfalenstadion wurde für die Weltmeisterschaft ___ gebaut.",
+          "options": [
+            "1974",
+            "1954",
+            "2006",
+            "1990"
+          ],
+          "answer": 0,
+          "explain": "Eröffnet wurde es 1974 als WM-Stadion; 2006 war es dann noch einmal WM-Spielort."
+        },
+        {
+          "id": "bvb-02-3",
+          "type": "tf",
+          "q": "Die Südtribüne in Dortmund ist die größte Stehplatztribüne Europas.",
+          "answer": true,
+          "explain": "Rund 25.000 Fans stehen dort – mehr als auf jeder anderen Stehtribüne Europas."
+        },
+        {
+          "id": "bvb-02-4",
+          "type": "mc",
+          "q": "Welches Lied singt das Stadion vor jedem BVB-Heimspiel?",
+          "options": [
+            "You'll Never Walk Alone",
+            "Sweet Caroline",
+            "We Are the Champions",
+            "Seven Nation Army"
+          ],
+          "answer": 0,
+          "explain": "Seit Mitte der 1990er ist „You'll Never Walk Alone“ das Ritual vor dem Anpfiff."
+        },
+        {
+          "id": "bvb-02-6",
+          "type": "mc",
+          "q": "Wie viele Zuschauer passen ungefähr in das Dortmunder Stadion?",
+          "options": [
+            "gut 81.000",
+            "rund 50.000",
+            "rund 66.000",
+            "über 100.000"
+          ],
+          "answer": 0,
+          "explain": "Mit gut 81.000 Plätzen ist es das größte Stadion Deutschlands."
+        }
+      ],
+      "sources": [
+        "https://www.dortmund.de/dortmund-erleben/events-und-highlights/uefa-womens-euro-2029/bvb-stadion-dortmund/",
+        "https://www.bvb.de/de/de/signal-iduna-park/suedtribuene.html",
+        "https://www.bvb.de/de/de/der-bvb/die-bvb-historie/signal-iduna-park.html",
+        "https://bundesliga.com/en/news/Bundesliga/yellow-wall-wiki-borussia-dortmund-signal-iduna-park-bvb-474447.jsp",
+        "https://bvb.de/de/en/borussia-dortmund/glossary/songbook/you-ll-never-walk-alone.html",
+        "https://corporate.evonik.com/en/company/sponsoring/culture/ynwa/pages/dortmund-lars-ricken-ynwa.aspx"
+      ]
+    },
+    {
+      "id": "bvb-03",
+      "tier": "muss",
+      "title": "Titel und Europas Krone: 1966 und 1997",
+      "icon": "🏆",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Acht Meisterschaften, fünf Pokale",
+          "t": "Der BVB ist achtmal Deutscher Meister: dreimal vor Gründung der Bundesliga (1956, 1957, 1963) und fünfmal in der Bundesliga (1995, 1996, 2002, 2011, 2012). Dazu kommen fünf DFB-Pokalsiege: 1965, 1989, 2012, 2017 und 2021 (4:1 gegen RB Leipzig). 2012 gab es beides zusammen – das erste Double. Merke für den Smalltalk: Die letzte Meisterschaft liegt schon über zehn Jahre zurück."
+        },
+        {
+          "h": "Glasgow 1966: der erste Europapokal",
+          "t": "Am 5. Mai 1966 schrieb der BVB deutsche Fußballgeschichte. Im Hampden Park in Glasgow schlug er im Finale des Europapokals der Pokalsieger den hohen Favoriten FC Liverpool mit 2:1 nach Verlängerung. Das Siegtor erzielte Reinhard „Stan“ Libuda. Damit war Dortmund der erste deutsche Verein, der überhaupt einen Europapokal gewann."
+        },
+        {
+          "h": "München 1997: die Königsklasse",
+          "t": "Am 28. Mai 1997 gewann der BVB unter Ottmar Hitzfeld die Champions League – in München gegen Titelverteidiger Juventus Turin, 3:1. Karl-Heinz Riedle traf doppelt, dann kam Lars Ricken: Nur 16 Sekunden nach seiner Einwechslung lupfte er den Ball zum 3:1 über den Torwart. Im Dezember 1997 holte Dortmund in Tokio auch noch den Weltpokal, 2:0 gegen Cruzeiro aus Brasilien."
+        }
+      ],
+      "cards": [
+        {
+          "id": "bvb-03-1",
+          "type": "mc",
+          "q": "Wie oft ist der BVB Deutscher Meister geworden (Stand 2026)?",
+          "options": [
+            "8-mal",
+            "5-mal",
+            "10-mal",
+            "6-mal"
+          ],
+          "answer": 0,
+          "explain": "Drei Titel vor der Bundesliga-Zeit (1956, 1957, 1963) und fünf in der Bundesliga."
+        },
+        {
+          "id": "bvb-03-2",
+          "type": "mc",
+          "q": "In welchem Jahr wurde der BVB zuletzt Deutscher Meister?",
+          "options": [
+            "2012",
+            "2002",
+            "2017",
+            "2023"
+          ],
+          "answer": 0,
+          "explain": "2012 war das Double-Jahr. 2017 und 2021 gab es „nur“ den Pokal, 2023 wurde die Schale knapp verspielt."
+        },
+        {
+          "id": "bvb-03-3",
+          "type": "match",
+          "q": "Ordne jedem Jahr den passenden BVB-Titel zu.",
+          "pairs": [
+            [
+              "1966",
+              "Europapokal der Pokalsieger"
+            ],
+            [
+              "1997",
+              "Champions League"
+            ],
+            [
+              "2012",
+              "Double aus Meisterschaft und Pokal"
+            ],
+            [
+              "2021",
+              "DFB-Pokal gegen RB Leipzig"
+            ]
+          ],
+          "explain": "Diese vier Jahre sind die wichtigsten Anker der BVB-Titelgeschichte."
+        },
+        {
+          "id": "bvb-03-4",
+          "type": "cloze",
+          "q": "Das Champions-League-Finale 1997 gewann der BVB gegen ___.",
+          "options": [
+            "Juventus Turin",
+            "Real Madrid",
+            "FC Liverpool",
+            "Ajax Amsterdam"
+          ],
+          "answer": 0,
+          "explain": "3:1 gegen den Titelverteidiger Juventus – im Münchner Olympiastadion."
+        },
+        {
+          "id": "bvb-03-5",
+          "type": "tf",
+          "q": "Mit dem Sieg 1966 war der BVB der erste deutsche Verein, der einen Europapokal gewann.",
+          "answer": true,
+          "explain": "2:1 nach Verlängerung gegen Liverpool in Glasgow – Libuda schoss das Siegtor."
+        },
+        {
+          "id": "bvb-03-6",
+          "type": "flash",
+          "q": "Was machte Lars Ricken im Finale 1997 unsterblich?",
+          "a": "16 Sekunden nach seiner Einwechslung traf er per Heber zum 3:1 gegen Juventus – das schnellste Tor eines Einwechselspielers in einem Champions-League-Finale."
+        }
+      ],
+      "sources": [
+        "https://www.goal.com/de/meldungen/bvb-deutscher-meister-wie-oft-titel/bltb80f3226c4d97701",
+        "https://footballhistory.org/club/borussia-dortmund.html",
+        "https://dfb.de/news/detail/dortmund-claim-fifth-dfb-pokal-title-with-4-1-win-over-leipzig-227437",
+        "https://www.bvb.de/de/de/der-bvb/die-bvb-historie/historische-momente/bvb-europapokal-1966.html",
+        "https://datencenter.dfb.de/en/data-center/uefa-cup-winners-cup/1965-1966/final/borussia-dortmund-liverpool-fc-1929832",
+        "https://www.bvb.de/de/de/der-bvb/die-bvb-historie/historische-momente/bvb-champions-league-1997.html",
+        "https://www.uefa.com/uefachampionsleague/news/01e8-0e6a18185aee-6ef03a8764c4-1000--1996-97-borussia-dortmund-3-1-juventus-report/",
+        "https://www.bvb.de/de/de/der-bvb/die-bvb-historie/historische-momente/bvb-weltpokal-1997.html"
+      ]
+    },
+    {
+      "id": "bvb-04",
+      "tier": "muss",
+      "title": "Die Klopp-Ära (2008–2015)",
+      "icon": "🔥",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Ein Trainer aus Mainz",
+          "t": "2008 holte der BVB Jürgen Klopp vom FSV Mainz 05. Der Verein war nach der Finanzkrise noch angeschlagen, Geld für fertige Stars gab es kaum. Klopp setzte auf junge, hungrige Spieler und Vollgas-Fußball: Den Ball nach einem Verlust sofort zurückerobern – das sogenannte Gegenpressing. Die Fans nannten ihn bald liebevoll „Kloppo“."
+        },
+        {
+          "h": "Meister 2011, Double 2012",
+          "t": "2011 wurde die junge Mannschaft um Mats Hummels, Mario Götze und Robert Lewandowski überraschend Meister. 2012 legte sie nach: wieder Meister, und im Pokalfinale in Berlin wurde der FC Bayern mit 5:2 abgefertigt – Lewandowski traf dreimal. Es war das erste Double der Vereinsgeschichte und der Höhepunkt der Klopp-Jahre."
+        },
+        {
+          "h": "Das Wunderjahr 2013",
+          "t": "In der Champions League 2013 folgte ein Drama aufs nächste. Im Viertelfinale gegen Málaga lag der BVB in der Nachspielzeit zurück und drehte das Spiel mit zwei späten Toren zum 3:2 – das „Malaga-Wunder“. Im Halbfinale schoss Lewandowski beim 4:1 gegen Real Madrid alle vier Tore. Im ersten rein deutschen Finale in Wembley verlor Dortmund dann 1:2 gegen Bayern."
+        },
+        {
+          "h": "Abschied eines Helden",
+          "t": "Kurz vor dem Halbfinale 2013 wurde bekannt, dass Eigengewächs Mario Götze zum FC Bayern wechselt – ein Schock für die Fans. 2014 ging auch Lewandowski nach München. 2015 hörte Klopp nach sieben Jahren auf und ging später zum FC Liverpool. In Dortmund gilt er bis heute als der Mann, der den Verein nach der Krise wieder groß gemacht hat."
+        }
+      ],
+      "cards": [
+        {
+          "id": "bvb-04-1",
+          "type": "mc",
+          "q": "Von welchem Verein kam Jürgen Klopp 2008 zum BVB?",
+          "options": [
+            "FSV Mainz 05",
+            "Hamburger SV",
+            "FC Liverpool",
+            "VfB Stuttgart"
+          ],
+          "answer": 0,
+          "explain": "In Mainz hatte Klopp als Spieler und Trainer gearbeitet; zum FC Liverpool ging er erst nach seiner Dortmunder Zeit."
+        },
+        {
+          "id": "bvb-04-2",
+          "type": "order",
+          "q": "Bringe die Stationen der Klopp-Ära in die richtige Reihenfolge.",
+          "items": [
+            "Klopp kommt aus Mainz",
+            "Erste Meisterschaft mit der jungen Mannschaft",
+            "Double mit 5:2 im Pokalfinale gegen Bayern",
+            "Champions-League-Finale in Wembley",
+            "Klopps Abschied aus Dortmund"
+          ],
+          "explain": "2008 Ankunft, 2011 Meister, 2012 Double, 2013 Wembley, 2015 Abschied."
+        },
+        {
+          "id": "bvb-04-3",
+          "type": "cloze",
+          "q": "Im Pokalfinale 2012 schlug der BVB den FC Bayern mit ___.",
+          "options": [
+            "5:2",
+            "3:1",
+            "2:1",
+            "4:0"
+          ],
+          "answer": 0,
+          "explain": "Lewandowski traf dreimal – das 5:2 machte das erste Double der Vereinsgeschichte perfekt."
+        },
+        {
+          "id": "bvb-04-4",
+          "type": "tf",
+          "q": "Das Champions-League-Finale 2013 in Wembley gewann der BVB gegen den FC Bayern.",
+          "answer": false,
+          "explain": "Dortmund verlor 1:2 – das erste rein deutsche Finale der Königsklasse ging an Bayern."
+        },
+        {
+          "id": "bvb-04-5",
+          "type": "mc",
+          "q": "Was meinen BVB-Fans mit dem „Malaga-Wunder“?",
+          "options": [
+            "Zwei Tore in der Nachspielzeit drehten 2013 das Viertelfinale",
+            "Ein 4:1 gegen Real Madrid im Halbfinale",
+            "Ein Pokalsieg nach Elfmeterschießen",
+            "Ein Last-Minute-Tor zur Meisterschaft 2011"
+          ],
+          "answer": 0,
+          "explain": "Gegen Málaga lag der BVB in der Nachspielzeit hinten und gewann noch 3:2."
+        },
+        {
+          "id": "bvb-04-6",
+          "type": "mc",
+          "q": "Wer schoss beim 4:1 gegen Real Madrid im Halbfinale 2013 alle vier BVB-Tore?",
+          "options": [
+            "Robert Lewandowski",
+            "Marco Reus",
+            "Mario Götze",
+            "Pierre-Emerick Aubameyang"
+          ],
+          "answer": 0,
+          "explain": "Lewandowskis Viererpack war der erste in einem Champions-League-Halbfinale."
+        }
+      ],
+      "sources": [
+        "https://www.bvb.de/de/de/der-bvb/die-bvb-historie/jahrzehnte/2009-aufbruch-und-ambitionen.html",
+        "https://www.bvb.de/eng/News/Overview/BVB-rewrote-history-in-2012-with-stunning-cup-final-win",
+        "https://www.t-online.de/sport/fussball/bundesliga/id_100180496/bvb-unter-juergen-klopp-dann-wurde-dortmund-zum-letzten-mal-meister.html",
+        "https://www.bvb.de/News/Uebersicht/April-Madrid-Malaga-und-die-magische-Nacht",
+        "https://datencenter.dfb.de/en/data-center/champions-league/2012-2013/quarter-final/borussia-dortmund-malaga-cf-1715084",
+        "https://www.uefa.com/news/newsid=1941789.html",
+        "https://www.uefa.com/uefachampionsleague/news/025e-0f9db49ce20f-6377a00b8d0f-1000--champions-league-classics-dortmund-1-2-bayern-2013"
+      ]
+    },
+    {
+      "id": "bvb-05",
+      "tier": "muss",
+      "title": "Revierderby gegen Schalke",
+      "icon": "⚒️",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Das Spiel des Jahres",
+          "t": "Das Revierderby gegen den FC Schalke 04 ist für viele BVB-Fans das wichtigste Spiel der Saison – emotional wichtiger als jedes Duell mit Bayern. Dortmund und Gelsenkirchen liegen nur eine gute halbe Autostunde auseinander, beide Städte sind von Kohle und Stahl geprägt. Wer das Derby verliert, muss sich am Montag bei der Arbeit einiges anhören."
+        },
+        {
+          "h": "Spott ohne Ortsnamen",
+          "t": "Manche Fans nehmen den Namen der anderen Stadt gar nicht erst in den Mund. Schalker sagen zu Dortmund „Lüdenscheid-Nord“, BVB-Fans nennen Gelsenkirchen „Herne-West“. Schalke heißt in Dortmund meist nur „die Blauen“ – nach der Vereinsfarbe Königsblau –, während sich der BVB stolz „die Schwarzgelben“ nennt."
+        },
+        {
+          "h": "Das 4:4 von 2017",
+          "t": "Im November 2017 führte der BVB zu Hause nach 25 Minuten schon 4:0 gegen Schalke. Am Ende stand es 4:4 – Naldo köpfte in der Nachspielzeit den Ausgleich. Für Schalker ist dieses Spiel bis heute ein Feiertag, für Dortmunder ein Trauma, über das man lieber nicht spricht."
+        },
+        {
+          "h": "Das Derby ist zurück",
+          "t": "Weil Schalke 2023 abgestiegen war, gab es drei Jahre lang kein Bundesliga-Derby. Im Mai 2026 schafften die Blauen den Wiederaufstieg. Am 6. Dezember 2026 gewann der BVB das erste Derby nach der Rückkehr mit 1:0 in Gelsenkirchen – Serhou Guirassy traf, Torwart Gregor Kobel hielt den Sieg in der zweiten Halbzeit fest."
+        }
+      ],
+      "cards": [
+        {
+          "id": "bvb-05-1",
+          "type": "mc",
+          "q": "Gegen welchen Verein spielt der BVB das Revierderby?",
+          "options": [
+            "FC Schalke 04",
+            "VfL Bochum",
+            "Borussia Mönchengladbach",
+            "MSV Duisburg"
+          ],
+          "answer": 0,
+          "explain": "Das Derby gegen Schalke aus Gelsenkirchen ist die größte Rivalität des Ruhrgebiets."
+        },
+        {
+          "id": "bvb-05-2",
+          "type": "match",
+          "q": "Ordne die Spitznamen richtig zu.",
+          "pairs": [
+            [
+              "Lüdenscheid-Nord",
+              "Schalker Spott für Dortmund"
+            ],
+            [
+              "Herne-West",
+              "Dortmunder Spott für Gelsenkirchen"
+            ],
+            [
+              "Die Blauen",
+              "Schalke 04"
+            ],
+            [
+              "Die Schwarzgelben",
+              "Borussia Dortmund"
+            ]
+          ],
+          "explain": "Mit den Spottnamen vermeiden die Fans, den Namen der verhassten Nachbarstadt auszusprechen."
+        },
+        {
+          "id": "bvb-05-3",
+          "type": "tf",
+          "q": "Im Derby im November 2017 verspielte der BVB zu Hause eine 4:0-Führung.",
+          "answer": true,
+          "explain": "Schalke kam noch zum 4:4 – Naldo traf in der Nachspielzeit."
+        },
+        {
+          "id": "bvb-05-4",
+          "type": "tf",
+          "q": "Zwischen 2023 und 2026 trafen BVB und Schalke regelmäßig in der Bundesliga aufeinander.",
+          "answer": false,
+          "explain": "Schalke war 2023 abgestiegen; erst nach dem Aufstieg 2026 gibt es wieder Bundesliga-Derbys."
+        },
+        {
+          "id": "bvb-05-5",
+          "type": "cloze",
+          "q": "Das erste Derby nach Schalkes Rückkehr gewann der BVB im Dezember 2026 mit ___.",
+          "options": [
+            "1:0",
+            "2:1",
+            "3:0",
+            "4:1"
+          ],
+          "answer": 0,
+          "explain": "Serhou Guirassy erzielte am 6. Dezember 2026 in Gelsenkirchen das einzige Tor."
+        }
+      ],
+      "sources": [
+        "https://bundesliga.com/en/bundesliga/news/revierderby-history-borussia-dortmund-schalke-3943",
+        "https://www.kuechenfibel.de/faq/wie-nennt-schalke-den-bvb",
+        "https://www.skysports.com/football/news/11881/11143623/borussia-dortmund-4-4-schalke-dortmund-let-four-goal-lead-slip",
+        "https://www.zdfheute.de/sport/zweite-bundesliga-fc-schalke-04-fortuna-duesseldorf-tore-ergebnis-aufstieg-100.html",
+        "https://bundesliga.com/en/bundesliga/news/revierderby-return-borussia-dortmund-schalke-2026-27-37946",
+        "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fussball-schalke-dortmund-derby-100.html",
+        "https://www.sport1.de/news/fussball/bundesliga/2026/12/bvb-gewinnt-revierderby-gegen-schalke"
+      ]
+    },
+    {
+      "id": "bvb-06",
+      "tier": "muss",
+      "title": "Aktuell: Trainer, Kapitän und Stars",
+      "icon": "📋",
+      "volatile": true,
+      "story": [
+        {
+          "h": "Der Trainer: Niko Kovač",
+          "t": "Stand Dezember 2026 trainiert Niko Kovač den BVB. Der frühere kroatische Nationalspieler und Ex-Bayern-Trainer kam im Februar 2025 als Nachfolger von Nuri Şahin, als Dortmund auf Platz elf festhing – und führte das Team noch in die Champions League. Im Oktober 2026 verlängerte der Verein seinen Vertrag bis 2029. Sein Bruder Robert ist sein Co-Trainer."
+        },
+        {
+          "h": "Kapitän, Abwehrchef, Torwart",
+          "t": "Kapitän ist Emre Can – er erlitt allerdings im Februar 2026 beim 2:3 gegen Bayern einen Kreuzbandriss und fiel lange aus. Sein Stellvertreter ist Nationalspieler Nico Schlotterbeck, der Chef der Abwehr. Im Tor steht der Schweizer Gregor Kobel, ein großer Rückhalt – im Derby im Dezember 2026 hielt er den Sieg fest."
+        },
+        {
+          "h": "Die Offensive: Guirassy & Co.",
+          "t": "Vorne ist Serhou Guirassy der wichtigste Mann. Der Stürmer aus Guinea wurde 2024/25 Torschützenkönig der Champions League. Daneben solltest du kennen: Maximilian Beier (Siegtor gegen Inter im Dezember 2026), Mittelfeldmann Felix Nmecha und Jobe Bellingham, den jüngeren Bruder von Ex-BVB-Star Jude, der 2025 aus England kam."
+        },
+        {
+          "h": "Wer im Sommer 2026 ging",
+          "t": "Zwei bekannte Gesichter sind nicht mehr da: Julian Brandt verließ den Verein nach sieben Jahren ablösefrei Richtung Ajax Amsterdam, Flügelstürmer Karim Adeyemi wechselte im Juli 2026 zum FC Barcelona. Fragt dich also jemand nach Brandt oder Adeyemi: Beide spielen nicht mehr für den BVB."
+        }
+      ],
+      "cards": [
+        {
+          "id": "bvb-06-1",
+          "type": "mc",
+          "q": "Wer ist (Stand Dezember 2026) Cheftrainer von Borussia Dortmund?",
+          "options": [
+            "Niko Kovač",
+            "Edin Terzić",
+            "Nuri Şahin",
+            "Jürgen Klopp"
+          ],
+          "answer": 0,
+          "explain": "Kovač ist seit Februar 2025 im Amt; im Oktober 2026 wurde sein Vertrag bis 2029 verlängert.",
+          "volatile": true
+        },
+        {
+          "id": "bvb-06-2",
+          "type": "cloze",
+          "q": "Kapitän des BVB ist (Stand Dezember 2026) ___, der 2026 lange mit einem Kreuzbandriss ausfiel.",
+          "options": [
+            "Emre Can",
+            "Marco Reus",
+            "Mats Hummels",
+            "Julian Brandt"
+          ],
+          "answer": 0,
+          "explain": "Emre Can verletzte sich im Februar 2026 gegen Bayern; Vize-Kapitän ist Nico Schlotterbeck.",
+          "volatile": true
+        },
+        {
+          "id": "bvb-06-3",
+          "type": "match",
+          "q": "Ordne die BVB-Spieler (Stand Dezember 2026) ihrer Rolle zu.",
+          "pairs": [
+            [
+              "Gregor Kobel",
+              "Torwart"
+            ],
+            [
+              "Nico Schlotterbeck",
+              "Abwehrchef und Vize-Kapitän"
+            ],
+            [
+              "Serhou Guirassy",
+              "Torjäger im Sturm"
+            ],
+            [
+              "Jobe Bellingham",
+              "Mittelfeld, Bruder von Jude"
+            ]
+          ],
+          "explain": "Diese vier Namen fallen in fast jedem Gespräch über den aktuellen BVB.",
+          "volatile": true
+        },
+        {
+          "id": "bvb-06-4",
+          "type": "mc",
+          "q": "Welcher BVB-Stürmer wurde 2024/25 Torschützenkönig der Champions League?",
+          "options": [
+            "Serhou Guirassy",
+            "Maximilian Beier",
+            "Karim Adeyemi",
+            "Niclas Füllkrug"
+          ],
+          "answer": 0,
+          "explain": "Guirassy ist der wichtigste Torjäger des aktuellen BVB.",
+          "volatile": true
+        },
+        {
+          "id": "bvb-06-5",
+          "type": "tf",
+          "q": "Julian Brandt spielt auch in der Saison 2026/27 noch für den BVB.",
+          "answer": false,
+          "explain": "Brandts Vertrag lief im Sommer 2026 aus; er wechselte ablösefrei zu Ajax Amsterdam.",
+          "volatile": true
+        }
+      ],
+      "sources": [
+        "https://www.bvb.de/de/en/news/news-overview/news.html/2026/10/13/BVB-Extends-Contract-with-Kovac-Through-2029.html",
+        "https://www.flashscore.de/news/bis-2029-borussia-dortmund-verlangert-vertrag-mit-cheftrainer-kovac/xt48IPdU/",
+        "https://www.zdfheute.de/sport/bundesliga-bvb-dortmund-kovac-saisonbilanz-2024-25-100.html",
+        "https://www.kicker.de/bvb-bestaetigt-kreuzbandriss-bei-can-1197586/artikel",
+        "https://www.sportschau.de/regional/wdr/wdr-bvb-verlaengert-vertrag-mit-verletztem-kapitaen-can-100.html",
+        "https://www.90min.de/die-kapitane-der-bundesliga-2026-27",
+        "https://www.bvb.de/de/de/aktuelles/news/news.html/2025/5/31/Guirassy-ist-Torschuetzenkoenig-der-Champions-League.html",
+        "https://www.bvb.de/de/en/teams/football/player/jobe-bellingham.html",
+        "https://www.t-online.de/sport/fussball/bundesliga/id_101369782/julian-brandt-ex-nationalspieler-wechselt-zu-ajax-amsterdam.html",
+        "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/7/23/Karim-Adeyemi-wechselt-zum-FC-Barcelona.html",
+        "https://www.espn.com/soccer/match/_/gameId/401915368/internazionale-borussia-dortmund"
+      ]
+    },
+    {
+      "id": "bvb-07",
+      "tier": "muss",
+      "title": "Das Jahr 2026 und die Saison 2026/27",
+      "icon": "📅",
+      "volatile": true,
+      "story": [
+        {
+          "h": "Ein holpriger Jahresstart",
+          "t": "2026 begann mit einem Tiefschlag: Im Februar flog der BVB in den Playoffs der Champions League gegen Atalanta Bergamo raus – nach einem 2:0 im Hinspiel ging das Rückspiel 1:4 verloren. Im März trennte sich der Klub von Sportdirektor Sebastian Kehl; Nachfolger wurde Ole Book von der SV Elversberg. In der Liga reichte es 2025/26 trotzdem zur Vizemeisterschaft hinter dem FC Bayern."
+        },
+        {
+          "h": "Spitzenreiter im Advent",
+          "t": "Stand Mitte Dezember 2026 läuft es in der Bundesliga richtig gut: Der BVB steht an der Tabellenspitze, knapp vor Bayer Leverkusen, der FC Bayern lauert dahinter. Kovač bremst trotzdem jede Meister-Euphorie – es ist nicht einmal die Hälfte der Saison gespielt. Das letzte Spiel des Jahres steigt am 19. Dezember in Leipzig."
+        },
+        {
+          "h": "Pokal-Aus, aber Hoffnung in Europa",
+          "t": "Im DFB-Pokal war im Achtelfinale Schluss: Am 2. Dezember 2026 verlor der BVB trotz langer Überlegenheit 2:5 bei Eintracht Frankfurt – zu viele individuelle Fehler. In der Champions League läuft es besser: Nach einem späten 2:1 gegen Inter Mailand am 9. Dezember liegt Dortmund nach sechs von acht Spielen der Ligaphase im Rennen um die Top 8, die direkt ins Achtelfinale einziehen."
+        }
+      ],
+      "cards": [
+        {
+          "id": "bvb-07-1",
+          "type": "tf",
+          "q": "Stand Mitte Dezember 2026 ist der BVB Tabellenführer der Bundesliga.",
+          "answer": true,
+          "explain": "Dortmund führt knapp vor Leverkusen; Bayern liegt dahinter.",
+          "volatile": true
+        },
+        {
+          "id": "bvb-07-2",
+          "type": "mc",
+          "q": "Gegen wen schied der BVB im Februar 2026 aus der Champions League aus?",
+          "options": [
+            "Atalanta Bergamo",
+            "Inter Mailand",
+            "Real Madrid",
+            "FC Arsenal"
+          ],
+          "answer": 0,
+          "explain": "Nach dem 2:0 im Hinspiel verlor der BVB in Bergamo 1:4.",
+          "volatile": true
+        },
+        {
+          "id": "bvb-07-3",
+          "type": "cloze",
+          "q": "Im DFB-Pokal 2026/27 verlor der BVB das Achtelfinale mit 2:5 bei ___.",
+          "options": [
+            "Eintracht Frankfurt",
+            "RB Leipzig",
+            "Bayer Leverkusen",
+            "VfB Stuttgart"
+          ],
+          "answer": 0,
+          "explain": "Am 2. Dezember 2026 – nach vielen eigenen Fehlern, obwohl Dortmund lange besser war.",
+          "volatile": true
+        },
+        {
+          "id": "bvb-07-4",
+          "type": "mc",
+          "q": "Auf welchem Platz beendete der BVB die Bundesliga-Saison 2025/26?",
+          "options": [
+            "Platz 2",
+            "Platz 1",
+            "Platz 4",
+            "Platz 6"
+          ],
+          "answer": 0,
+          "explain": "Dortmund wurde Vizemeister hinter dem FC Bayern.",
+          "volatile": true
+        },
+        {
+          "id": "bvb-07-5",
+          "type": "order",
+          "q": "Bringe die BVB-Ereignisse 2026 in die richtige Reihenfolge.",
+          "items": [
+            "Champions-League-Aus gegen Atalanta",
+            "Ole Book wird Sportdirektor",
+            "Vizemeisterschaft hinter Bayern",
+            "Pokal-Aus in Frankfurt",
+            "2:1 gegen Inter Mailand in der Champions League"
+          ],
+          "explain": "Februar, März, Mai, 2. Dezember, 9. Dezember 2026.",
+          "volatile": true
+        },
+        {
+          "id": "bvb-07-6",
+          "type": "flash",
+          "q": "Wie steht der BVB Mitte Dezember 2026 in der Champions League da?",
+          "a": "Gut im Rennen: Nach sechs von acht Ligaphasen-Spielen und einem späten 2:1 gegen Inter kämpft er um die Top 8, die direkt ins Achtelfinale einziehen.",
+          "volatile": true
+        }
+      ],
+      "sources": [
+        "https://www.sportschau.de/fussball/championsleague/drama-in-italien-bvb-fliegt-aus-der-champions-league,spielbericht-bergamo-dortmund-100.html",
+        "https://www.kicker.de/start-schon-am-mittwoch-book-wird-bvb-sportdirektor-1204385/artikel",
+        "https://www.sportschau.de/regional/wdr/wdr-ole-book-wird-kehl-nachfolger-bei-borussia-dortmund-100.html",
+        "https://fussball-news.de/spiele/bundesliga/2025-26/",
+        "https://datencenter.dfb.de/de/competitions/bundesliga/seasons/2026-2027/matchday/current",
+        "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/tabelle",
+        "https://eurosport.de/fussball/bundesliga/2026-2027/matthias-sammer-warnt-tabellenfuehrer-borussia-dortmund-vor-zu-forschen-toenen-entscheidend-wie-du-dich-verhaeltst_sto23364886/story.shtml",
+        "https://www.sportschau.de/fussball/dfbpokal/dortmund-kegelt-sich-gegen-frankfurt-selbst-raus,spielbericht-dfb-pokal-frankfurt-dortmund-100.html",
+        "https://datencenter.dfb.de/datencenter/dfb-pokal/2026-27/achtelfinale/eintracht-frankfurt-borussia-dortmund-2431930",
+        "https://www.espn.com/soccer/match/_/gameId/401915368/internazionale-borussia-dortmund",
+        "https://www.news.de/sport/859942324/borussia-dortmund-vs-inter-mailand-ergebnis-champions-league-2026-27-termine-spielplan-bvb-ligaphase-gegner-tv-live-stream-dazn-prime-video/1/"
+      ]
+    },
+    {
+      "id": "bvb-08",
+      "tier": "sollte",
+      "title": "Börse, Beinahe-Pleite und Aki Watzke",
+      "icon": "📉",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Mit der Aktie an die Börse",
+          "t": "Am 31. Oktober 2000 ging Borussia Dortmund als erster deutscher Fußballklub an die Börse. Mit dem frischen Geld kaufte der Verein teure Stars und wurde 2002 unter Trainer Matthias Sammer Meister. Doch die Ausgaben liefen völlig aus dem Ruder – der Erfolg war auf Pump gebaut."
+        },
+        {
+          "h": "Kurz vor dem Aus",
+          "t": "2005 stand der BVB am Rand der Insolvenz: Schulden in dreistelliger Millionenhöhe, selbst das Stadion war verkauft. Präsident Gerd Niebaum und Manager Michael Meier mussten gehen. Nur weil Gläubiger einem Sanierungsplan zustimmten, überlebte der Klub. Viele Fans sagen: Ohne diese Rettung hätte es den Klopp-BVB nie gegeben."
+        },
+        {
+          "h": "Aki Watzke, der Sanierer",
+          "t": "Der Mann der Stunde hieß Hans-Joachim „Aki“ Watzke. Der Unternehmer wurde 2005 Geschäftsführer und sanierte den Verein mit eisernem Sparkurs. Fast 20 Jahre lang war er das Gesicht des BVB, holte Klopp und machte Dortmund wieder zum Spitzenklub. Seit November 2025 ist er Präsident des Vereins."
+        }
+      ],
+      "cards": [
+        {
+          "id": "bvb-08-1",
+          "type": "tf",
+          "q": "Der BVB war der erste deutsche Fußballklub an der Börse.",
+          "answer": true,
+          "explain": "Der Börsengang fand am 31. Oktober 2000 statt."
+        },
+        {
+          "id": "bvb-08-2",
+          "type": "mc",
+          "q": "Wer sanierte den BVB ab 2005 als Geschäftsführer?",
+          "options": [
+            "Hans-Joachim Watzke",
+            "Michael Zorc",
+            "Gerd Niebaum",
+            "Uli Hoeneß"
+          ],
+          "answer": 0,
+          "explain": "Watzke übernahm 2005 und führte den Klub aus der Krise; Niebaum war der Präsident, der gehen musste."
+        },
+        {
+          "id": "bvb-08-3",
+          "type": "cloze",
+          "q": "An die Börse ging der BVB im Jahr ___.",
+          "options": [
+            "2000",
+            "1997",
+            "2005",
+            "2012"
+          ],
+          "answer": 0,
+          "explain": "Im Oktober 2000 – mit dem Geld wurde die Meisterschaft 2002 finanziert."
+        },
+        {
+          "id": "bvb-08-4",
+          "type": "tf",
+          "q": "Nach dem Börsengang wirtschaftete der BVB so solide, dass er 2005 schuldenfrei war.",
+          "answer": false,
+          "explain": "Im Gegenteil: 2005 drohte wegen riesiger Schulden die Insolvenz."
+        },
+        {
+          "id": "bvb-08-5",
+          "type": "mc",
+          "q": "Welchen Spitznamen hat Hans-Joachim Watzke?",
+          "options": [
+            "Aki",
+            "Kalle",
+            "Hansi",
+            "Jogi"
+          ],
+          "answer": 0,
+          "explain": "„Aki“ Watzke – so nennen ihn Fans und Medien."
+        },
+        {
+          "id": "bvb-08-6",
+          "type": "flash",
+          "q": "Warum gilt die Rettung von 2005 als Grundlage für die Klopp-Erfolge?",
+          "a": "Ohne die Sanierung hätte es den Verein so nicht mehr gegeben. Watzkes Sparkurs schuf die stabile Basis, auf der Klopp ab 2008 mit jungen, günstigen Spielern eine Meistermannschaft aufbauen konnte."
+        }
+      ],
+      "sources": [
+        "https://www.bvb.de/de/en/borussia-dortmund/history/decades/1999.html",
+        "https://www.sport1.de/news/fussball/bundesliga/2024/11/wie-eine-fax-enthullung-eine-bvb-ara-beendete",
+        "https://www.sport1.de/news/fussball/bundesliga/2021/10/bundesliga-wie-watzke-den-bvb-durch-einen-zufall-rettete",
+        "https://www.aljazeera.com/sports/2013/5/21/how-borussia-went-from-bust-to-boom",
+        "https://www.foxsports.com/stories/soccer/dortmund-back-from-the-brink-to-take-the-spotlight",
+        "https://www.bvb.de/de/de/aktuelles/news/news.html/2025/11/23/Mitgliederversammlung-waehlt-Hans-Joachim-Watzke-zum-BVB-Praesidenten.html"
+      ]
+    },
+    {
+      "id": "bvb-09",
+      "tier": "sollte",
+      "title": "Legenden in Schwarz-Gelb",
+      "icon": "⭐",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Die Helden der 90er",
+          "t": "Michael Zorc ist der Rekordspieler des BVB: 463 Bundesligaspiele, danach jahrzehntelang Sportdirektor. Matthias Sammer wurde mit Dortmund 1995 und 1996 Meister, 1996 Europas Fußballer des Jahres und führte den Verein 2002 als Trainer noch einmal zum Titel. Lars Ricken – der Mann mit dem Heber von 1997 – ist heute Geschäftsführer Sport."
+        },
+        {
+          "h": "Die Gesichter der Klopp-Jahre",
+          "t": "Roman Weidenfeller hütete jahrelang das Tor. Mats Hummels spielte insgesamt 13 Saisons für den BVB und war Abwehrchef der Meisterteams. Robert Lewandowski wurde in Dortmund zum Weltstar. Und Marco Reus, ein echter Dortmunder Junge, blieb trotz vieler Angebote von 2012 bis 2024 – zum Abschied traf er im letzten Heimspiel gegen Darmstadt."
+        },
+        {
+          "h": "Vom BVB zum Weltruhm",
+          "t": "Pierre-Emerick Aubameyang schoss Tore am Fließband und entschied 2017 das Pokalfinale per Elfmeter. Erling Haaland kam 2020 als Teenager von RB Salzburg und traf fast in jedem Spiel, Jude Bellingham kam mit 17 aus Birmingham. Beide wurden in Dortmund zu Weltstars – und für viel Geld weiterverkauft."
+        }
+      ],
+      "cards": [
+        {
+          "id": "bvb-09-1",
+          "type": "mc",
+          "q": "Wer ist mit 463 Bundesligaspielen Rekordspieler des BVB?",
+          "options": [
+            "Michael Zorc",
+            "Marco Reus",
+            "Roman Weidenfeller",
+            "Mats Hummels"
+          ],
+          "answer": 0,
+          "explain": "Zorc spielte von 1981 bis 1998 für Dortmund und wurde danach Sportdirektor."
+        },
+        {
+          "id": "bvb-09-2",
+          "type": "match",
+          "q": "Ordne jeder BVB-Legende ihren großen Moment zu.",
+          "pairs": [
+            [
+              "Matthias Sammer",
+              "Europas Fußballer des Jahres 1996"
+            ],
+            [
+              "Lars Ricken",
+              "Heber-Tor im Champions-League-Finale 1997"
+            ],
+            [
+              "Marco Reus",
+              "Dortmunder Junge, von 2012 bis 2024 beim BVB"
+            ],
+            [
+              "Pierre-Emerick Aubameyang",
+              "Elfmeter-Siegtor im Pokalfinale 2017"
+            ]
+          ],
+          "explain": "Diese Namen fallen garantiert, wenn Fans über die besten BVB-Spieler reden."
+        },
+        {
+          "id": "bvb-09-3",
+          "type": "mc",
+          "q": "In welcher Rolle wurde Matthias Sammer 2002 mit dem BVB Meister?",
+          "options": [
+            "Als Trainer",
+            "Als Spieler",
+            "Als Sportdirektor",
+            "Als Präsident"
+          ],
+          "answer": 0,
+          "explain": "Als Spieler war er schon 1995 und 1996 Meister geworden, 2002 dann als Trainer."
+        },
+        {
+          "id": "bvb-09-4",
+          "type": "tf",
+          "q": "Marco Reus wechselte 2016 vom BVB zum FC Bayern.",
+          "answer": false,
+          "explain": "Reus blieb seinem BVB von 2012 bis 2024 treu. 2016 ging Mats Hummels nach München."
+        },
+        {
+          "id": "bvb-09-5",
+          "type": "cloze",
+          "q": "Erling Haaland kam 2020 von ___ zum BVB.",
+          "options": [
+            "RB Salzburg",
+            "Birmingham City",
+            "Manchester City",
+            "Ajax Amsterdam"
+          ],
+          "answer": 0,
+          "explain": "Aus Birmingham kam Jude Bellingham; zu Manchester City wechselte Haaland später."
+        },
+        {
+          "id": "bvb-09-6",
+          "type": "mc",
+          "q": "Welche BVB-Legende ist heute Geschäftsführer Sport des Vereins?",
+          "options": [
+            "Lars Ricken",
+            "Michael Zorc",
+            "Roman Weidenfeller",
+            "Marco Reus"
+          ],
+          "answer": 0,
+          "explain": "Der Held von 1997 verantwortet heute den sportlichen Bereich."
+        }
+      ],
+      "sources": [
+        "https://www.bvb.de/switchlanguage/to/eng/149666",
+        "https://datencenter.dfb.de/en/data-center/people/45357/player",
+        "https://fussballmuseum.de/en/hall-of-fame/men/matthias-sammer",
+        "https://en.wikipedia.org/wiki/1996_Ballon_d%27Or",
+        "https://www.foxsports.com/stories/soccer/defender-mats-hummels-leaving-borussia-dortmund-after-13-seasons",
+        "https://www.sport1.de/news/fussball/bundesliga/2024/05/echte-gansehaut-der-perfekte-bvb-abschied-fur-marco-reus",
+        "https://fourfourtwo.com/news/eintracht-frankfurt-1-borussia-dortmund-2-audacious-aubameyang-penalty-seals-dfb-pokal-crown",
+        "https://sport.sky.de/fussball/artikel/lars-ricken-wird-geschaeftsfuehrer-beim-bvb/13120784/34130"
+      ]
+    },
+    {
+      "id": "bvb-10",
+      "tier": "sollte",
+      "title": "Der Klassiker gegen Bayern",
+      "icon": "⚔️",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Mehr als ein Spitzenspiel",
+          "t": "Die Duelle mit dem FC Bayern heißen „Der Klassiker“ – angelehnt an den spanischen „Clásico“ zwischen Real Madrid und dem FC Barcelona. Sportlich ist es seit den 2010er-Jahren das Topspiel der Bundesliga. Für BVB-Fans ist Bayern der große Rivale um die Titel, emotional bleibt aber Schalke der Erzfeind."
+        },
+        {
+          "h": "Triumph und Tränen",
+          "t": "Der schönste Klassiker für Dortmunder: das Pokalfinale 2012, 5:2 gegen Bayern. Der bitterste: das Champions-League-Finale 2013 in Wembley, 1:2 – Arjen Robben traf in der 89. Minute. Und 2023 holte Bayern die Meisterschaft am letzten Spieltag nur, weil Dortmund gegen Mainz patzte."
+        },
+        {
+          "h": "Die Stars wandern nach München",
+          "t": "Was Fans besonders ärgert: Bayern holte immer wieder Dortmunder Leistungsträger – 2013 Mario Götze, 2014 Robert Lewandowski, 2016 Mats Hummels (der 2019 nach Dortmund zurückkehrte). Viele sehen darin den Versuch, den Konkurrenten gezielt zu schwächen. Wer von Dortmund nach München wechselt, braucht ein dickes Fell."
+        }
+      ],
+      "cards": [
+        {
+          "id": "bvb-10-1",
+          "type": "cloze",
+          "q": "Die Spiele zwischen dem BVB und dem FC Bayern nennt man „Der ___“.",
+          "options": [
+            "Klassiker",
+            "Gipfel",
+            "Clásico",
+            "Südgipfel"
+          ],
+          "answer": 0,
+          "explain": "„Der Klassiker“ – angelehnt an den spanischen „Clásico“."
+        },
+        {
+          "id": "bvb-10-2",
+          "type": "order",
+          "q": "Bringe diese Wechsel in die zeitliche Reihenfolge.",
+          "items": [
+            "Mario Götze geht zu Bayern",
+            "Robert Lewandowski geht zu Bayern",
+            "Mats Hummels geht zu Bayern",
+            "Mats Hummels kehrt nach Dortmund zurück"
+          ],
+          "explain": "2013, 2014, 2016 und 2019."
+        },
+        {
+          "id": "bvb-10-3",
+          "type": "tf",
+          "q": "Im Champions-League-Finale 2013 entschied Arjen Robben das Spiel kurz vor Schluss für Bayern.",
+          "answer": true,
+          "explain": "Robben traf in der 89. Minute zum 2:1 für Bayern."
+        },
+        {
+          "id": "bvb-10-4",
+          "type": "tf",
+          "q": "Der BVB hat noch nie ein Endspiel gegen den FC Bayern gewonnen.",
+          "answer": false,
+          "explain": "Im Pokalfinale 2012 gewann Dortmund 5:2 gegen Bayern."
+        },
+        {
+          "id": "bvb-10-5",
+          "type": "mc",
+          "q": "Welcher Verein ist für BVB-Fans emotional der größte Rivale?",
+          "options": [
+            "FC Schalke 04",
+            "FC Bayern München",
+            "Bayer Leverkusen",
+            "RB Leipzig"
+          ],
+          "answer": 0,
+          "explain": "Bayern ist der sportliche Rivale um Titel – der Erzfeind aber bleibt Schalke."
+        },
+        {
+          "id": "bvb-10-6",
+          "type": "flash",
+          "q": "Warum ärgern sich BVB-Fans so sehr, wenn Spieler zum FC Bayern wechseln?",
+          "a": "Weil Bayern über Jahre Leistungsträger wie Götze, Lewandowski und Hummels holte – viele Fans sehen darin den gezielten Versuch, den größten Konkurrenten zu schwächen."
+        }
+      ],
+      "sources": [
+        "https://www.bundesliga.com/en/bundesliga/news/iconic-teams-borussia-dortmund-double-winners-2011-12-klopp-lewandowski-gundogan-24944",
+        "https://www.uefa.com/uefachampionsleague/news/025e-0f9db49ce20f-6377a00b8d0f-1000--champions-league-classics-dortmund-1-2-bayern-2013",
+        "https://www.espn.co.uk/football/report/_/gameId/365094",
+        "https://www.bundesliga.com/en/bundesliga/news/borussia-dortmund-mainz-live-team-news-match-stats-champions-bellingham-reus-23583",
+        "https://web.de/magazine/sport/fussball/bundesliga/borussia-dortmund/goetze-hummels-guendogan-fuenf-rekord-abgaenge-bvb-36355394"
+      ]
+    },
+    {
+      "id": "bvb-11",
+      "tier": "sollte",
+      "title": "Schicksalsjahre: 2017 bis 2024",
+      "icon": "💔",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Der Anschlag auf den Bus",
+          "t": "Am 11. April 2017 explodierten drei Sprengsätze neben dem BVB-Mannschaftsbus, der gerade zum Champions-League-Viertelfinale gegen AS Monaco aufbrach. Verteidiger Marc Bartra erlitt einen Armbruch. Der Täter wollte mit dem Absturz der BVB-Aktie Geld verdienen. 2018 wurde er wegen versuchten Mordes zu 14 Jahren Haft verurteilt."
+        },
+        {
+          "h": "Trotzdem ein Titel",
+          "t": "Das Spiel gegen Monaco wurde schon am nächsten Abend nachgeholt – und verloren, viele Spieler standen noch unter Schock. Wenige Wochen später gewann die Mannschaft von Thomas Tuchel aber den DFB-Pokal: 2:1 gegen Eintracht Frankfurt in Berlin, Aubameyang verwandelte den entscheidenden Elfmeter."
+        },
+        {
+          "h": "Mainz 2023: das Trauma",
+          "t": "Vor dem letzten Spieltag 2022/23 lag der BVB zwei Punkte vor Bayern – ein Heimsieg gegen Mainz hätte die Meisterschaft bedeutet. Doch es wurde nur ein 2:2, Bayern gewann gleichzeitig 2:1 beim 1. FC Köln und war wegen der besseren Tordifferenz Meister. Statt Korso zum Borsigplatz gab es Tränen auf dem Rasen und den Rängen."
+        },
+        {
+          "h": "Wembley 2024",
+          "t": "Ein Jahr später stand der BVB überraschend im Champions-League-Finale – wieder in Wembley. Gegen Real Madrid war Dortmund lange besser, Niclas Füllkrug traf aber nur den Pfosten, am Ende hieß es 0:2. Kurz darauf trat Trainer Edin Terzić zurück, Mats Hummels verließ den Verein, Marco Reus hatte sich schon verabschiedet."
+        }
+      ],
+      "cards": [
+        {
+          "id": "bvb-11-1",
+          "type": "mc",
+          "q": "Wann wurde der BVB-Mannschaftsbus Ziel eines Sprengstoffanschlags?",
+          "options": [
+            "April 2017",
+            "Mai 2013",
+            "Juni 2024",
+            "März 2005"
+          ],
+          "answer": 0,
+          "explain": "Am 11. April 2017, auf dem Weg zum Viertelfinale gegen Monaco."
+        },
+        {
+          "id": "bvb-11-2",
+          "type": "mc",
+          "q": "Welches Motiv hatte der Bus-Attentäter von 2017?",
+          "options": [
+            "Er wollte mit dem Absturz der BVB-Aktie Geld verdienen",
+            "Er war ein fanatischer Fan eines Rivalen",
+            "Er wollte gegen den Stadionverkauf protestieren",
+            "Er wollte eine Spielabsage erzwingen, um Wetten zu gewinnen"
+          ],
+          "answer": 0,
+          "explain": "Er spekulierte auf einen Kurssturz der Aktie und wurde 2018 zu 14 Jahren Haft verurteilt."
+        },
+        {
+          "id": "bvb-11-3",
+          "type": "cloze",
+          "q": "Am letzten Spieltag 2023 verspielte der BVB die Meisterschaft durch ein 2:2 gegen ___.",
+          "options": [
+            "Mainz 05",
+            "den 1. FC Köln",
+            "den FC Augsburg",
+            "Borussia Mönchengladbach"
+          ],
+          "answer": 0,
+          "explain": "Gegen Mainz reichte es nur zum Remis; Bayern gewann parallel in Köln."
+        },
+        {
+          "id": "bvb-11-4",
+          "type": "mc",
+          "q": "Gegen wen verlor der BVB das Champions-League-Finale 2024 in Wembley?",
+          "options": [
+            "Real Madrid",
+            "FC Bayern",
+            "Juventus Turin",
+            "Manchester City"
+          ],
+          "answer": 0,
+          "explain": "0:2 durch Tore von Carvajal und Vinícius Júnior."
+        },
+        {
+          "id": "bvb-11-5",
+          "type": "order",
+          "q": "Bringe diese Ereignisse in die zeitliche Reihenfolge.",
+          "items": [
+            "Anschlag auf den Mannschaftsbus",
+            "Pokalsieg gegen Frankfurt unter Tuchel",
+            "Meisterschaft am letzten Spieltag verspielt",
+            "Champions-League-Finale gegen Real Madrid"
+          ],
+          "explain": "April 2017, Mai 2017, Mai 2023, Juni 2024."
+        },
+        {
+          "id": "bvb-11-6",
+          "type": "tf",
+          "q": "Im Finale 2024 brachte Niclas Füllkrug den BVB in Führung, doch Real drehte das Spiel.",
+          "answer": false,
+          "explain": "Füllkrug traf nur den Pfosten – der BVB blieb ohne Tor und verlor 0:2."
+        }
+      ],
+      "sources": [
+        "https://www.lto.de/recht/nachrichten/n/lg-dortmund-14-jahre-haft-anschlag-mannschaftsbus-bvb",
+        "https://www.goal.com/de/meldungen/urteil-bvb-attentaeter-14-jahre-haft-anschlag-bus/fywybem6f5p511aocskedfx8w",
+        "https://thescore.com/bund/news/1308924",
+        "https://www.sport1.de/news/fussball/bundesliga/2023/05/bundesliga-bvb-im-tal-der-tranen-dortmund-patzt-gegen-mainz-bayern-ist-meister",
+        "https://www.eurosport.com/football/bundesliga/2022-2023/borussia-dortmund-2-2-mainz-bundesliga-title-dream-crumbles-on-final-day-as-hosts-held-to-draw_sto9623540/story.shtml",
+        "https://www.uefa.com/uefachampionsleague/news/028e-1b07dd59e481-267ca46dfcf2-1000--real-gewinnt-erneut-die-champions-league-bvb-lasst-zu-viel-l/",
+        "https://www.cbssports.com/soccer/news/borussia-dortmund-manager-edin-terzic-part-ways-after-uefa-champions-league-final-run",
+        "https://www.foxsports.com/stories/soccer/defender-mats-hummels-leaving-borussia-dortmund-after-13-seasons"
+      ]
+    },
+    {
+      "id": "bvb-12",
+      "tier": "sollte",
+      "title": "Fankultur: Echte Liebe und Biene Emma",
+      "icon": "💛",
+      "volatile": false,
+      "story": [
+        {
+          "h": "„Echte Liebe“",
+          "t": "Der Slogan des BVB lautet „Echte Liebe“. Er beschreibt, wie viele Fans empfinden: Borussia ist kein Hobby, sondern Familie und Heimat. Das Stadion ist fast immer ausverkauft, auch in mageren Jahren. Weil der Verein den Slogan auch kräftig vermarktet, sehen ihn manche Fans allerdings mit gemischten Gefühlen."
+        },
+        {
+          "h": "Emma, die Biene",
+          "t": "Das Maskottchen ist eine Biene namens Emma – passend zu Schwarz-Gelb. Der Name ist eine Verbeugung vor Lothar Emmerich, dem Torjäger der 1960er-Jahre, den alle nur „Emma“ nannten. Seit 2005 tanzt Emma am Spielfeldrand und ist vor allem bei Kindern der Star."
+        },
+        {
+          "h": "Wie BVB-Fans ticken",
+          "t": "BVB-Fans sind stolz auf das Ruhrgebiet, die Süd und ihre Treue. Sie lieben Spieler, die sich für den Verein zerreißen, und verzeihen einen Wechsel nach München nur schwer. Gegnerische Fans, vor allem Schalker, schimpfen Dortmunder gern „Zecken“ – ein Schimpfwort, das du als Gast besser nie benutzt."
+        }
+      ],
+      "cards": [
+        {
+          "id": "bvb-12-1",
+          "type": "cloze",
+          "q": "Der Slogan des BVB lautet „___ Liebe“.",
+          "options": [
+            "Echte",
+            "Wahre",
+            "Ewige",
+            "Große"
+          ],
+          "answer": 0,
+          "explain": "„Echte Liebe“ steht für die enge Bindung zwischen Verein und Fans."
+        },
+        {
+          "id": "bvb-12-2",
+          "type": "mc",
+          "q": "Welches Tier ist das BVB-Maskottchen Emma?",
+          "options": [
+            "Eine Biene",
+            "Eine Wespe",
+            "Ein Tiger",
+            "Ein Kanarienvogel"
+          ],
+          "answer": 0,
+          "explain": "Eine schwarz-gelbe Biene – seit 2005 im Einsatz."
+        },
+        {
+          "id": "bvb-12-3",
+          "type": "mc",
+          "q": "Nach wem ist das Maskottchen Emma benannt?",
+          "options": [
+            "Nach Torjäger Lothar Emmerich",
+            "Nach der Frau eines Vereinsgründers",
+            "Nach einer Dortmunder Brauerei",
+            "Nach der ersten Stadionsprecherin"
+          ],
+          "answer": 0,
+          "explain": "Lothar Emmerich, Torjäger der 1960er, wurde von allen „Emma“ genannt."
+        },
+        {
+          "id": "bvb-12-4",
+          "type": "tf",
+          "q": "„Zecken“ ist ein liebevoller Spitzname, den BVB-Fans für sich selbst verwenden.",
+          "answer": false,
+          "explain": "Es ist ein Schimpfwort, vor allem von Schalke-Fans – also tabu."
+        },
+        {
+          "id": "bvb-12-5",
+          "type": "flash",
+          "q": "Was steckt hinter dem BVB-Slogan „Echte Liebe“?",
+          "a": "Das Gefühl vieler Fans, dass Borussia Familie und Heimat ist – Treue auch in schlechten Zeiten, ein fast immer ausverkauftes Stadion. Weil der Slogan stark vermarktet wird, sehen ihn manche Fans auch kritisch."
+        }
+      ],
+      "sources": [
+        "https://www.bvb.de/de/de/der-bvb/glossar/emma.html",
+        "https://bvb.de/de/en/borussia-dortmund/glossary/emma.html",
+        "https://thehardtackle.com/2013/borussia-dortmund-and-the-manufacturing-of-true-love/?noamp=mobile",
+        "https://opendata.uni-halle.de/bitstream/1981185920/13271/1/BA_BVB_Echte%20Liebe_2013_10_15_KuM_Thomas_Dunkel.pdf",
+        "https://www.kuechenfibel.de/faq/warum-nennen-schalker-dortmunder-zecken"
+      ]
+    },
+    {
+      "id": "bvb-13",
+      "tier": "kann",
+      "title": "Die Trainer der Vereinsgeschichte",
+      "icon": "🧢",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Die Titeltrainer",
+          "t": "Ottmar Hitzfeld (1991–1997) machte den BVB 1995 und 1996 zum Meister und gewann 1997 die Champions League. Matthias Sammer holte 2002 als Trainer die Meisterschaft. Jürgen Klopp (2008–2015) brachte zwei Meistertitel und das Double 2012. Hitzfeld und Klopp gelten als die beiden großen Trainerlegenden des Vereins."
+        },
+        {
+          "h": "Nach Klopp",
+          "t": "Thomas Tuchel (2015–2017) gewann 2017 den DFB-Pokal und ging danach. Lucien Favre führte Dortmund zweimal auf Platz zwei. Edin Terzić, selbst BVB-Fan aus der Region, holte 2021 als Interimstrainer den Pokal, kehrte 2022 zurück und führte den Verein bis ins Finale 2024 – danach trat er zurück."
+        },
+        {
+          "h": "Die jüngste Zeit",
+          "t": "Nach Terzić übernahm 2024 der frühere BVB-Profi Nuri Şahin, wurde aber schon im Januar 2025 entlassen. Seit Februar 2025 ist Niko Kovač im Amt (Stand Dezember 2026). Er rettete 2024/25 mit einer Aufholjagd noch Platz vier und erreichte bei der Klub-WM 2025 in den USA das Viertelfinale, wo Real Madrid mit 3:2 knapp gewann."
+        }
+      ],
+      "cards": [
+        {
+          "id": "bvb-13-1",
+          "type": "match",
+          "q": "Ordne jedem Trainer seinen größten BVB-Moment zu.",
+          "pairs": [
+            [
+              "Ottmar Hitzfeld",
+              "Champions League 1997"
+            ],
+            [
+              "Jürgen Klopp",
+              "Double 2012"
+            ],
+            [
+              "Thomas Tuchel",
+              "DFB-Pokal 2017"
+            ],
+            [
+              "Edin Terzić",
+              "Champions-League-Finale 2024"
+            ]
+          ],
+          "explain": "Hitzfeld und Klopp sind die großen Titeltrainer; Tuchel und Terzić holten jeweils einen Pokal."
+        },
+        {
+          "id": "bvb-13-2",
+          "type": "order",
+          "q": "Bringe diese BVB-Trainer in die zeitliche Reihenfolge.",
+          "items": [
+            "Ottmar Hitzfeld",
+            "Jürgen Klopp",
+            "Thomas Tuchel",
+            "Nuri Şahin",
+            "Niko Kovač"
+          ],
+          "explain": "Hitzfeld (ab 1991), Klopp (ab 2008), Tuchel (ab 2015), Şahin (2024), Kovač (seit 2025).",
+          "volatile": true
+        },
+        {
+          "id": "bvb-13-3",
+          "type": "tf",
+          "q": "Edin Terzić gewann den DFB-Pokal 2021 als Interimstrainer.",
+          "answer": true,
+          "explain": "Danach kehrte er 2022 als Cheftrainer zurück."
+        },
+        {
+          "id": "bvb-13-4",
+          "type": "mc",
+          "q": "Unter welchem Trainer wurde der BVB 2002 Meister?",
+          "options": [
+            "Matthias Sammer",
+            "Ottmar Hitzfeld",
+            "Jürgen Klopp",
+            "Lucien Favre"
+          ],
+          "answer": 0,
+          "explain": "Sammer war zuvor schon als Spieler mit dem BVB Meister geworden."
+        },
+        {
+          "id": "bvb-13-5",
+          "type": "tf",
+          "q": "Nuri Şahin war mehrere Jahre Cheftrainer des BVB.",
+          "answer": false,
+          "explain": "Şahin übernahm 2024 und wurde schon im Januar 2025 entlassen."
+        },
+        {
+          "id": "bvb-13-6",
+          "type": "mc",
+          "q": "Gegen wen schied der BVB bei der Klub-WM 2025 im Viertelfinale aus?",
+          "options": [
+            "Real Madrid",
+            "Paris Saint-Germain",
+            "FC Chelsea",
+            "Inter Mailand"
+          ],
+          "answer": 0,
+          "explain": "Real gewann in New Jersey knapp mit 3:2."
+        }
+      ],
+      "sources": [
+        "https://www.bundesliga.com/en/bundesliga/news/history-of-borussia-dortmund-head-coaches-klopp-tuchel-hitzfeld-34802",
+        "https://www.bvb.de/de/de/aktuelles/news/news.html/News/Uebersicht/Ottmar-Hitzfeld-feiert-seinen-75.-Geburtstag.html",
+        "https://fussballmuseum.de/en/hall-of-fame/men/matthias-sammer",
+        "https://www.dfb.de/news/detail/41-gegen-leipzig-im-video-dortmund-feiert-fuenften-pokalsieg-227422/",
+        "https://www.cbssports.com/soccer/news/borussia-dortmund-manager-edin-terzic-part-ways-after-uefa-champions-league-final-run",
+        "https://www.zdfheute.de/sport/bundesliga-borussia-dortmund-trainer-sahin-entlassen-100.html",
+        "https://www.zdfheute.de/sport/bundesliga-bvb-dortmund-kovac-saisonbilanz-2024-25-100.html",
+        "https://www.bvb.de/de/en/news/news-overview/news.html/2025/7/6/A-crazy-finale-brings-no-happy-ending-as-BVB-lose-3-2-to-Real-Madrid.html",
+        "https://www.fussballdaten.de/vereine/borussia-dortmund/trainer/"
+      ]
+    },
+    {
+      "id": "bvb-14",
+      "tier": "kann",
+      "title": "Talentschmiede und Rekordverkäufe",
+      "icon": "💰",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Das Dortmunder Geschäftsmodell",
+          "t": "Finanziell kann der BVB nicht mit dem FC Bayern oder der Premier League mithalten. Darum setzt er auf ein klares Modell: junge Talente früh holen, ihnen viel Spielzeit geben und sie später teuer verkaufen. Für viele Top-Talente gilt Dortmund deshalb als ideales Sprungbrett zu den ganz großen Klubs."
+        },
+        {
+          "h": "Die Rekordverkäufe",
+          "t": "Die teuersten Abgänge der Vereinsgeschichte: Ousmane Dembélé ging 2017 zum FC Barcelona, Jude Bellingham 2023 zu Real Madrid – beide für jeweils mehr als 100 Millionen Euro. Dazu kommen Jadon Sancho (2021 zu Manchester United) und Erling Haaland (2022 zu Manchester City)."
+        },
+        {
+          "h": "Die Kehrseite",
+          "t": "Das Modell hat seinen Preis: Wer seine besten Spieler regelmäßig verkauft, muss jedes Jahr neu aufbauen – das kostet Konstanz im Titelrennen. Auch 2026 ging mit Karim Adeyemi wieder ein bekannter Name zum FC Barcelona, während junge Neue nachrückten. Für Fans heißt das: Freu dich über Talente, aber häng dein Herz nicht zu sehr an sie."
+        }
+      ],
+      "cards": [
+        {
+          "id": "bvb-14-1",
+          "type": "mc",
+          "q": "Welcher Spieler wechselte 2023 für über 100 Millionen Euro vom BVB zu Real Madrid?",
+          "options": [
+            "Jude Bellingham",
+            "Erling Haaland",
+            "Jadon Sancho",
+            "Ousmane Dembélé"
+          ],
+          "answer": 0,
+          "explain": "Bellingham war mit 17 aus Birmingham gekommen und wurde in Dortmund zum Weltstar."
+        },
+        {
+          "id": "bvb-14-2",
+          "type": "match",
+          "q": "Ordne jedem Ex-BVB-Star seinen neuen Verein zu.",
+          "pairs": [
+            [
+              "Ousmane Dembélé",
+              "FC Barcelona (2017)"
+            ],
+            [
+              "Jadon Sancho",
+              "Manchester United (2021)"
+            ],
+            [
+              "Erling Haaland",
+              "Manchester City (2022)"
+            ],
+            [
+              "Jude Bellingham",
+              "Real Madrid (2023)"
+            ]
+          ],
+          "explain": "Dembélé und Bellingham sind die beiden Rekordverkäufe mit jeweils über 100 Millionen Euro."
+        },
+        {
+          "id": "bvb-14-3",
+          "type": "tf",
+          "q": "Der BVB hält seine Stars normalerweise bis zum Karriereende und verkauft sie nicht.",
+          "answer": false,
+          "explain": "Im Gegenteil: Talente entwickeln und teuer verkaufen ist Kern des Dortmunder Modells."
+        },
+        {
+          "id": "bvb-14-4",
+          "type": "cloze",
+          "q": "Das Dortmunder Modell: junge Talente holen, entwickeln und später ___.",
+          "options": [
+            "teuer verkaufen",
+            "ablösefrei ziehen lassen",
+            "dauerhaft verleihen",
+            "in die zweite Mannschaft schicken"
+          ],
+          "answer": 0,
+          "explain": "So finanziert der BVB seine Konkurrenzfähigkeit gegen reichere Klubs."
+        },
+        {
+          "id": "bvb-14-5",
+          "type": "flash",
+          "q": "Warum wechseln viele Top-Talente gern zum BVB?",
+          "a": "Weil sie dort früh Spielzeit auf höchstem Niveau bekommen, auch in der Champions League – und Dortmund als Sprungbrett zu den größten Klubs Europas gilt."
+        },
+        {
+          "id": "bvb-14-6",
+          "type": "mc",
+          "q": "Zu welchem Verein wechselte Karim Adeyemi im Sommer 2026?",
+          "options": [
+            "FC Barcelona",
+            "Real Madrid",
+            "Ajax Amsterdam",
+            "Manchester City"
+          ],
+          "answer": 0,
+          "explain": "Adeyemi ging im Juli 2026 zum FC Barcelona – ein weiterer Verkauf nach dem Dortmunder Modell."
+        }
+      ],
+      "sources": [
+        "https://www.goal.com/en/lists/top-10-players-sold-big-money-borussia-dortmund/bltebf80738d8bcfc50",
+        "https://www.90min.de/wo-wurde-sich-maxi-beier-einreihen-die-teuerste-bvb-verkaufe",
+        "https://www.sport1.de/news/fussball/bundesliga/2023/06/1-milliarde-euro-titelloser-bvb-verkauft-sich-reich",
+        "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/7/23/Karim-Adeyemi-wechselt-zum-FC-Barcelona.html",
+        "https://www.sportschau.de/fussball/bundesliga/die-transfers-borussia-dortmund-bvb-zur-saison-2026-27,wechselboerse-borussia-dortmund-saison-26-27-100.html"
+      ]
+    },
+    {
+      "id": "bvb-15",
+      "tier": "kann",
+      "title": "Wer den BVB führt",
+      "icon": "🏢",
+      "volatile": true,
+      "story": [
+        {
+          "h": "Verein und Firma",
+          "t": "Der BVB hat zwei Teile: den eingetragenen Verein mit seinen Mitgliedern und die börsennotierte Profifußball-Gesellschaft (eine GmbH & Co. KGaA). Präsident des Vereins ist seit November 2025 Hans-Joachim Watzke. Er trat ohne Gegenkandidat an, bekam aber nur rund 59 Prozent der Stimmen – ein deutlicher Denkzettel der Mitglieder. Stand Dezember 2026 ist er weiter im Amt."
+        },
+        {
+          "h": "Die Chefs im Tagesgeschäft",
+          "t": "Stand Dezember 2026: Carsten Cramer ist Sprecher der Geschäftsführung und verantwortet unter anderem Marketing und Strategie. Für den Sport ist seit 2024 Geschäftsführer Lars Ricken zuständig – ja, der Ricken vom Heber 1997. Sportdirektor ist seit März 2026 Ole Book, der von der SV Elversberg kam und Sebastian Kehl ablöste."
+        }
+      ],
+      "cards": [
+        {
+          "id": "bvb-15-1",
+          "type": "mc",
+          "q": "Wer ist (Stand Dezember 2026) Präsident von Borussia Dortmund?",
+          "options": [
+            "Hans-Joachim Watzke",
+            "Reinhard Rauball",
+            "Lars Ricken",
+            "Carsten Cramer"
+          ],
+          "answer": 0,
+          "explain": "Watzke wurde im November 2025 gewählt – nach fast 20 Jahren als Geschäftsführer.",
+          "volatile": true
+        },
+        {
+          "id": "bvb-15-2",
+          "type": "match",
+          "q": "Ordne die BVB-Funktionäre (Stand Dezember 2026) ihrem Amt zu.",
+          "pairs": [
+            [
+              "Hans-Joachim Watzke",
+              "Präsident"
+            ],
+            [
+              "Carsten Cramer",
+              "Sprecher der Geschäftsführung"
+            ],
+            [
+              "Lars Ricken",
+              "Geschäftsführer Sport"
+            ],
+            [
+              "Ole Book",
+              "Sportdirektor"
+            ]
+          ],
+          "explain": "Präsident führt den Verein, Cramer und Ricken die Profifußball-Gesellschaft, Book kümmert sich um Kader und Transfers.",
+          "volatile": true
+        },
+        {
+          "id": "bvb-15-3",
+          "type": "tf",
+          "q": "Die Profifußball-Gesellschaft des BVB ist an der Börse notiert.",
+          "answer": true,
+          "explain": "Seit dem Börsengang im Jahr 2000 – als erster deutscher Klub.",
+          "volatile": true
+        },
+        {
+          "id": "bvb-15-4",
+          "type": "cloze",
+          "q": "Sportdirektor Ole Book kam im März 2026 von der ___ zum BVB.",
+          "options": [
+            "SV Elversberg",
+            "SC Paderborn",
+            "Hannover 96",
+            "1. FC Heidenheim"
+          ],
+          "answer": 0,
+          "explain": "Book war in Elversberg zuletzt Sportvorstand; in Dortmund folgte er auf Sebastian Kehl.",
+          "volatile": true
+        },
+        {
+          "id": "bvb-15-5",
+          "type": "tf",
+          "q": "Watzke wurde im November 2025 mit über 90 Prozent der Stimmen zum Präsidenten gewählt.",
+          "answer": false,
+          "explain": "Es waren nur rund 59 Prozent – obwohl er keinen Gegenkandidaten hatte.",
+          "volatile": true
+        },
+        {
+          "id": "bvb-15-6",
+          "type": "mc",
+          "q": "Wen löste Ole Book 2026 als Sportdirektor ab?",
+          "options": [
+            "Sebastian Kehl",
+            "Michael Zorc",
+            "Lars Ricken",
+            "Matthias Sammer"
+          ],
+          "answer": 0,
+          "explain": "Der BVB trennte sich im März 2026 von Kehl und präsentierte einen Tag später Book.",
+          "volatile": true
+        }
+      ],
+      "sources": [
+        "https://www.bvb.de/de/de/aktuelles/news/news.html/2025/11/23/Mitgliederversammlung-waehlt-Hans-Joachim-Watzke-zum-BVB-Praesidenten.html",
+        "https://www.sportschau.de/regional/wdr/wdr-bvb-waehlt-watzke-mit-knapper-mehrheit-zum-neuen-praesidenten-100.html",
+        "https://www.sport1.de/news/fussball/bundesliga/2025/11/bundesliga-neuer-bvb-boss-fix",
+        "https://www.t-online.de/sport/fussball/bundesliga/id_100391034/borussia-dortmund-nachfolger-von-hans-joachim-watzk-steht-fest.html",
+        "https://www.bvb.de/switchlanguage/to/eng/238778",
+        "https://www.kicker.de/start-schon-am-mittwoch-book-wird-bvb-sportdirektor-1204385/artikel",
+        "https://www.sport1.de/news/fussball/bundesliga/2026/03/offiziell-kehl-nachfolger-gefunden"
+      ]
+    }
+  ],
+  "smalltalk": {
+    "terms": [
+      {
+        "id": "bvb-t-schwarzgelbe",
+        "term": "Die Schwarzgelben",
+        "meaning": "Spitzname für den BVB nach den Vereinsfarben Schwarz und Gelb",
+        "example": "Die Schwarzgelben stehen zu Weihnachten oben – wer hätte das gedacht?"
+      },
+      {
+        "id": "bvb-t-gelbe-wand",
+        "term": "Gelbe Wand",
+        "meaning": "Die Südtribüne im Dortmunder Stadion, rund 25.000 Stehplätze, größte Stehtribüne Europas",
+        "example": "Wenn die Gelbe Wand singt, kriegst du sogar im Fernsehen Gänsehaut."
+      },
+      {
+        "id": "bvb-t-sued",
+        "term": "Die Süd",
+        "meaning": "Fan-Kurzform für die Südtribüne",
+        "example": "Stehst du auf der Süd oder hast du einen Sitzplatz?"
+      },
+      {
+        "id": "bvb-t-westfalenstadion",
+        "term": "Westfalenstadion",
+        "meaning": "Ursprünglicher und unter Fans bis heute gängiger Name des Signal Iduna Parks",
+        "example": "Ich war letztes Jahr zum ersten Mal im Westfalenstadion."
+      },
+      {
+        "id": "bvb-t-revierderby",
+        "term": "Revierderby",
+        "meaning": "Das Duell BVB gegen Schalke 04 – die größte Rivalität im Ruhrgebiet",
+        "example": "Endlich ist Schalke wieder oben – das Revierderby hat echt gefehlt."
+      },
+      {
+        "id": "bvb-t-klassiker",
+        "term": "Der Klassiker",
+        "meaning": "Das Spitzenspiel BVB gegen FC Bayern, angelehnt an den spanischen Clásico",
+        "example": "Im Klassiker ist es meistens Bayern, das am Ende jubelt."
+      },
+      {
+        "id": "bvb-t-luedenscheid-nord",
+        "term": "Lüdenscheid-Nord",
+        "meaning": "Spottname von Schalke-Fans für Dortmund – als BVB-Fan sagt man das nie",
+        "example": "Wenn jemand „Lüdenscheid-Nord“ sagt, weißt du sofort: Das ist ein Schalker."
+      },
+      {
+        "id": "bvb-t-herne-west",
+        "term": "Herne-West",
+        "meaning": "Spottname von BVB-Fans für Gelsenkirchen bzw. Schalke",
+        "example": "Am Samstag geht's nach Herne-West – Derbyzeit!"
+      },
+      {
+        "id": "bvb-t-echte-liebe",
+        "term": "Echte Liebe",
+        "meaning": "Offizieller Slogan des BVB für die enge Bindung zwischen Verein und Fans",
+        "example": "Echte Liebe eben – auch nach dem 2:5 in Frankfurt sind alle wieder da."
+      },
+      {
+        "id": "bvb-t-emma",
+        "term": "Emma",
+        "meaning": "Die Biene, das Maskottchen des BVB, benannt nach Torjäger Lothar „Emma“ Emmerich",
+        "example": "Meine Kinder wollen nur ins Stadion, um Emma zu sehen."
+      },
+      {
+        "id": "bvb-t-borsigplatz",
+        "term": "Borsigplatz",
+        "meaning": "Gründungsort des BVB in der Nordstadt, Ziel des Korsos nach Titeln",
+        "example": "Wenn wir Meister werden, sehen wir uns am Borsigplatz."
+      },
+      {
+        "id": "bvb-t-kloppo",
+        "term": "Kloppo",
+        "meaning": "Liebevoller Spitzname für Jürgen Klopp, Meistertrainer 2011 und 2012",
+        "example": "So einen Vollgas-Fußball wie unter Kloppo will ich wieder sehen."
+      },
+      {
+        "id": "bvb-t-aki",
+        "term": "Aki",
+        "meaning": "Spitzname von Hans-Joachim Watzke, Retter von 2005 und heute Präsident",
+        "example": "Ohne Aki gäbe es den BVB heute vielleicht gar nicht mehr."
+      }
+    ],
+    "phrases": [
+      {
+        "id": "bvb-p-01",
+        "situation": "Jemand spricht über den Derbysieg im Dezember 2026",
+        "say": "Endlich wieder Derby – und dann gleich ein 1:0 auf Schalke. Besser hätte die Rückkehr der Blauen nicht laufen können.",
+        "why": "Das erste Derby nach Schalkes Aufstieg gewann der BVB am 6. Dezember 2026 – Guirassy traf."
+      },
+      {
+        "id": "bvb-p-02",
+        "situation": "Ein Fan schwärmt von der Tabellenführung",
+        "say": "Oben stehen zu Weihnachten ist schön – aber nach Mainz 2023 glaube ich erst dran, wenn die Schale am Borsigplatz ist.",
+        "why": "Zeigt, dass du das Trauma vom letzten Spieltag 2023 kennst – BVB-Fans sind gebrannte Kinder."
+      },
+      {
+        "id": "bvb-p-03",
+        "situation": "Gespräch über den Stadionbesuch",
+        "say": "Einmal im Leben musst du auf der Süd stehen, wenn „You'll Never Walk Alone“ läuft.",
+        "why": "Die Südtribüne und das Lied vor dem Anpfiff sind der Stolz jedes BVB-Fans."
+      },
+      {
+        "id": "bvb-p-04",
+        "situation": "Jemand erinnert sich an die großen Zeiten",
+        "say": "Riedle, Riedle, Ricken – München 1997 vergisst hier keiner.",
+        "why": "Die drei Tore im Champions-League-Finale 1997 gegen Juventus kennt jeder Dortmunder."
+      },
+      {
+        "id": "bvb-p-05",
+        "situation": "Das Gespräch kommt auf Jürgen Klopp",
+        "say": "Das Pokalfinale 2012, 5:2 gegen Bayern – so einen Abend gibt's nur alle paar Jahrzehnte.",
+        "why": "Der Höhepunkt der Klopp-Ära und der schönste Klassiker aus BVB-Sicht."
+      },
+      {
+        "id": "bvb-p-06",
+        "situation": "Ein Fan ärgert sich über einen Abgang",
+        "say": "Wer bei uns richtig gut spielt, ist halt irgendwann in Madrid oder Barcelona – siehe Bellingham und Adeyemi.",
+        "why": "Zeigt, dass du das Geschäftsmodell Talentschmiede verstehst."
+      }
+    ],
+    "donts": [
+      {
+        "id": "bvb-d-01",
+        "dont": "Schalke loben oder in Blau ins Stadion kommen",
+        "why": "Schalke ist der Erzfeind – Königsblau ist in Dortmund die falsche Farbe."
+      },
+      {
+        "id": "bvb-d-02",
+        "dont": "Dortmund „Lüdenscheid-Nord“ nennen oder BVB-Fans als „Zecken“ bezeichnen",
+        "why": "Das sind Schimpfwörter der Schalker und gelten als Beleidigung."
+      },
+      {
+        "id": "bvb-d-03",
+        "dont": "Über den verspielten Titel 2023 gegen Mainz witzeln",
+        "why": "Der letzte Spieltag 2023 ist für viele Fans ein echtes Trauma."
+      },
+      {
+        "id": "bvb-d-04",
+        "dont": "Spieler loben, die vom BVB direkt zum FC Bayern gewechselt sind",
+        "why": "Wechsel nach München wie bei Götze, Lewandowski oder Hummels haben viele Fans als Verrat empfunden."
+      }
+    ]
+  }
+}

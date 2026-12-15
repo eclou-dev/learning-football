@@ -1,0 +1,2215 @@
+{
+  "area": "koeln",
+  "title": "1. FC Köln",
+  "stand": "2026-12-15",
+  "lessons": [
+    {
+      "id": "koeln-01",
+      "tier": "muss",
+      "title": "Steckbrief: Wer ist der FC?",
+      "icon": "🔴",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Geboren 1948",
+          "t": "Der 1. FC Köln entstand am 13. Februar 1948 aus einer Fusion: Der Kölner BC 01 und die SpVgg Sülz 07 taten sich zusammen. Die „1.“ im Namen war eine Kampfansage – man wollte der erste Fußballclub der Stadt sein. Treibende Kraft war Franz Kremer, der erste Präsident. Heute hat der FC weit über 150.000 Mitglieder und gehört damit zu den größten Vereinen Deutschlands."
+        },
+        {
+          "h": "Rot-Weiß und drei Spitznamen",
+          "t": "Die Vereinsfarben sind Rot und Weiß – wie die Farben der Stadt. Fans sagen fast nie „1. FC Köln“, sondern „Effzeh“: So klingt „FC“, wenn man es ausspricht. Wegen des Maskottchens heißen die Spieler „Geißböcke“. Und weil der Club so unberechenbar ist – heute top, morgen Flop –, nennt man ihn liebevoll-genervt „die launische Diva“."
+        },
+        {
+          "h": "Heimat Müngersdorf",
+          "t": "Der FC spielt im RheinEnergieStadion im Stadtteil Müngersdorf im Kölner Westen. Viele sagen noch „Müngersdorfer Stadion“ – so hieß die alte Arena an derselben Stelle. Für die WM 2006 wurde sie neu gebaut und fasst bei Bundesligaspielen rund 50.000 Zuschauer. Das Stadion ist fast immer voll, Tickets sind in Köln heiß begehrt."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-01-1",
+          "type": "mc",
+          "q": "In welchem Jahr wurde der 1. FC Köln gegründet?",
+          "options": [
+            "1948",
+            "1901",
+            "1963",
+            "1907"
+          ],
+          "answer": 0,
+          "explain": "Am 13. Februar 1948 fusionierten der Kölner BC 01 und die SpVgg Sülz 07. 1901 und 1907 sind die Gründungsjahre der Vorgängervereine, 1963 startete die Bundesliga."
+        },
+        {
+          "id": "koeln-01-2",
+          "type": "cloze",
+          "q": "Ausgesprochen wird aus „FC“ der Spitzname ___.",
+          "options": [
+            "Effzeh",
+            "Geißbock",
+            "Kölle",
+            "Diva"
+          ],
+          "answer": 0,
+          "explain": "„Effzeh“ ist einfach „FC“, so geschrieben, wie man es spricht – der wichtigste Spitzname des Vereins."
+        },
+        {
+          "id": "koeln-01-3",
+          "type": "mc",
+          "q": "In welchem Kölner Stadtteil steht das Stadion des FC?",
+          "options": [
+            "Müngersdorf",
+            "Deutz",
+            "Sülz",
+            "Ehrenfeld"
+          ],
+          "answer": 0,
+          "explain": "Das RheinEnergieStadion steht in Müngersdorf – deshalb sagen viele noch „Müngersdorfer Stadion“."
+        },
+        {
+          "id": "koeln-01-4",
+          "type": "mc",
+          "q": "Aus welchen Vereinen entstand der FC 1948?",
+          "options": [
+            "Kölner BC 01 und SpVgg Sülz 07",
+            "Fortuna Köln und Viktoria Köln",
+            "Kölner BC 01 und Fortuna Köln",
+            "SpVgg Sülz 07 und Viktoria Köln"
+          ],
+          "answer": 0,
+          "explain": "Der Kölner BC 01 und die SpVgg Sülz 07 fusionierten. Fortuna und Viktoria Köln sind eigenständige Stadtrivalen."
+        },
+        {
+          "id": "koeln-01-5",
+          "type": "flash",
+          "q": "Warum nennt man den FC „die launische Diva“?",
+          "a": "Weil er so unberechenbar ist: Auf starke Phasen folgen oft überraschende Abstürze – und umgekehrt."
+        }
+      ],
+      "sources": [
+        "https://fc-koeln.de/en/club/about-the-club/history-and-honours",
+        "https://inside.fifa.com/de/news/der-domstadt-klub-feiert-70-geburtstag",
+        "https://en.wikipedia.org/wiki/RheinEnergieStadion",
+        "https://datencenter.dfb.de/datencenter/vereine/1-fc-koeln-e-v"
+      ]
+    },
+    {
+      "id": "koeln-02",
+      "tier": "muss",
+      "title": "Geißbock Hennes",
+      "icon": "🐐",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Ein Geschenk aus dem Zirkus",
+          "t": "1950 schenkte Zirkusdirektorin Carola Williams dem FC auf einer Karnevalssitzung einen jungen Geißbock – als Glücksbringer, denn der Verein hatte noch kein Maskottchen. Noch am selben Abend bekam er seinen Namen: Hennes, nach dem damaligen Trainer Hennes Weisweiler. Seitdem trägt jeder Nachfolger diesen Namen, mit einer römischen Ziffer dahinter."
+        },
+        {
+          "h": "Hennes IX. – der aktuelle Bock",
+          "t": "Seit 2019 ist Hennes IX. im Amt, also schon die neunte Generation. Er wohnt im Kölner Zoo und wird zu Heimspielen ins Stadion gebracht, wo er am Spielfeldrand steht. Hennes gilt als erstes lebendes Maskottchen der Bundesliga. Tierschützer kritisieren die Stadionbesuche allerdings immer wieder."
+        },
+        {
+          "h": "Der Bock ist überall",
+          "t": "Der Geißbock steht im Vereinswappen neben dem Kölner Dom. Er gibt den Spielern ihren Spitznamen „Geißböcke“ und dem Vereinsheim seinen Namen: Geißbockheim. Wer mit Fans redet, kommt an Hennes nicht vorbei – zu fragen, wie es ihm geht, ist ein sicherer Eisbrecher."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-02-1",
+          "type": "mc",
+          "q": "Wie heißt das Maskottchen des 1. FC Köln?",
+          "options": [
+            "Hennes",
+            "Jünter",
+            "Erwin",
+            "Bernie"
+          ],
+          "answer": 0,
+          "explain": "Hennes ist ein echter Geißbock. Jünter ist das Fohlen von Gladbach, Erwin gehört zu Schalke, Bernie zu Bayern."
+        },
+        {
+          "id": "koeln-02-2",
+          "type": "mc",
+          "q": "Welcher Hennes ist seit 2019 im Amt?",
+          "options": [
+            "Hennes IX.",
+            "Hennes VIII.",
+            "Hennes I.",
+            "Hennes XII."
+          ],
+          "answer": 0,
+          "explain": "Hennes IX. ist die neunte Generation – er löste 2019 Hennes VIII. ab."
+        },
+        {
+          "id": "koeln-02-3",
+          "type": "cloze",
+          "q": "Benannt wurde der Geißbock nach dem damaligen Trainer Hennes ___.",
+          "options": [
+            "Weisweiler",
+            "Overath",
+            "Kremer",
+            "Löhr"
+          ],
+          "answer": 0,
+          "explain": "Hennes Weisweiler war 1950 Trainer – und holte später als Trainer 1978 das Double mit dem FC."
+        },
+        {
+          "id": "koeln-02-4",
+          "type": "tf",
+          "q": "Hennes lebt auf dem Trainingsgelände am Geißbockheim.",
+          "answer": false,
+          "explain": "Falsch: Hennes IX. wohnt im Kölner Zoo. Das Geißbockheim ist nur nach ihm benannt."
+        }
+      ],
+      "sources": [
+        "https://fc.de/en/club/about-the-club/hennes-the-mascot-of-1-fc-koeln",
+        "https://koeln.mitvergnuegen.com/koelnhaktnach/fc-koeln-geissbock-maskottchen",
+        "https://bundesliga.com/en/bundesliga/news/hennes-goat-cologne-living-mascot-25002",
+        "https://www.koeln.de/aktuelles/geissbock-hennes-ix-wird-zum-em-orakel-49354/"
+      ]
+    },
+    {
+      "id": "koeln-03",
+      "tier": "muss",
+      "title": "Die Hymne: Mer stonn zo dir",
+      "icon": "🎶",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Gänsehaut vor dem Anpfiff",
+          "t": "Vor jedem Heimspiel singt das ganze Stadion die Vereinshymne „Mer stonn zo dir, FC Kölle“ – auf Hochdeutsch: „Wir stehen zu dir, FC Köln“. Aufgenommen hat sie die Kölner Band Höhner, erschienen ist sie 1998. Die Melodie stammt vom schottischen Lied „Loch Lomond“, das in Deutschland vor allem durch die Band Runrig bekannt wurde. Schals hoch, alle singen mit."
+        },
+        {
+          "h": "Ein Treueschwur",
+          "t": "Die Hymne ist ein Versprechen: Egal, ob der FC gewinnt oder absteigt – man steht zu ihm. Das passt zur wechselhaften Geschichte des Clubs, denn die Fans sind auch in schweren Jahren gekommen. Gesungen wird auf Kölsch, dem Dialekt der Stadt. Wenn du den Titel richtig aussprichst („Mer stonn zo dir“), hast du bei jedem FC-Fan einen Stein im Brett."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-03-1",
+          "type": "cloze",
+          "q": "Die Vereinshymne heißt „Mer stonn zo dir, ___“.",
+          "options": [
+            "FC Kölle",
+            "Hennes",
+            "Kölle Alaaf",
+            "Effzeh"
+          ],
+          "answer": 0,
+          "explain": "„Mer stonn zo dir, FC Kölle“ läuft vor jedem Heimspiel."
+        },
+        {
+          "id": "koeln-03-2",
+          "type": "mc",
+          "q": "Welche Kölner Band hat die FC-Hymne aufgenommen?",
+          "options": [
+            "Höhner",
+            "BAP",
+            "Bläck Fööss",
+            "Brings"
+          ],
+          "answer": 0,
+          "explain": "Die Höhner veröffentlichten die Hymne 1998. BAP, Bläck Fööss und Brings sind ebenfalls bekannte Kölner Bands."
+        },
+        {
+          "id": "koeln-03-3",
+          "type": "tf",
+          "q": "Die Melodie der FC-Hymne stammt von einem schottischen Lied.",
+          "answer": true,
+          "explain": "Sie basiert auf „Loch Lomond“, das in Deutschland vor allem durch die Band Runrig bekannt wurde."
+        },
+        {
+          "id": "koeln-03-4",
+          "type": "mc",
+          "q": "Was bedeutet „Mer stonn zo dir“ auf Hochdeutsch?",
+          "options": [
+            "Wir stehen zu dir",
+            "Wir singen für dich",
+            "Wir stehen vor dir",
+            "Wir glauben an dich"
+          ],
+          "answer": 0,
+          "explain": "„Mer“ heißt „wir“, „stonn“ heißt „stehen“ – ein Treueschwur an den Verein."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/H%C3%B6hner",
+        "https://www.eventim.de/artist/hoehner/",
+        "https://scottishdailyexpress.co.uk/sport/fans-german-football-team-singing-33446396.amp",
+        "https://ran.joyn.de/sports/fussball/bundesliga/vereinshymnen-der-bundesliga-85396"
+      ]
+    },
+    {
+      "id": "koeln-04",
+      "tier": "muss",
+      "title": "Meister 1962 und 1964",
+      "icon": "🏆",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Der erste Titel: 1962",
+          "t": "Nur 14 Jahre nach der Gründung ging Franz Kremers Plan auf: 1962 wurde der FC Deutscher Meister. Eine Bundesliga gab es damals noch nicht – der Meister wurde in einer Endrunde ermittelt. Im Finale in Berlin schlug Köln den 1. FC Nürnberg mit 4:0. Das erste Tor schoss Hans Schäfer, Weltmeister von 1954 und Star der Mannschaft."
+        },
+        {
+          "h": "Erster Bundesliga-Meister",
+          "t": "1963 startete die Bundesliga, der FC war als Gründungsmitglied dabei. Gleich in der ersten Saison 1963/64 holte er den Titel. Deshalb darf sich Köln für immer „erster Meister der Bundesliga“ nennen – ein Stolz, den dir jeder Fan erklären wird, und ein beliebter Trumpf in jeder Fußballdiskussion."
+        },
+        {
+          "h": "Die große Zeit",
+          "t": "In den 60ern war der FC ein Vorzeigeclub: professionell geführt, mit eigenem Vereinsheim und Stars wie Hans Schäfer und dem jungen Wolfgang Overath. Insgesamt hat der FC drei Meistertitel: 1962, 1964 und 1978 – zum dritten kommen wir gleich. Wenn Fans von „großer Tradition“ reden, meinen sie diese Zeit."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-04-1",
+          "type": "mc",
+          "q": "In welcher Saison wurde der FC erster Meister der Bundesliga?",
+          "options": [
+            "1963/64",
+            "1961/62",
+            "1977/78",
+            "1964/65"
+          ],
+          "answer": 0,
+          "explain": "Die Bundesliga startete 1963 – und der FC gewann gleich die erste Saison."
+        },
+        {
+          "id": "koeln-04-2",
+          "type": "mc",
+          "q": "Wie oft wurde der FC bisher Deutscher Meister?",
+          "options": [
+            "3-mal",
+            "1-mal",
+            "5-mal",
+            "2-mal"
+          ],
+          "answer": 0,
+          "explain": "Die drei Titel: 1962, 1964 und 1978."
+        },
+        {
+          "id": "koeln-04-3",
+          "type": "cloze",
+          "q": "Im Endspiel 1962 schlug der FC den ___ mit 4:0.",
+          "options": [
+            "1. FC Nürnberg",
+            "Hamburger SV",
+            "FC Schalke 04",
+            "Borussia Dortmund"
+          ],
+          "answer": 0,
+          "explain": "Das Finale fand im Berliner Olympiastadion statt, Hans Schäfer schoss das 1:0."
+        },
+        {
+          "id": "koeln-04-4",
+          "type": "order",
+          "q": "Bringe die Meistertitel des FC in die zeitliche Reihenfolge.",
+          "items": [
+            "Meister nach Finale in Berlin gegen Nürnberg",
+            "Erster Meister der Bundesliga",
+            "Meister mit Double unter Weisweiler"
+          ],
+          "explain": "1962 per Endrunde, 1964 in der ersten Bundesliga-Saison, 1978 mit dem Double."
+        },
+        {
+          "id": "koeln-04-5",
+          "type": "flash",
+          "q": "Welchen ewigen Titel trägt der FC seit 1964?",
+          "a": "Erster Meister der Bundesliga (Saison 1963/64)."
+        }
+      ],
+      "sources": [
+        "https://datencenter.dfb.de/en/data-center/german-championship/1961-1962/final/2032564",
+        "https://fc-koeln.de/en/club/about-the-club/history-and-honours",
+        "https://inside.fifa.com/de/news/der-domstadt-klub-feiert-70-geburtstag",
+        "https://en.wikipedia.org/wiki/Wolfgang_Overath"
+      ]
+    },
+    {
+      "id": "koeln-05",
+      "tier": "muss",
+      "title": "Das Double 1978",
+      "icon": "🥇",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Weisweiler kommt zurück",
+          "t": "Hennes Weisweiler – ja, der Namensgeber des Geißbocks – hatte als Trainer Borussia Mönchengladbach groß gemacht. 1976 kehrte er nach Köln zurück und gewann 1977 gleich den DFB-Pokal. Sein Team hatte Stars wie Torwart Toni Schumacher, Spielmacher Heinz Flohe und Torjäger Dieter Müller."
+        },
+        {
+          "h": "Showdown am letzten Spieltag",
+          "t": "1978 lagen Köln und Gladbach vor dem letzten Spieltag punktgleich, Köln hatte aber zehn Tore mehr in der Tordifferenz. Gladbach schoss Borussia Dortmund sensationell mit 12:0 ab – bis heute Bundesliga-Rekord. Doch Köln gewann gleichzeitig 5:0 beim FC St. Pauli und wurde Meister – mit nur drei Toren Vorsprung in der Tordifferenz."
+        },
+        {
+          "h": "Das Double",
+          "t": "Kurz zuvor hatte der FC schon den DFB-Pokal geholt: 2:0 im Finale gegen Fortuna Düsseldorf. Meister und Pokalsieger in einer Saison – das nennt man Double. Es ist der dritte und bis heute letzte Meistertitel des FC und für ältere Fans die goldene Ära."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-05-1",
+          "type": "mc",
+          "q": "Unter welchem Trainer holte der FC 1978 das Double?",
+          "options": [
+            "Hennes Weisweiler",
+            "Christoph Daum",
+            "Peter Stöger",
+            "Rinus Michels"
+          ],
+          "answer": 0,
+          "explain": "Weisweiler war 1976 nach Köln zurückgekehrt. Michels und Daum trainierten den FC später, Stöger ab 2013."
+        },
+        {
+          "id": "koeln-05-2",
+          "type": "tf",
+          "q": "Gladbach gewann am letzten Spieltag 1978 mit 12:0 und wurde trotzdem nicht Meister.",
+          "answer": true,
+          "explain": "Köln gewann zeitgleich 5:0 bei St. Pauli und blieb drei Tore besser in der Tordifferenz."
+        },
+        {
+          "id": "koeln-05-3",
+          "type": "cloze",
+          "q": "Den DFB-Pokal 1978 gewann der FC im Finale gegen ___.",
+          "options": [
+            "Fortuna Düsseldorf",
+            "Hertha BSC",
+            "Fortuna Köln",
+            "VfL Bochum"
+          ],
+          "answer": 0,
+          "explain": "2:0 gegen Fortuna Düsseldorf – zusammen mit der Meisterschaft das Double."
+        },
+        {
+          "id": "koeln-05-4",
+          "type": "mc",
+          "q": "Wie entschied sich die Meisterschaft 1978 zwischen Köln und Gladbach?",
+          "options": [
+            "Über die Tordifferenz",
+            "Durch ein Entscheidungsspiel",
+            "Durch den direkten Vergleich",
+            "Mit einem Punkt Vorsprung"
+          ],
+          "answer": 0,
+          "explain": "Beide waren punktgleich – Köln hatte am Ende drei Tore mehr in der Tordifferenz."
+        },
+        {
+          "id": "koeln-05-5",
+          "type": "tf",
+          "q": "Hennes Weisweiler hatte vor seiner Rückkehr nach Köln Borussia Dortmund trainiert.",
+          "answer": false,
+          "explain": "Falsch: Er hatte Borussia Mönchengladbach groß gemacht – ausgerechnet den Rivalen, den er 1978 knapp schlug."
+        },
+        {
+          "id": "koeln-05-6",
+          "type": "flash",
+          "q": "Was bedeutet „Double“ – und wann gelang es dem FC?",
+          "a": "Meisterschaft und DFB-Pokal in derselben Saison – beim FC 1978 unter Hennes Weisweiler."
+        }
+      ],
+      "sources": [
+        "https://www.dfb.de/news/detail/19771978-tordifferenz-entscheidet-erstmals-ueber-meisterschaft-254141",
+        "https://inside.fifa.com/de/news/als-ein-dutzend-tore-nicht-zum-titel-reichte-2065187",
+        "https://en.wikipedia.org/wiki/1977%E2%80%9378_1._FC_K%C3%B6ln_season",
+        "https://en.wikipedia.org/wiki/Hennes_Weisweiler",
+        "https://en.wikipedia.org/wiki/1978_DFB-Pokal_final"
+      ]
+    },
+    {
+      "id": "koeln-06",
+      "tier": "muss",
+      "title": "Die großen Legenden",
+      "icon": "⭐",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Wolfgang Overath",
+          "t": "Overath spielte seine gesamte Profikarriere beim FC, von 1962 bis 1977. Der Spielmacher mit dem starken linken Fuß gewann 1964 die erste Bundesliga-Meisterschaft und wurde 1974 Weltmeister. Später führte er den Verein auch als Präsident (2004–2011)."
+        },
+        {
+          "h": "Toni Schumacher",
+          "t": "Harald „Toni“ Schumacher war in den 70ern und 80ern Torwart des FC und der Nationalmannschaft. Kein Spieler hat mehr Bundesligaspiele für Köln gemacht: 422. Ein Kämpfer mit Ecken und Kanten – von 2012 bis 2019 war er auch Vizepräsident des Vereins."
+        },
+        {
+          "h": "Pierre Littbarski",
+          "t": "„Litti“ war ein trickreicher Dribbler, der die Fans verzauberte. 1983 schoss er das Siegtor im Pokalfinale, 1990 wurde er Weltmeister. Bis heute gehört er zu den beliebtesten Ex-Spielern – ein Kölner Liebling, obwohl er gebürtiger Berliner ist."
+        },
+        {
+          "h": "Lukas Podolski",
+          "t": "„Poldi“ ist der FC-Held der jüngeren Zeit: aus der eigenen Jugend, bekennender Kölner, 2014 Weltmeister. Er ging 2006 zu Bayern, kam 2009 zurück und wechselte 2012 zu Arsenal. Fans nennen ihn „Prinz Poldi“. 2024 feierte er im RheinEnergieStadion seinen Abschied."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-06-1",
+          "type": "match",
+          "q": "Ordne die Legende ihrem Markenzeichen zu.",
+          "pairs": [
+            [
+              "Wolfgang Overath",
+              "Spielmacher, ganze Karriere beim FC"
+            ],
+            [
+              "Toni Schumacher",
+              "Torwart, Rekordspieler"
+            ],
+            [
+              "Pierre Littbarski",
+              "Dribbler, Weltmeister 1990"
+            ],
+            [
+              "Lukas Podolski",
+              "„Prinz Poldi“, Weltmeister 2014"
+            ]
+          ],
+          "explain": "Vier Namen, die jeder FC-Fan kennt – mit ihnen liegst du im Gespräch immer richtig."
+        },
+        {
+          "id": "koeln-06-2",
+          "type": "mc",
+          "q": "Mit welchem Spitznamen feiern Fans Lukas Podolski?",
+          "options": [
+            "Prinz Poldi",
+            "Kaiser Lukas",
+            "Der Bomber",
+            "Litti"
+          ],
+          "answer": 0,
+          "explain": "„Prinz Poldi“. „Litti“ ist Pierre Littbarski, „Kaiser“ und „Bomber“ sind Beckenbauer und Gerd Müller."
+        },
+        {
+          "id": "koeln-06-3",
+          "type": "mc",
+          "q": "Welche FC-Legende war von 2004 bis 2011 Präsident des Vereins?",
+          "options": [
+            "Wolfgang Overath",
+            "Lukas Podolski",
+            "Pierre Littbarski",
+            "Hans Schäfer"
+          ],
+          "answer": 0,
+          "explain": "Overath kehrte nach seiner Spielerkarriere als Präsident zurück."
+        },
+        {
+          "id": "koeln-06-4",
+          "type": "tf",
+          "q": "Lukas Podolski spielte seine gesamte Karriere beim 1. FC Köln.",
+          "answer": false,
+          "explain": "Falsch: Er spielte u. a. für Bayern und Arsenal – kam aber 2009 zwischenzeitlich zum FC zurück. Die ganze Karriere beim FC verbrachte Wolfgang Overath."
+        },
+        {
+          "id": "koeln-06-5",
+          "type": "cloze",
+          "q": "Pierre Littbarski wurde ___ Weltmeister.",
+          "options": [
+            "1990",
+            "1974",
+            "2014",
+            "1954"
+          ],
+          "answer": 0,
+          "explain": "1990 in Italien. Overath wurde 1974, Podolski 2014 Weltmeister."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wolfgang_Overath",
+        "https://www.bundesliga.com/en/bundesliga/news/cologne-all-time-xi-jonas-hector-podolski-toni-schumacher-wolfgang-weber-2891-1468",
+        "https://www.foxsports.com/stories/soccer/toni-schumacher-returns-to-cologne-as-vp",
+        "https://www.sport1.de/fussball/bundesliga/2020/09/1-fc-koeln-unruhe-bei-den-geissboecken-legende-mahnt-zur-ruhe",
+        "https://en.wikipedia.org/wiki/1983_DFB-Pokal_final",
+        "https://en.wikipedia.org/wiki/Lukas_Podolski",
+        "https://ca.sports.yahoo.com/news/former-arsenal-striker-return-former-170100338.html"
+      ]
+    },
+    {
+      "id": "koeln-07",
+      "tier": "muss",
+      "title": "Die Rivalen",
+      "icon": "⚔️",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Das Rheinderby gegen Gladbach",
+          "t": "Der größte Rivale ist Borussia Mönchengladbach. Das Duell heißt „Rheinderby“ und ist das emotionalste Spiel der Saison. In den 70ern kämpften beide um Meistertitel – 1978 ging der Titel denkbar knapp an Köln. Gladbach nennt man nach seinem Spitznamen „die Fohlen“. Sie in Köln zu loben, ist ein klares No-Go."
+        },
+        {
+          "h": "Leverkusen: der Nachbar",
+          "t": "Bayer 04 Leverkusen liegt direkt vor den Toren Kölns. Viele Kölner belächeln den „Werksclub“, der jahrzehntelang als „Vizekusen“ verspottet wurde – seit Leverkusens Meistertitel 2024 zieht dieser Witz nicht mehr. Das Nachbarschaftsduell ist trotzdem brisant, weil es um die Vorherrschaft in der Region geht."
+        },
+        {
+          "h": "Düsseldorf: Kölsch gegen Alt",
+          "t": "Mit Fortuna Düsseldorf verbindet Köln eine Städte-Rivalität, die weit über Fußball hinausgeht: Landeshauptstadt gegen Domstadt, Altbier gegen Kölsch, „Helau“ gegen „Alaaf“ im Karneval. Spielen die beiden gegeneinander, geht es um Stolz. Tipp: In einer Kölner Kneipe nie ein Alt bestellen!"
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-07-1",
+          "type": "mc",
+          "q": "Wer ist der größte Rivale des 1. FC Köln?",
+          "options": [
+            "Borussia Mönchengladbach",
+            "Bayer Leverkusen",
+            "Fortuna Düsseldorf",
+            "FC Schalke 04"
+          ],
+          "answer": 0,
+          "explain": "Leverkusen und Düsseldorf sind auch Rivalen – aber das Rheinderby gegen Gladbach ist das Spiel des Jahres."
+        },
+        {
+          "id": "koeln-07-2",
+          "type": "cloze",
+          "q": "Das Duell zwischen Köln und Gladbach heißt ___.",
+          "options": [
+            "Rheinderby",
+            "Revierderby",
+            "Nordderby",
+            "Domderby"
+          ],
+          "answer": 0,
+          "explain": "Das Revierderby ist Dortmund gegen Schalke, das Nordderby Hamburg gegen Bremen."
+        },
+        {
+          "id": "koeln-07-3",
+          "type": "match",
+          "q": "Ordne jedem Rivalen das passende Stichwort zu.",
+          "pairs": [
+            [
+              "Borussia Mönchengladbach",
+              "Rheinderby"
+            ],
+            [
+              "Bayer 04 Leverkusen",
+              "Werksclub vor den Toren Kölns"
+            ],
+            [
+              "Fortuna Düsseldorf",
+              "Altbier gegen Kölsch"
+            ]
+          ],
+          "explain": "Drei Rivalen, drei Geschichten – Gladbach ist der wichtigste."
+        },
+        {
+          "id": "koeln-07-4",
+          "type": "tf",
+          "q": "In Düsseldorf trinkt man traditionell Kölsch.",
+          "answer": false,
+          "explain": "Falsch: In Düsseldorf trinkt man Altbier – Kölsch gegen Alt ist Teil der Städte-Rivalität."
+        },
+        {
+          "id": "koeln-07-5",
+          "type": "flash",
+          "q": "Warum ist das Spiel gegen Gladbach so emotional?",
+          "a": "Es ist das Rheinderby gegen den größten Rivalen – mit Geschichte seit den 70ern, als beide um Titel kämpften (1978 gewann Köln knapp)."
+        }
+      ],
+      "sources": [
+        "https://inside.fifa.com/de/news/als-ein-dutzend-tore-nicht-zum-titel-reichte-2065187",
+        "https://www.ligainsider.de/1-fc-koeln/15/derbyheld-el-mala-koeln-schlaegt-gladbach-mit-2-1-419015/",
+        "https://www.bayer04.de/en-us/news/bundesliga/our-next-opponents-fc-koeln",
+        "https://www.leinetal24.de/welt/regeln-brauhaus-speisekarte-stadt-koeln-eigenes-grundgesetz-artikel-zr-93278334.html"
+      ]
+    },
+    {
+      "id": "koeln-08",
+      "tier": "muss",
+      "title": "Die Fahrstuhlmannschaft",
+      "icon": "🛗",
+      "volatile": false,
+      "story": [
+        {
+          "h": "35 Jahre erstklassig – dann der Fall",
+          "t": "Der FC war Gründungsmitglied der Bundesliga und spielte 35 Jahre ununterbrochen erstklassig. 1998 kam der Schock: der erste Abstieg überhaupt. Seitdem pendelt der Club zwischen 1. und 2. Liga. So ein Team nennt man „Fahrstuhlmannschaft“ – mal geht es hoch, mal runter."
+        },
+        {
+          "h": "Siebenmal runter, siebenmal rauf",
+          "t": "Abgestiegen ist der FC 1998, 2002, 2004, 2006, 2012, 2018 und 2024 – siebenmal. Und jedes Mal kam er zurück: 2000, 2003, 2005, 2008, 2014, 2019 und 2025, nach dem letzten Abstieg also direkt im nächsten Jahr. Kaum ein Verein hat mehr Abstiege gesammelt – die Fans sind trotzdem geblieben."
+        },
+        {
+          "h": "Wie Fans damit umgehen",
+          "t": "Die Auf und Abs sind Teil der Identität geworden. Viele Fans reagieren mit Galgenhumor und Kölscher Gelassenheit: „Et kütt wie et kütt.“ Wenn du den Abstieg 2024 ansprichst, dann mit Mitgefühl – und leite schnell zum direkten Wiederaufstieg 2025 über."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-08-1",
+          "type": "mc",
+          "q": "Wann stieg der FC zum ersten Mal aus der Bundesliga ab?",
+          "options": [
+            "1998",
+            "1978",
+            "2002",
+            "1986"
+          ],
+          "answer": 0,
+          "explain": "Nach 35 Jahren Bundesliga kam 1998 der erste Abstieg – seitdem ist der FC eine Fahrstuhlmannschaft."
+        },
+        {
+          "id": "koeln-08-2",
+          "type": "mc",
+          "q": "Wie oft ist der FC bisher aus der Bundesliga abgestiegen?",
+          "options": [
+            "7-mal",
+            "3-mal",
+            "5-mal",
+            "10-mal"
+          ],
+          "answer": 0,
+          "explain": "1998, 2002, 2004, 2006, 2012, 2018 und 2024."
+        },
+        {
+          "id": "koeln-08-3",
+          "type": "cloze",
+          "q": "Ein Team, das ständig zwischen 1. und 2. Liga pendelt, nennt man ___.",
+          "options": [
+            "Fahrstuhlmannschaft",
+            "Graue Maus",
+            "Kellerkind",
+            "Pokalschreck"
+          ],
+          "answer": 0,
+          "explain": "Wie ein Fahrstuhl: mal hoch, mal runter."
+        },
+        {
+          "id": "koeln-08-4",
+          "type": "order",
+          "q": "Bringe die Ereignisse in die zeitliche Reihenfolge.",
+          "items": [
+            "Gründungsmitglied der Bundesliga",
+            "Erster Abstieg",
+            "Abstieg Nummer sieben",
+            "Direkter Wiederaufstieg"
+          ],
+          "explain": "1963 dabei, 1998 erster Abstieg, 2024 siebter Abstieg, 2025 sofort wieder oben."
+        },
+        {
+          "id": "koeln-08-5",
+          "type": "tf",
+          "q": "Nach dem Abstieg 2024 schaffte der FC 2025 den direkten Wiederaufstieg.",
+          "answer": true,
+          "explain": "Ein Jahr 2. Liga – dann ging es als Zweitliga-Meister wieder hoch."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1._FC_K%C3%B6ln",
+        "https://aws.fbref.com/en/squads/bc357bf7/history/Koln-Stats-and-History",
+        "https://www.bundesliga.com/en/bundesliga/news/cologne-club-by-club-historical-guide-koln-podolski-24151",
+        "https://www.90min.de/posts/die-vereine-mit-den-meisten-bundesliga-abstiegen",
+        "https://www.sport1.de/?p=3883768"
+      ]
+    },
+    {
+      "id": "koeln-09",
+      "tier": "muss",
+      "title": "Der FC heute: Trainer, Kapitän, Stars",
+      "icon": "📋",
+      "volatile": true,
+      "story": [
+        {
+          "h": "Der Trainer: René Wagner",
+          "t": "Stand Dezember 2026 heißt der Cheftrainer René Wagner. Er war Co-Trainer und übernahm im März 2026, als Lukas Kwasniok gehen musste. Wagner führte den FC zum Klassenerhalt und bekam dafür einen Vertrag bis 2028. Den Verein kennt er gut: Schon unter Steffen Baumgart war er in Köln Assistent. Unumstritten ist er nicht – nach schwachen Ergebnissen gab es im Herbst Kritik."
+        },
+        {
+          "h": "Kapitän im Tor",
+          "t": "Kapitän ist Torwart Marvin Schwäbe (Stand Dezember 2026). Er trägt die Binde seit der Saison 2025/26, Trainer Wagner hat ihn auch für 2026/27 bestätigt. Dass ein Torhüter Kapitän ist, kommt in der Bundesliga eher selten vor."
+        },
+        {
+          "h": "Der Star: Said El Mala",
+          "t": "Der große Name ist Said El Mala, ein schneller, dribbelstarker Offensivspieler, den der FC 2024 von Viktoria Köln holte. Im Sommer 2026 wollte ihn Borussia Dortmund für viel Geld kaufen – die Clubs wurden sich nicht einig. El Mala verlängerte bis 2031 und trägt seitdem die Rückennummer 10. Für Fans ein Zeichen: Der FC kann Talente auch halten."
+        },
+        {
+          "h": "Weitere Namen",
+          "t": "Im Sturm spielt Ragnar Ache, 2025 aus Kaiserslautern gekommen. Leihspieler Mikey Moore von Tottenham glänzte beim 4:1 gegen RB Leipzig im Dezember 2026 mit zwei Toren. Verlassen hat den Club im Sommer 2026 dagegen Mittelfeld-Leistungsträger Eric Martel, der zu Mainz wechselte."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-09-1",
+          "type": "mc",
+          "q": "Wer ist (Stand Dezember 2026) Cheftrainer des 1. FC Köln?",
+          "options": [
+            "René Wagner",
+            "Lukas Kwasniok",
+            "Steffen Baumgart",
+            "Friedhelm Funkel"
+          ],
+          "answer": 0,
+          "explain": "Wagner übernahm im März 2026 von Kwasniok und hat einen Vertrag bis 2028."
+        },
+        {
+          "id": "koeln-09-2",
+          "type": "mc",
+          "q": "Wer ist (Stand Dezember 2026) Kapitän des FC?",
+          "options": [
+            "Marvin Schwäbe",
+            "Said El Mala",
+            "Ragnar Ache",
+            "Jonas Hector"
+          ],
+          "answer": 0,
+          "explain": "Torwart Marvin Schwäbe trägt die Binde. Jonas Hector war früher lange Kapitän, hat aber 2023 aufgehört."
+        },
+        {
+          "id": "koeln-09-3",
+          "type": "tf",
+          "q": "Said El Mala wechselte im Sommer 2026 zu Borussia Dortmund.",
+          "answer": false,
+          "explain": "Falsch: Der BVB wollte ihn, aber man wurde sich nicht einig. El Mala verlängerte in Köln bis 2031."
+        },
+        {
+          "id": "koeln-09-4",
+          "type": "cloze",
+          "q": "Said El Mala trägt seit Sommer 2026 die Rückennummer ___.",
+          "options": [
+            "10",
+            "7",
+            "9",
+            "11"
+          ],
+          "answer": 0,
+          "explain": "Die Nummer 10 bekam er nach seiner Vertragsverlängerung – ein Zeichen, dass er das Gesicht des Teams ist."
+        },
+        {
+          "id": "koeln-09-5",
+          "type": "match",
+          "q": "Ordne jeder Person ihre Rolle zu (Stand Dezember 2026).",
+          "pairs": [
+            [
+              "René Wagner",
+              "Cheftrainer"
+            ],
+            [
+              "Marvin Schwäbe",
+              "Kapitän und Torwart"
+            ],
+            [
+              "Said El Mala",
+              "Offensivstar mit der Nummer 10"
+            ],
+            [
+              "Ragnar Ache",
+              "Stürmer aus Kaiserslautern"
+            ]
+          ],
+          "explain": "Die vier Namen, die du für ein aktuelles Gespräch über den FC brauchst."
+        },
+        {
+          "id": "koeln-09-6",
+          "type": "flash",
+          "q": "Wie wurde René Wagner Cheftrainer des FC?",
+          "a": "Als Co-Trainer übernahm er im März 2026 für Lukas Kwasniok, schaffte den Klassenerhalt und bekam einen Vertrag bis 2028."
+        }
+      ],
+      "sources": [
+        "https://fc.de/en/news/all-news/rene-wagner-remains-fc-head-coach",
+        "https://www.bundesliga.com/de/bundesliga/news/1-fc-koln-rene-wagner-cheftrainer-entscheidung-37518",
+        "https://www.90min.de/koln-kapitan-wagner-verkundet-entscheidung",
+        "https://sport.sky.de/fussball/artikel/fc-trainer-kwasniok-macht-marvin-schwaebe-zum-kapitaen-ersatzmann-ist-stellvertreter/13411672/34090",
+        "https://www.bundesliga.com/de/bundesliga/news/borussia-dortmund-said-el-mala-1-fc-koln-transfer-angebot-verhandlungsende-38606",
+        "https://bundesliga.com/en/bundesliga/news/said-el-mala-confirms-cologne-stay-new-shirt-number-10-38718",
+        "https://www.volksstimme.de/panorama/el-mala-verlangert-vertrag-beim-1-fc-koln-4305143",
+        "https://fc.de/en/news/all-news/ragnar-ache-joins-1-fc-koeln",
+        "https://www.tottenhamhotspur.com/news/1087833/mikey-joins-koln-on-loan",
+        "https://www.ligainsider.de/1-fc-koeln/15/moore-und-el-mala-fuehren-koeln-zu-sieg-gegen-rb-422098/",
+        "https://www.90min.de/das-grosse-transfer-zeugnis-2026-27-fur-den-1-fc-koln"
+      ]
+    },
+    {
+      "id": "koeln-10",
+      "tier": "muss",
+      "title": "Das Jahr 2026 und die Saison 2026/27",
+      "icon": "📰",
+      "volatile": true,
+      "story": [
+        {
+          "h": "Zittern im Frühjahr",
+          "t": "Als Aufsteiger startete der FC 2025/26 gut, rutschte dann aber in den Abstiegskampf. Nach sieben Spielen ohne Sieg und einem 3:3 im Rheinderby in Gladbach trennte sich der Club im März 2026 von Trainer Lukas Kwasniok. Unter René Wagner stabilisierte sich das Team: Der Klassenerhalt stand schon vor dem letzten Spieltag fest, am Ende wurde es Platz 14."
+        },
+        {
+          "h": "Sommer der Entscheidungen",
+          "t": "Im Sommer 2026 hielt der FC sein Juwel Said El Mala, obwohl vorher Brighton und dann Borussia Dortmund ihn holen wollten. El Mala verlängerte bis 2031. Andere Leistungsträger wie Eric Martel gingen dagegen. Das Ziel für 2026/27: endlich eine ruhige Saison in der Bundesliga ohne Abstiegsangst."
+        },
+        {
+          "h": "Die Saison 2026/27 bisher",
+          "t": "Stand Mitte Dezember 2026 spielt der FC in der Bundesliga im Mittelfeld der Tabelle. Höhepunkte: ein 2:1-Derbysieg gegen Gladbach im Oktober, das Siegtor schoss El Mala, und ein 4:1 gegen RB Leipzig im Dezember. Tiefpunkt: das 2:5-Pokal-Aus im Achtelfinale bei Holstein Kiel Anfang Dezember – Sportchef Thomas Kessler sprach von „kollektivem Versagen“."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-10-1",
+          "type": "mc",
+          "q": "In welcher Liga spielt der FC in der Saison 2026/27?",
+          "options": [
+            "Bundesliga",
+            "2. Bundesliga",
+            "3. Liga",
+            "Regionalliga West"
+          ],
+          "answer": 0,
+          "explain": "Nach dem Aufstieg 2025 und dem Klassenerhalt 2026 ist der FC weiter erstklassig."
+        },
+        {
+          "id": "koeln-10-2",
+          "type": "mc",
+          "q": "Wie endete die Saison 2025/26 für den FC?",
+          "options": [
+            "Klassenerhalt auf Platz 14",
+            "Abstieg in die 2. Liga",
+            "Klassenerhalt über die Relegation",
+            "Platz 7 und Europapokal"
+          ],
+          "answer": 0,
+          "explain": "Der Klassenerhalt stand schon vor dem letzten Spieltag fest."
+        },
+        {
+          "id": "koeln-10-3",
+          "type": "cloze",
+          "q": "Im Oktober 2026 gewann der FC das Rheinderby gegen Gladbach – das Siegtor schoss ___.",
+          "options": [
+            "Said El Mala",
+            "Ragnar Ache",
+            "Marvin Schwäbe",
+            "Mikey Moore"
+          ],
+          "answer": 0,
+          "explain": "El Mala traf zum 2:1 – ein Derbyheld, über den Fans gern reden."
+        },
+        {
+          "id": "koeln-10-4",
+          "type": "order",
+          "q": "Bringe die Ereignisse des Jahres 2026 in die zeitliche Reihenfolge.",
+          "items": [
+            "Trennung von Trainer Kwasniok",
+            "Klassenerhalt auf Platz 14",
+            "El Mala verlängert bis 2031",
+            "Pokal-Aus bei Holstein Kiel"
+          ],
+          "explain": "März: Kwasniok-Aus. Mai: Klassenerhalt. Sommer: El Mala bleibt. Dezember: Pokal-Aus in Kiel."
+        },
+        {
+          "id": "koeln-10-5",
+          "type": "tf",
+          "q": "Im DFB-Pokal 2026/27 ist der FC bereits ausgeschieden.",
+          "answer": true,
+          "explain": "Anfang Dezember 2026 gab es ein 2:5 im Achtelfinale bei Holstein Kiel."
+        }
+      ],
+      "sources": [
+        "https://fcbayern.com/de/news/2026/05/in-dieser-verfassung-reist-koeln-zum-fc-bayern",
+        "https://www.zdfheute.de/sport/bundesliga-koeln-entlaesst-kwasniok-wagner-uebernimmt-100.html",
+        "https://www.flashscore.de/news/fu-ball-bundesliga-1-fc-koln-trennt-sich-von-trainer-kwasniok-klarer-abwartstrend-in-entwicklung/ELkG2rrS/",
+        "https://sport.sky.de/a/13537490",
+        "https://www.bundesliga.com/de/bundesliga/news/borussia-dortmund-said-el-mala-1-fc-koln-transfer-angebot-verhandlungsende-38606",
+        "https://www.ligainsider.de/1-fc-koeln/15/derbyheld-el-mala-koeln-schlaegt-gladbach-mit-2-1-419015/",
+        "https://www.bundesliga.com/de/bundesliga/news/1-fc-koeln-rb-leipzig-spieltag-13-spielbericht-highlights-40383",
+        "https://flashscore.de/news/kessler-wutet-nach-kolner-pokal-blamage-kollektives-versagen/2uNDfO0e/",
+        "https://www.news.de/sport/860265736/1-fc-koeln-gegen-rb-leipzig-am-12-12-2026-spielplan-fuer-naechste-spiele/1/"
+      ]
+    },
+    {
+      "id": "koeln-11",
+      "tier": "sollte",
+      "title": "Franz Kremer und das Geißbockheim",
+      "icon": "🏠",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Der Visionär",
+          "t": "Franz Kremer war Unternehmer und der Kopf hinter der Gründung 1948. Von der Gründung bis zu seinem Tod 1967 war er Präsident. Er wollte aus dem FC einen Spitzenclub machen – mit professionellen Strukturen, als es die im deutschen Fußball noch kaum gab. Mit den Meistertiteln 1962 und 1964 ging sein Plan auf. Er gilt auch als einer der Wegbereiter der Bundesliga."
+        },
+        {
+          "h": "Das Geißbockheim",
+          "t": "1953 eröffnete der FC sein Vereinsheim mitten im Kölner Grüngürtel: das Geißbockheim. Ein eigenes Clubhaus mit Trainingsplätzen war damals etwas Besonderes. Bis heute ist es das Herz des Vereins: Hier trainieren die Profis, hier sitzt die Geschäftsstelle. Die Straße dorthin heißt seit 2005 Franz-Kremer-Allee, das kleine Stadion nebenan Franz-Kremer-Stadion."
+        },
+        {
+          "h": "Ewiger Streitpunkt",
+          "t": "Rund um das Geißbockheim will der FC seit Jahren ausbauen – mehr Plätze, bessere Trainingsbedingungen. Weil das Gelände im geschützten Grüngürtel liegt, gibt es immer wieder Streit mit Naturschützern und Stadtpolitik. Das Thema „Ausbau am Geißbockheim“ sorgt in Köln zuverlässig für Diskussionen."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-11-1",
+          "type": "mc",
+          "q": "Wer war der erste Präsident des FC?",
+          "options": [
+            "Franz Kremer",
+            "Hennes Weisweiler",
+            "Wolfgang Overath",
+            "Werner Wolf"
+          ],
+          "answer": 0,
+          "explain": "Kremer führte den Verein von 1948 bis 1967. Overath und Wolf waren viel später Präsidenten, Weisweiler war Trainer."
+        },
+        {
+          "id": "koeln-11-2",
+          "type": "cloze",
+          "q": "Das Vereinsheim des FC heißt ___.",
+          "options": [
+            "Geißbockheim",
+            "Hennesburg",
+            "Domhaus",
+            "Kremerhof"
+          ],
+          "answer": 0,
+          "explain": "Benannt nach dem Maskottchen – eröffnet 1953."
+        },
+        {
+          "id": "koeln-11-3",
+          "type": "mc",
+          "q": "Wo liegt das Geißbockheim?",
+          "options": [
+            "Im Kölner Grüngürtel",
+            "Am Rheinufer in Deutz",
+            "Direkt neben dem Dom",
+            "Im Stadion in Müngersdorf"
+          ],
+          "answer": 0,
+          "explain": "Mitten im geschützten Grüngürtel – genau deshalb sind Ausbaupläne dort so umstritten."
+        },
+        {
+          "id": "koeln-11-4",
+          "type": "tf",
+          "q": "Franz Kremer war nur wenige Monate Präsident des FC.",
+          "answer": false,
+          "explain": "Falsch: Er war fast 20 Jahre im Amt – von der Gründung 1948 bis zu seinem Tod 1967."
+        },
+        {
+          "id": "koeln-11-5",
+          "type": "flash",
+          "q": "Warum gilt Franz Kremer als Visionär?",
+          "a": "Er stellte den FC früh professionell auf, führte ihn zu den Titeln 1962 und 1964 und gilt als Wegbereiter der Bundesliga."
+        }
+      ],
+      "sources": [
+        "https://fc-koeln.de/en/club/about-the-club/history-and-honours",
+        "https://fc.de/en/club/about-the-club/playing-and-training-ground/geissbockheim",
+        "https://fc.de/en/club/about-the-club/playing-and-training-ground/franz-kremer-stadion",
+        "https://www.kuladig.de/Objektansicht/Drucken/KLD-290267",
+        "https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/27026/index.html"
+      ]
+    },
+    {
+      "id": "koeln-12",
+      "tier": "sollte",
+      "title": "Viermal Pokalsieger",
+      "icon": "🏅",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Vier Pokale",
+          "t": "Neben drei Meisterschaften hat der FC viermal den DFB-Pokal gewonnen: 1968, 1977, 1978 und 1983. 1968 schlug man im Finale den VfL Bochum 4:1. 1977 brauchte es gegen Hertha BSC sogar zwei Spiele: Das erste Finale endete 1:1, das Wiederholungsspiel zwei Tage später gewann Köln 1:0. 1978 folgte das 2:0 gegen Fortuna Düsseldorf zum Double."
+        },
+        {
+          "h": "1983: Köln gegen Köln",
+          "t": "Das kurioseste Finale gab es 1983: Der FC traf auf den Stadtrivalen SC Fortuna Köln. Gespielt wurde im Müngersdorfer Stadion – also praktisch zu Hause. Pierre Littbarski schoss das 1:0. Es ist bis heute das einzige DFB-Pokalfinale zwischen zwei Clubs aus derselben Stadt."
+        },
+        {
+          "h": "Seitdem: Durststrecke",
+          "t": "Der Pokalsieg 1983 ist der bis heute letzte große Titel des FC. Seitdem gab es viele bittere Pokal-Abende gegen vermeintlich Kleinere – zuletzt das 2:5 in Kiel im Dezember 2026. Wenn Fans vom „nächsten Titel“ träumen, meinen sie meist den Pokal und eine Reise zum Finale nach Berlin."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-12-1",
+          "type": "mc",
+          "q": "Wie oft hat der FC den DFB-Pokal gewonnen?",
+          "options": [
+            "4-mal",
+            "2-mal",
+            "6-mal",
+            "1-mal"
+          ],
+          "answer": 0,
+          "explain": "1968, 1977, 1978 und 1983."
+        },
+        {
+          "id": "koeln-12-2",
+          "type": "cloze",
+          "q": "Im Pokalfinale 1983 traf der FC auf den Stadtrivalen ___.",
+          "options": [
+            "Fortuna Köln",
+            "Viktoria Köln",
+            "Bayer Leverkusen",
+            "Fortuna Düsseldorf"
+          ],
+          "answer": 0,
+          "explain": "Das bisher einzige Pokalfinale zwischen zwei Clubs derselben Stadt – Düsseldorf war der Finalgegner 1978."
+        },
+        {
+          "id": "koeln-12-3",
+          "type": "mc",
+          "q": "Wer schoss das Siegtor im Pokalfinale 1983?",
+          "options": [
+            "Pierre Littbarski",
+            "Klaus Allofs",
+            "Wolfgang Overath",
+            "Dieter Müller"
+          ],
+          "answer": 0,
+          "explain": "Littbarski traf zum 1:0 – im heimischen Müngersdorfer Stadion."
+        },
+        {
+          "id": "koeln-12-4",
+          "type": "order",
+          "q": "Bringe die Pokalsiege des FC in die zeitliche Reihenfolge.",
+          "items": [
+            "Sieg gegen den VfL Bochum",
+            "Sieg gegen Hertha BSC im Wiederholungsspiel",
+            "Sieg gegen Fortuna Düsseldorf",
+            "Sieg gegen Fortuna Köln"
+          ],
+          "explain": "1968 Bochum, 1977 Hertha, 1978 Düsseldorf, 1983 Fortuna Köln."
+        },
+        {
+          "id": "koeln-12-5",
+          "type": "tf",
+          "q": "Der Pokalsieg 1983 ist der bis heute letzte große Titel des FC.",
+          "answer": true,
+          "explain": "Seit 1983 wartet der FC auf einen großen Titel – Zweitliga-Meisterschaften zählen da nicht."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1968_DFB-Pokal_final",
+        "https://en.wikipedia.org/wiki/1977_DFB-Pokal_final",
+        "https://datencenter.dfb.de/datencenter/dfb-pokal/1976-1977/2/1-fc-koeln-hertha-bsc-562064",
+        "https://en.wikipedia.org/wiki/1978_DFB-Pokal_final",
+        "https://en.wikipedia.org/wiki/1983_DFB-Pokal_final",
+        "https://www.dfb.de/maenner/wettbewerbe/dfb-pokal/statistik/bisherige-sieger"
+      ]
+    },
+    {
+      "id": "koeln-13",
+      "tier": "sollte",
+      "title": "Europapokal-Momente",
+      "icon": "🌍",
+      "volatile": false,
+      "story": [
+        {
+          "h": "1986: Finale gegen Real Madrid",
+          "t": "Der größte europäische Moment: 1986 stand der FC im Finale des UEFA-Pokals, des Vorläufers der heutigen Europa League. Gegner war Real Madrid. Das Hinspiel in Madrid ging 1:5 verloren, das Rückspiel im Berliner Olympiastadion gewann Köln zwar 2:0 – doch das reichte nicht. Einen Europapokal hat der FC bis heute nicht gewonnen."
+        },
+        {
+          "h": "2017: Köln erobert London",
+          "t": "Nach langer Pause qualifizierte sich der FC 2017 für die Europa League. Erstes Auswärtsspiel: Arsenal London. Bis zu 20.000 Kölner reisten an, obwohl es nur knapp 3.000 Gästetickets gab, und zogen singend durch die Stadt. Weil so viele Fans ohne Karte ins Stadion drängten, wurde der Anpfiff um eine Stunde verschoben. Köln verlor 1:3 – die Reise ist trotzdem Legende."
+        },
+        {
+          "h": "2022: Conference League",
+          "t": "Unter Steffen Baumgart wurde der FC 2022 Siebter und durfte in die Conference League. Nach einem Play-off gegen Fehérvár aus Ungarn ging es in eine Gruppe mit OGC Nizza, Partizan Belgrad und Slovácko aus Tschechien. Mit acht Punkten wurde Köln nur Dritter und schied aus. Die Auswärtsfahrten waren für viele Fans trotzdem ein Highlight."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-13-1",
+          "type": "mc",
+          "q": "Gegen wen verlor der FC 1986 das UEFA-Pokal-Finale?",
+          "options": [
+            "Real Madrid",
+            "FC Barcelona",
+            "Juventus Turin",
+            "Inter Mailand"
+          ],
+          "answer": 0,
+          "explain": "1:5 in Madrid, 2:0 in Berlin – Real holte den Pokal."
+        },
+        {
+          "id": "koeln-13-2",
+          "type": "tf",
+          "q": "Beim Europa-League-Spiel bei Arsenal 2017 wurde der Anpfiff wegen der vielen Kölner Fans verschoben.",
+          "answer": true,
+          "explain": "Bis zu 20.000 Kölner waren in London – der Anstoß wurde aus Sicherheitsgründen eine Stunde später angesetzt."
+        },
+        {
+          "id": "koeln-13-3",
+          "type": "match",
+          "q": "Ordne jedem Europapokal-Moment den Gegner zu.",
+          "pairs": [
+            [
+              "UEFA-Pokal-Finale 1986",
+              "Real Madrid"
+            ],
+            [
+              "Europa League 2017",
+              "Arsenal London"
+            ],
+            [
+              "Conference-League-Play-off 2022",
+              "Fehérvár"
+            ]
+          ],
+          "explain": "Real und Arsenal waren zu stark, Fehérvár schlug der FC im Rückspiel 3:0."
+        },
+        {
+          "id": "koeln-13-4",
+          "type": "order",
+          "q": "Bringe die Europapokal-Momente in die zeitliche Reihenfolge.",
+          "items": [
+            "UEFA-Pokal-Finale gegen Real Madrid",
+            "Fan-Invasion in London bei Arsenal",
+            "Conference League mit Nizza und Partizan"
+          ],
+          "explain": "1986, 2017, 2022."
+        },
+        {
+          "id": "koeln-13-5",
+          "type": "tf",
+          "q": "Der FC hat schon einmal einen Europapokal gewonnen.",
+          "answer": false,
+          "explain": "Falsch: Am nächsten dran war er 1986 im UEFA-Pokal-Finale gegen Real Madrid."
+        },
+        {
+          "id": "koeln-13-6",
+          "type": "flash",
+          "q": "Was passierte 2017 in London?",
+          "a": "Bis zu 20.000 FC-Fans reisten zum Europa-League-Spiel bei Arsenal – bei knapp 3.000 Gästetickets. Der Anpfiff wurde um eine Stunde verschoben."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1986_UEFA_Cup_final",
+        "https://www.uefa.com/uefaeuropaleague/news/00c6-0e6a0c0550af-336d9d81fb43-1000--1985-86-madrid-the-comeback-kings",
+        "https://derstandard.at/2000064093493/Chaos-in-LondonKoeln-Fans-sorgen-fuer-verspaeteten-Anpfiff",
+        "https://www.eurosport.co.uk/football/europa-league/2017-2018/arsenal-match-with-koln-delayed-by-60-minutes-in-interests-of-crowd-safety_sto6333807/story.shtml",
+        "https://www.t-online.de/sport/fussball/conference-league/id_100044000/conference-league-koeln-triumphiert-in-ungarn-und-bleibt-auf-europaeischer-buehne.html",
+        "https://en.wikipedia.com/wiki/2022%E2%80%9323_UEFA_Europa_Conference_League_group_stage"
+      ]
+    },
+    {
+      "id": "koeln-14",
+      "tier": "sollte",
+      "title": "Modeste und die Stöger-Jahre",
+      "icon": "📈",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Stöger bringt Ruhe",
+          "t": "2013 kam der Österreicher Peter Stöger als Trainer – der FC spielte damals in der 2. Liga. Stöger führte das Team 2014 als Zweitliga-Meister zurück in die Bundesliga und verbesserte die Platzierung danach jedes Jahr. Mit seiner gelassenen, charmanten Art passte der Wiener perfekt nach Köln."
+        },
+        {
+          "h": "Modeste trifft und trifft",
+          "t": "Der Franzose Anthony Modeste wurde 2016/17 zum Kultstürmer: 25 Bundesligatore. Köln wurde Fünfter und qualifizierte sich für die Europa League – die Saison mit der legendären Fanreise nach London. Im Sommer 2017 verkaufte der FC Modeste für viel Geld nach China, zu Tianjin."
+        },
+        {
+          "h": "Der Absturz 2017/18",
+          "t": "Ohne Modeste lief nichts mehr: Nach 14 Spieltagen hatte der FC nur drei Punkte. Im Dezember 2017 musste Stöger gehen – kurios: Wenige Tage später wurde er Trainer von Borussia Dortmund. Der FC stieg als Tabellenletzter ab, in derselben Saison, in der er noch Europa League gespielt hatte."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-14-1",
+          "type": "mc",
+          "q": "Wohin wechselte Anthony Modeste im Sommer 2017?",
+          "options": [
+            "Nach China",
+            "Nach England",
+            "Zu Borussia Dortmund",
+            "Nach Frankreich"
+          ],
+          "answer": 0,
+          "explain": "Er ging zu Tianjin in China. Zum BVB wechselte er erst 2022 – das ist eine andere Geschichte."
+        },
+        {
+          "id": "koeln-14-2",
+          "type": "tf",
+          "q": "Peter Stöger wurde kurz nach seiner Entlassung in Köln Trainer von Borussia Dortmund.",
+          "answer": true,
+          "explain": "Im Dezember 2017 ging er von Köln direkt zum BVB – eine der kuriosesten Trainerstationen der Bundesliga."
+        },
+        {
+          "id": "koeln-14-3",
+          "type": "cloze",
+          "q": "In der Saison 2016/17 wurde der FC ___ und zog in die Europa League ein.",
+          "options": [
+            "Fünfter",
+            "Zweiter",
+            "Zehnter",
+            "Meister"
+          ],
+          "answer": 0,
+          "explain": "Platz 5 – dank 25 Toren von Anthony Modeste."
+        },
+        {
+          "id": "koeln-14-4",
+          "type": "order",
+          "q": "Bringe die Stöger-Jahre in die zeitliche Reihenfolge.",
+          "items": [
+            "Stöger übernimmt in der 2. Liga",
+            "Aufstieg als Zweitliga-Meister",
+            "Platz 5 mit Modeste",
+            "Abstieg als Tabellenletzter"
+          ],
+          "explain": "2013 Start, 2014 Aufstieg, 2017 Europa, 2018 Abstieg."
+        },
+        {
+          "id": "koeln-14-5",
+          "type": "flash",
+          "q": "Warum ist die Saison 2017/18 für FC-Fans so bitter?",
+          "a": "Europa League gespielt und trotzdem abgestiegen: Nach dem Modeste-Verkauf holte das Team nur 3 Punkte aus 14 Spielen, Stöger musste gehen."
+        }
+      ],
+      "sources": [
+        "https://www.salzburg24.at/sport/sportwelt/peter-stoeger-nicht-mehr-koeln-trainer-art-156559",
+        "https://www.vi.nl/nieuws/krediet-is-nooit-oneindig-zelfs-koln-held-stoger-ontslagen",
+        "https://sport.sky.de/fussball/artikel/borussia-dortmund-trennt-sich-von-peter-bosz-peter-stoeger-uebernimmt/11164735/34252",
+        "https://footballteamnews.com/football-results-review/koln-germany-bundesliga-2016-2017",
+        "https://www.sport1.de/fussball/bundesliga/2017/07/offiziell-anthony-modeste-wechselt-vom-1-fc-koeln-zu-tianjin-quanjian",
+        "https://aws.fbref.com/en/squads/bc357bf7/history/Koln-Stats-and-History"
+      ]
+    },
+    {
+      "id": "koeln-15",
+      "tier": "sollte",
+      "title": "Die Baumgart-Zeit",
+      "icon": "🧢",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Der Mann mit der Schiebermütze",
+          "t": "2021 hatte sich der FC gerade erst in der Relegation gegen Holstein Kiel gerettet. Dann kam Steffen Baumgart vom SC Paderborn – mit Schiebermütze, lauter Stimme und Vollgas-Fußball. Die Fans liebten seine ehrliche, emotionale Art. Gleich in seiner ersten Saison 2021/22 führte er das Team auf Platz 7 und damit nach Europa. Anthony Modeste, inzwischen zurück, traf 20-mal."
+        },
+        {
+          "h": "Europa und Abschied",
+          "t": "2022/23 spielte der FC Conference League. Doch wichtige Spieler wurden verkauft – Modeste etwa ging 2022 ausgerechnet zum BVB –, und die Transfersperre verhinderte später Ersatz. Im Dezember 2023, mitten im Abstiegskampf, trennten sich Club und Trainer. Bei vielen Fans ist Baumgart bis heute beliebt."
+        },
+        {
+          "h": "Ein Erbe für heute",
+          "t": "Baumgarts Einfluss reicht bis in die Gegenwart: René Wagner, Stand Dezember 2026 Cheftrainer des FC, war damals sein Co-Trainer. Die Baumgart-Jahre stehen für das, was Kölner lieben – Leidenschaft und das Gefühl, dass Mannschaft und Fans zusammengehören."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-15-1",
+          "type": "mc",
+          "q": "Welches Markenzeichen trug Steffen Baumgart an der Seitenlinie?",
+          "options": [
+            "Eine Schiebermütze",
+            "Anzug mit Krawatte",
+            "Eine Sonnenbrille",
+            "Einen FC-Schal"
+          ],
+          "answer": 0,
+          "explain": "Die Schiebermütze wurde zu seinem Erkennungszeichen."
+        },
+        {
+          "id": "koeln-15-2",
+          "type": "cloze",
+          "q": "In Baumgarts erster Saison 2021/22 wurde der FC ___.",
+          "options": [
+            "Siebter",
+            "Dritter",
+            "Fünfzehnter",
+            "Zweiter"
+          ],
+          "answer": 0,
+          "explain": "Platz 7 bedeutete die Qualifikation für die Conference League."
+        },
+        {
+          "id": "koeln-15-3",
+          "type": "tf",
+          "q": "Der heutige FC-Trainer René Wagner war unter Baumgart Co-Trainer.",
+          "answer": true,
+          "volatile": true,
+          "explain": "Wagner war Baumgarts Assistent – Stand Dezember 2026 ist er selbst Cheftrainer in Köln."
+        },
+        {
+          "id": "koeln-15-4",
+          "type": "mc",
+          "q": "Von welchem Verein kam Baumgart 2021 nach Köln?",
+          "options": [
+            "SC Paderborn",
+            "Union Berlin",
+            "Hamburger SV",
+            "Hansa Rostock"
+          ],
+          "answer": 0,
+          "explain": "Aus Paderborn – wie später auch Lukas Kwasniok."
+        },
+        {
+          "id": "koeln-15-5",
+          "type": "tf",
+          "q": "Baumgart führte den FC 2025 zurück in die Bundesliga.",
+          "answer": false,
+          "explain": "Falsch: Baumgart ging schon im Dezember 2023. Den Aufstieg 2025 sicherte Friedhelm Funkel."
+        }
+      ],
+      "sources": [
+        "https://www.90min.de/posts/koln-feiert-europa-und-sollte-sich-trotzdem-argern-kommentar",
+        "https://www.bundesliga.com/de/bundesliga/spieltag/2021-2022/33/1-fc-koeln-vs-vfl-wolfsburg/news",
+        "https://www.bundesliga.com/de/bundesliga/news/anthony-modeste-borussia-dortmund-wechsel-haller-ersatz-1-fc-koln-20808",
+        "https://www.sport1.de/news/fussball/bundesliga/2023/12/koln-trennt-sich-von-steffen-baumgart",
+        "https://www.bundesliga.com/de/bundesliga/news/fc-koeln-rene-wagner-neuer-trainer-portrait-36610",
+        "https://web.de/magazine/sport/fussball/bundesliga/1-fc-koeln-feuert-kwasniok-offenbart-eigene-strukturkrise-42039030"
+      ]
+    },
+    {
+      "id": "koeln-16",
+      "tier": "sollte",
+      "title": "Jonas Hector – der Treue",
+      "icon": "🫡",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Der Spätstarter",
+          "t": "Jonas Hector spielte mit 20 noch in der Oberliga, ehe er 2010 zum FC kam. Er arbeitete sich bis in die Nationalmannschaft hoch – ein Weg, den kaum ein Profi schafft. Bei der EM 2016 verwandelte er im Viertelfinale gegen Italien den entscheidenden Elfmeter im Elfmeterschießen. Ganz Deutschland jubelte über den bescheidenen Kölner."
+        },
+        {
+          "h": "Treue in der 2. Liga",
+          "t": "2018 stieg der FC ab – und Hector, damals Nationalspieler, verlängerte trotzdem und ging mit in die 2. Liga. Das ist im Profifußball fast unerhört. Als Kapitän führte er das Team 2019 zurück in die Bundesliga. Für Fans ist er seitdem der Inbegriff von Vereinstreue."
+        },
+        {
+          "h": "Abschied mit 33",
+          "t": "2020 trat Hector aus der Nationalmannschaft zurück, 2023 beendete er überraschend früh seine Karriere. Sein letztes Spiel machte er an seinem 33. Geburtstag gegen den FC Bayern. Für einen anderen Bundesligisten hat er nie gespielt – darum genießt er in Köln Legendenstatus."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-16-1",
+          "type": "mc",
+          "q": "Wofür ist Jonas Hector bei FC-Fans besonders berühmt?",
+          "options": [
+            "Er ging als Nationalspieler mit in die 2. Liga",
+            "Er schoss die meisten Tore der Vereinsgeschichte",
+            "Er war Kapitän beim Double 1978",
+            "Er wechselte für eine Rekordsumme nach England"
+          ],
+          "answer": 0,
+          "explain": "Nach dem Abstieg 2018 blieb er – das machte ihn zum Symbol der Vereinstreue."
+        },
+        {
+          "id": "koeln-16-2",
+          "type": "mc",
+          "q": "Was gelang Jonas Hector bei der EM 2016?",
+          "options": [
+            "Er verwandelte den entscheidenden Elfmeter gegen Italien",
+            "Er schoss das Siegtor im Finale",
+            "Er wurde Torschützenkönig des Turniers",
+            "Er hielt im Elfmeterschießen gegen Italien einen Schuss"
+          ],
+          "answer": 0,
+          "explain": "Im Viertelfinale traf er zum 6:5 im Elfmeterschießen – Deutschland stand im Halbfinale."
+        },
+        {
+          "id": "koeln-16-3",
+          "type": "order",
+          "q": "Bringe Jonas Hectors Karriere in die zeitliche Reihenfolge.",
+          "items": [
+            "Wechsel aus der Oberliga zum FC",
+            "Entscheidender Elfmeter bei der EM gegen Italien",
+            "Mit dem FC in die 2. Liga",
+            "Karriereende an seinem 33. Geburtstag"
+          ],
+          "explain": "2010, 2016, 2018, 2023."
+        },
+        {
+          "id": "koeln-16-4",
+          "type": "tf",
+          "q": "Nach dem Abstieg 2018 wechselte Hector zu einem anderen Bundesligisten.",
+          "answer": false,
+          "explain": "Falsch: Er blieb in Köln, spielte 2. Liga und führte das Team als Kapitän zurück."
+        },
+        {
+          "id": "koeln-16-5",
+          "type": "flash",
+          "q": "Warum ist Jonas Hector für FC-Fans ein Vorbild?",
+          "a": "Wegen seiner Treue: Er blieb nach dem Abstieg 2018 als Nationalspieler, führte das Team als Kapitän zurück und spielte nie für einen anderen Bundesligisten."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jonas_Hector",
+        "https://www.leinetal24.de/sport/fussball/em-2016-jonas-hector-karriere-elfmeter-italien-zr-6538128.html",
+        "https://datencenter.dfb.de/datencenter/europameisterschaft/2016-in-frankreich/viertelfinale/deutschland-italien-2231172",
+        "https://www.sport1.de/news/fussball/bundesliga/2023/04/fc-kapitan-hector-gibt-karriereende-bekannt",
+        "https://www.sportschau.de/fussball/bundesliga/jonas-hector-karriereende-102.html"
+      ]
+    },
+    {
+      "id": "koeln-17",
+      "tier": "sollte",
+      "title": "Transfersperre, Abstieg und Funkels Rettung",
+      "icon": "🚫",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Der Fall Potočnik",
+          "t": "Anfang 2022 holte der FC den jungen Slowenen Jaka Čuber Potočnik von Olimpija Ljubljana. Der Spieler hatte seinen Vertrag dort einseitig gekündigt. Die FIFA urteilte, der FC habe ihn zum Vertragsbruch verleitet, und verhängte eine Transfersperre. Der Sportgerichtshof CAS bestätigte sie im Dezember 2023: Zwei Wechselperioden lang durfte der FC keine neuen Spieler registrieren."
+        },
+        {
+          "h": "Abstieg Nummer sieben",
+          "t": "Die Sperre traf den FC mitten im Abstiegskampf. Baumgart war schon weg, sein Nachfolger Timo Schultz gewann nur wenige Spiele. Am letzten Spieltag 2024 besiegelte ein 1:4 in Heidenheim den siebten Abstieg. Und wegen der Sperre durfte man nicht einmal neue Spieler für die 2. Liga holen."
+        },
+        {
+          "h": "Funkel, der Retter",
+          "t": "In der 2. Liga 2024/25 wackelte der Aufstieg kurz vor Schluss. Der FC trennte sich von Trainer Gerhard Struber und Sportchef Christian Keller und holte für die letzten zwei Spiele Friedhelm Funkel zurück. Funkel gewann beide – Aufstieg als Zweitliga-Meister! Er ist der Trainer mit den meisten Bundesliga-Aufstiegen."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-17-1",
+          "type": "mc",
+          "q": "Wegen welches Spielers bekam der FC eine Transfersperre?",
+          "options": [
+            "Jaka Čuber Potočnik",
+            "Said El Mala",
+            "Anthony Modeste",
+            "Jonas Hector"
+          ],
+          "answer": 0,
+          "explain": "Der FC hatte den jungen Slowenen geholt, nachdem er seinen Vertrag bei Olimpija Ljubljana einseitig gekündigt hatte."
+        },
+        {
+          "id": "koeln-17-2",
+          "type": "mc",
+          "q": "Wie lange galt die Transfersperre gegen den FC?",
+          "options": [
+            "Zwei Wechselperioden",
+            "Eine Wechselperiode",
+            "Vier Wechselperioden",
+            "Drei Jahre"
+          ],
+          "answer": 0,
+          "explain": "Zwei Transferfenster lang durfte der FC keine neuen Spieler registrieren – mitten im Abstiegskampf und danach in der 2. Liga."
+        },
+        {
+          "id": "koeln-17-3",
+          "type": "cloze",
+          "q": "Für die letzten zwei Spiele der Saison 2024/25 holte der FC Trainer ___ zurück.",
+          "options": [
+            "Friedhelm Funkel",
+            "Peter Stöger",
+            "Steffen Baumgart",
+            "Christoph Daum"
+          ],
+          "answer": 0,
+          "explain": "Funkel gewann beide Spiele und sicherte den Aufstieg."
+        },
+        {
+          "id": "koeln-17-4",
+          "type": "order",
+          "q": "Bringe die Ereignisse in die zeitliche Reihenfolge.",
+          "items": [
+            "CAS bestätigt die Transfersperre",
+            "Abstieg nach 1:4 in Heidenheim",
+            "Funkel übernimmt für zwei Spiele",
+            "Aufstieg als Zweitliga-Meister"
+          ],
+          "explain": "Dezember 2023, Mai 2024, Mai 2025 – und gleich danach der Aufstieg."
+        },
+        {
+          "id": "koeln-17-5",
+          "type": "mc",
+          "q": "Welches Gericht bestätigte die Transfersperre im Dezember 2023?",
+          "options": [
+            "Der Sportgerichtshof CAS",
+            "Das DFB-Sportgericht",
+            "Die UEFA-Disziplinarkammer",
+            "Das Bundesverfassungsgericht"
+          ],
+          "answer": 0,
+          "explain": "Der Internationale Sportgerichtshof CAS bestätigte das Urteil der FIFA."
+        }
+      ],
+      "sources": [
+        "https://fc.de/en/cas-confirm-transfer-ban",
+        "https://www.goal.com/de/meldungen/1-fc-koeln-transfersperre-fifa-zwei-wechselperioden/blt3d1dcb21e89fa78b",
+        "https://www.ligainsider.de/1-fc-koeln/15/cas-bestaetigt-transfersperre-gegen-den-1-fc-koeln-349859/",
+        "https://www.sport1.de/news/fussball/bundesliga/2024/05/1-fc-koln-ein-abstieg-mit-ansage",
+        "https://www.bundesliga.com/de/2bundesliga/news/1-fc-koln-gerhard-struber-christian-keller-aus-entlassung-aufstieg-friedhelm-funkel-32043",
+        "https://www.sport1.de/?p=3884209"
+      ]
+    },
+    {
+      "id": "koeln-18",
+      "tier": "sollte",
+      "title": "Fankultur: Südkurve, Karneval, Kölsch",
+      "icon": "🎭",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Die Südkurve",
+          "t": "Die lautesten Fans stehen in der Südkurve des RheinEnergieStadions. Dort organisieren Ultragruppen wie die „Wilde Horde“, gegründet 1996, die Gesänge und große Choreografien. Wer zum ersten Mal ins Stadion geht und es ruhiger mag, sucht sich besser einen Sitzplatz auf der Längsseite."
+        },
+        {
+          "h": "FC und Karneval",
+          "t": "Köln ohne Karneval geht nicht – und der FC gehört dazu. Die Hymne stammt von den Höhnern, die auch im Karneval eine große Nummer sind, und das Maskottchen war ein Geschenk auf einer Karnevalssitzung. Der Narrenruf in Köln lautet „Kölle Alaaf!“ – damit liegst du bei Fans fast immer richtig."
+        },
+        {
+          "h": "Kölsch und das Grundgesetz",
+          "t": "Nach dem Spiel trinkt man Kölsch – das helle Bier aus kleinen, schmalen Gläsern, den „Stangen“. Und viele Fans leben nach dem „Kölschen Grundgesetz“: Artikel 1 „Et es wie et es“ (Es ist, wie es ist), Artikel 2 „Et kütt wie et kütt“ (Es kommt, wie es kommt), Artikel 3 „Et hätt noch immer jot jejange“ (Es ist noch immer gut gegangen). Perfekt für eine Fahrstuhlmannschaft."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-18-1",
+          "type": "mc",
+          "q": "Wo stehen die lautesten FC-Fans im Stadion?",
+          "options": [
+            "In der Südkurve",
+            "In der Nordkurve",
+            "Auf der Haupttribüne",
+            "Im Gästeblock"
+          ],
+          "answer": 0,
+          "explain": "Die Südkurve ist die Heimat der aktiven Fanszene – mit Gesängen und Choreos."
+        },
+        {
+          "id": "koeln-18-2",
+          "type": "match",
+          "q": "Ordne die Artikel des Kölschen Grundgesetzes ihrer Bedeutung zu.",
+          "pairs": [
+            [
+              "Et es wie et es",
+              "Es ist, wie es ist"
+            ],
+            [
+              "Et kütt wie et kütt",
+              "Es kommt, wie es kommt"
+            ],
+            [
+              "Et hätt noch immer jot jejange",
+              "Es ist noch immer gut gegangen"
+            ]
+          ],
+          "explain": "Die ersten drei Artikel – Kölsche Gelassenheit in Reinform."
+        },
+        {
+          "id": "koeln-18-3",
+          "type": "cloze",
+          "q": "In Köln trinkt man ___ aus kleinen „Stangen“.",
+          "options": [
+            "Kölsch",
+            "Alt",
+            "Pils",
+            "Weizen"
+          ],
+          "answer": 0,
+          "explain": "Kölsch aus der Stange – Alt ist das Bier der Düsseldorfer."
+        },
+        {
+          "id": "koeln-18-4",
+          "type": "tf",
+          "q": "Die „Wilde Horde“ ist eine Ultragruppe aus der Kölner Südkurve.",
+          "answer": true,
+          "explain": "Gegründet 1996, organisiert sie Gesänge und Choreografien."
+        },
+        {
+          "id": "koeln-18-5",
+          "type": "tf",
+          "q": "Der Karnevalsruf in Köln lautet „Helau“.",
+          "answer": false,
+          "explain": "Falsch: In Köln ruft man „Alaaf“. „Helau“ hört man z. B. in Düsseldorf und Mainz."
+        }
+      ],
+      "sources": [
+        "https://epflicht.ulb.uni-bonn.de/download/pdf/798133",
+        "https://www.vice.com/de/article/koelns-vorsaenger-ueber-rb-leipzig-wenn-es-nach-mir-geht-fhrt-keine-szene-hin-234/",
+        "https://www.leinetal24.de/welt/regeln-brauhaus-speisekarte-stadt-koeln-eigenes-grundgesetz-artikel-zr-93278334.html",
+        "https://www.vonengelhardt.com/en/german-legal-news/54-practicalitiesholidays/561-constitution-of-cologne",
+        "https://koeln.mitvergnuegen.com/koelnhaktnach/fc-koeln-geissbock-maskottchen",
+        "https://www.eventim.de/artist/hoehner/"
+      ]
+    },
+    {
+      "id": "koeln-19",
+      "tier": "kann",
+      "title": "Weltmeister aus Köln",
+      "icon": "🌟",
+      "volatile": false,
+      "story": [
+        {
+          "h": "1954 und 1966",
+          "t": "Hans Schäfer, der Star der Meisterteams 1962 und 1964, war schon 1954 beim „Wunder von Bern“ Weltmeister geworden. Bei der WM 1966 schrieb Verteidiger Wolfgang Weber Geschichte: Im Finale in Wembley gegen England erzielte er in letzter Minute das 2:2 und erzwang die Verlängerung – die Deutschland dann verlor."
+        },
+        {
+          "h": "1974 und 1990",
+          "t": "1974 wurden Wolfgang Overath und Heinz Flohe mit Deutschland Weltmeister; Flohe, ein feiner Techniker, saß im Finale allerdings nur auf der Bank. 1990 standen gleich mehrere Kölner im Weltmeisterkader, darunter Torwart Bodo Illgner, Pierre Littbarski und Thomas Häßler, dessen Tor gegen Wales die WM-Teilnahme gesichert hatte."
+        },
+        {
+          "h": "2014: Poldi",
+          "t": "Der jüngste Weltmeister mit FC-Wurzeln ist Lukas Podolski (2014). Er spielte damals zwar bei Arsenal, ist aber im Herzen Kölner geblieben. Die Liste zeigt: Der FC war über Jahrzehnte eine Adresse für Nationalspieler – ein schönes Argument, wenn jemand den Club nur als Fahrstuhlmannschaft sieht."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-19-1",
+          "type": "match",
+          "q": "Ordne jedem Spieler sein WM-Titeljahr zu.",
+          "pairs": [
+            [
+              "Hans Schäfer",
+              "1954"
+            ],
+            [
+              "Wolfgang Overath",
+              "1974"
+            ],
+            [
+              "Bodo Illgner",
+              "1990"
+            ],
+            [
+              "Lukas Podolski",
+              "2014"
+            ]
+          ],
+          "explain": "Bei allen vier deutschen WM-Titeln war ein Spieler mit FC-Vergangenheit dabei."
+        },
+        {
+          "id": "koeln-19-2",
+          "type": "mc",
+          "q": "Welcher Kölner erzielte im WM-Finale 1966 in Wembley das 2:2?",
+          "options": [
+            "Wolfgang Weber",
+            "Wolfgang Overath",
+            "Hans Schäfer",
+            "Heinz Flohe"
+          ],
+          "answer": 0,
+          "explain": "Weber traf in letzter Minute und erzwang die Verlängerung."
+        },
+        {
+          "id": "koeln-19-3",
+          "type": "mc",
+          "q": "Welche Rolle hatte Heinz Flohe im WM-Finale 1974?",
+          "options": [
+            "Er saß auf der Bank",
+            "Er schoss das Siegtor",
+            "Er war Kapitän",
+            "Er bereitete das 1:0 vor"
+          ],
+          "answer": 0,
+          "explain": "Flohe kam im Finale nicht zum Einsatz – Weltmeister ist er trotzdem."
+        },
+        {
+          "id": "koeln-19-4",
+          "type": "cloze",
+          "q": "Bei der WM 1990 stand der Kölner Torwart ___ im deutschen Tor.",
+          "options": [
+            "Bodo Illgner",
+            "Toni Schumacher",
+            "Timo Horn",
+            "Marvin Schwäbe"
+          ],
+          "answer": 0,
+          "explain": "Illgner war 1990 die Nummer eins. Schumacher stand bei den WMs 1982 und 1986 im Tor."
+        },
+        {
+          "id": "koeln-19-5",
+          "type": "mc",
+          "q": "Wer sicherte mit seinem Tor gegen Wales die WM-Teilnahme 1990?",
+          "options": [
+            "Thomas Häßler",
+            "Pierre Littbarski",
+            "Klaus Allofs",
+            "Lukas Podolski"
+          ],
+          "answer": 0,
+          "explain": "Häßler nannte es später das wichtigste Tor seiner Karriere."
+        },
+        {
+          "id": "koeln-19-6",
+          "type": "flash",
+          "q": "Nenne drei Kölner, die 1990 Weltmeister wurden.",
+          "a": "Bodo Illgner, Pierre Littbarski und Thomas Häßler."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wolfgang_Weber",
+        "https://inside.fifa.com/de/news/kein-weber-kein-wembley-tor-2813260",
+        "https://www.dfb.de/news/detail/weltmeister-heinz-flohe-waere-heute-70-jahre-alt-geworden-181076",
+        "https://www.dfb.de/news/detail/wm-1990-ein-daempfer-zur-rechten-zeit-186092/",
+        "https://en.wikipedia.org/wiki/Wolfgang_Overath",
+        "https://www.tagesspiegel.de/themen/lukas-podolski/"
+      ]
+    },
+    {
+      "id": "koeln-20",
+      "tier": "kann",
+      "title": "Rekorde und Rekordhalter",
+      "icon": "📊",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Die Rekordmänner",
+          "t": "Toni Schumacher hat mit 422 Partien die meisten Bundesligaspiele für den FC bestritten. Rekordtorschütze in der Bundesliga ist Hannes Löhr mit 166 Toren – 1968 war er sogar Torschützenkönig der Liga. Zählt man alle Pflichtspiele seit 1948, liegt Hans Schäfer vorne."
+        },
+        {
+          "h": "Sechs auf einen Streich",
+          "t": "Am 17. August 1977 schoss Dieter Müller beim 7:2 gegen Werder Bremen sechs Tore – bis heute Bundesliga-Rekord für ein einzelnes Spiel. Weder Gerd Müller noch Robert Lewandowski haben das geschafft. Kurios: Fernsehbilder von dem Spiel gibt es nicht, nur Fotos."
+        },
+        {
+          "h": "Rekorde, die keiner will",
+          "t": "Die Kehrseite: Mit sieben Abstiegen gehört der FC zu den Vereinen mit den meisten Bundesliga-Abstiegen – Rekordabsteiger ist allerdings der 1. FC Nürnberg. Und noch ein Gegensatz: Trotz aller Abstürze hat der FC heute weit über 150.000 Mitglieder."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-20-1",
+          "type": "mc",
+          "q": "Wer ist Bundesliga-Rekordtorschütze des FC?",
+          "options": [
+            "Hannes Löhr",
+            "Lukas Podolski",
+            "Anthony Modeste",
+            "Dieter Müller"
+          ],
+          "answer": 0,
+          "explain": "Löhr erzielte 166 Bundesligatore für den FC."
+        },
+        {
+          "id": "koeln-20-2",
+          "type": "cloze",
+          "q": "Dieter Müller schoss 1977 in einem Bundesligaspiel ___ Tore – bis heute Rekord.",
+          "options": [
+            "sechs",
+            "fünf",
+            "sieben",
+            "vier"
+          ],
+          "answer": 0,
+          "explain": "Sechs Tore beim 7:2 gegen Werder Bremen."
+        },
+        {
+          "id": "koeln-20-3",
+          "type": "tf",
+          "q": "Von Dieter Müllers Sechs-Tore-Spiel gibt es keine Fernsehbilder.",
+          "answer": true,
+          "explain": "Es existieren nur Fotos – das macht den Rekord fast zur Legende."
+        },
+        {
+          "id": "koeln-20-4",
+          "type": "mc",
+          "q": "Welcher Verein ist Rekordabsteiger der Bundesliga?",
+          "options": [
+            "1. FC Nürnberg",
+            "1. FC Köln",
+            "Hertha BSC",
+            "Arminia Bielefeld"
+          ],
+          "answer": 0,
+          "explain": "Nürnberg liegt vorn – der FC gehört mit sieben Abstiegen aber zu den Spitzenreitern dieser ungeliebten Liste."
+        },
+        {
+          "id": "koeln-20-5",
+          "type": "match",
+          "q": "Ordne jedem Rekordhalter seinen Rekord zu.",
+          "pairs": [
+            [
+              "Toni Schumacher",
+              "Meiste Bundesligaspiele für den FC"
+            ],
+            [
+              "Hannes Löhr",
+              "Meiste Bundesligatore für den FC"
+            ],
+            [
+              "Dieter Müller",
+              "Sechs Tore in einem Spiel"
+            ]
+          ],
+          "explain": "422 Spiele, 166 Tore, sechs Tore an einem Abend."
+        },
+        {
+          "id": "koeln-20-6",
+          "type": "flash",
+          "q": "Welche zwei Vereins-Rekordhalter des FC solltest du kennen?",
+          "a": "Toni Schumacher (meiste Bundesligaspiele, 422) und Hannes Löhr (meiste Bundesligatore, 166)."
+        }
+      ],
+      "sources": [
+        "https://www.bundesliga.com/en/bundesliga/news/cologne-club-by-club-historical-guide-koln-podolski-24151",
+        "https://fc-koeln.de/en/club/about-the-club/history-and-honours",
+        "https://datencenter.dfb.de/datencenter/personen/hannes-loehr/spieler",
+        "https://www.bundesliga.com/de/bundesliga/news/dieter-muller-rekord-sechs-tore-1-fc-koln-werder-bremen-24459",
+        "https://www.dfb.de/news/detail/sechserpack-und-schicksalsschlaege-dieter-mueller-wird-70-260223",
+        "https://www.90min.de/posts/die-vereine-mit-den-meisten-bundesliga-abstiegen",
+        "https://datencenter.dfb.de/datencenter/vereine/1-fc-koeln-e-v"
+      ]
+    },
+    {
+      "id": "koeln-21",
+      "tier": "kann",
+      "title": "Wer den FC führt",
+      "icon": "🧭",
+      "volatile": true,
+      "story": [
+        {
+          "h": "Präsident Jörn Stobbe",
+          "t": "Der 1. FC Köln ist ein eingetragener Verein – die Mitglieder wählen den Vorstand. Im September 2025 setzte sich nach einer über achtstündigen Mitgliederversammlung das Team um den Immobilienmanager Jörn Stobbe durch. Stand Dezember 2026 ist Stobbe Präsident. Sein Vorgänger Werner Wolf war seit 2019 im Amt."
+        },
+        {
+          "h": "Der Sportchef: Thomas Kessler",
+          "t": "Für den Kader verantwortlich ist Thomas Kessler, seit Januar 2026 als Geschäftsführer Sport. Er war früher selbst Torwart beim FC und übernahm im Mai 2025 die sportliche Leitung, als Christian Keller gehen musste. Im Sommer 2026 lehnte er mehrere Angebote von Borussia Dortmund für Said El Mala ab."
+        },
+        {
+          "h": "Vom Aufstieg zum Trainerwechsel",
+          "t": "Nach Gerhard Struber und Aufstiegsretter Friedhelm Funkel holte Kessler 2025 Lukas Kwasniok vom SC Paderborn. Kwasniok startete gut, doch nach sieben sieglosen Spielen und einem 3:3 in Gladbach war im März 2026 Schluss. Co-Trainer René Wagner übernahm – zunächst übergangsweise, ab Mai 2026 dann fest."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-21-1",
+          "type": "mc",
+          "q": "Wer ist (Stand Dezember 2026) Präsident des 1. FC Köln?",
+          "options": [
+            "Jörn Stobbe",
+            "Werner Wolf",
+            "Wolfgang Overath",
+            "Thomas Kessler"
+          ],
+          "answer": 0,
+          "explain": "Stobbe wurde im September 2025 gewählt. Wolf war sein Vorgänger, Overath Präsident von 2004 bis 2011."
+        },
+        {
+          "id": "koeln-21-2",
+          "type": "mc",
+          "q": "Welche Funktion hat Thomas Kessler (Stand Dezember 2026)?",
+          "options": [
+            "Geschäftsführer Sport",
+            "Präsident",
+            "Cheftrainer",
+            "Torwarttrainer"
+          ],
+          "answer": 0,
+          "explain": "Seit Januar 2026 ist er Geschäftsführer Sport, davor war er Sportdirektor."
+        },
+        {
+          "id": "koeln-21-3",
+          "type": "tf",
+          "q": "Lukas Kwasniok kam 2025 von Union Berlin nach Köln.",
+          "answer": false,
+          "explain": "Falsch: Er kam vom SC Paderborn – wie einst Steffen Baumgart."
+        },
+        {
+          "id": "koeln-21-4",
+          "type": "order",
+          "q": "Bringe die FC-Trainer seit 2024 in die zeitliche Reihenfolge.",
+          "items": [
+            "Gerhard Struber",
+            "Friedhelm Funkel",
+            "Lukas Kwasniok",
+            "René Wagner"
+          ],
+          "explain": "Struber in der 2. Liga, Funkel für zwei Spiele, Kwasniok nach dem Aufstieg, Wagner seit März 2026."
+        },
+        {
+          "id": "koeln-21-5",
+          "type": "tf",
+          "q": "Thomas Kessler war früher Torwart beim FC.",
+          "answer": true,
+          "explain": "Er verbrachte fast seine ganze Profikarriere als Torwart in Köln."
+        },
+        {
+          "id": "koeln-21-6",
+          "type": "cloze",
+          "q": "Kwasniok musste im März 2026 nach einem 3:3 im Derby bei ___ gehen.",
+          "options": [
+            "Borussia Mönchengladbach",
+            "Bayer Leverkusen",
+            "Fortuna Düsseldorf",
+            "Borussia Dortmund"
+          ],
+          "answer": 0,
+          "explain": "Nach dem 3:3 in Gladbach und sieben Spielen ohne Sieg zog der Club die Reißleine."
+        }
+      ],
+      "sources": [
+        "https://fc.de/en/news/all-news/new-fc-board-of-directors-elected",
+        "https://www.news.de/sport/858992065/nach-mammut-sitzung-stobbe-neuer-fc-praesident-1-fc-koeln-news-der-dpa-aktuell-zu-bundesliga/1/",
+        "https://sport.sky.de/fussball/artikel/thomas-kessler-beim-1-fc-koeln-vom-sportdirektor-zum-sport-geschaeftsfuehrer-befoerdert/13497531/34943",
+        "https://fc.de/en/news/all-news/thomas-kessler-takes-over-as-sporting-director-at-1-fc-koeln",
+        "https://www.zdfheute.de/sport/bundesliga-1-fc-koeln-trainer-lukas-kwasniok-100.html",
+        "https://www.zdfheute.de/sport/bundesliga-koeln-entlaesst-kwasniok-wagner-uebernimmt-100.html",
+        "https://fc.de/en/news/all-news/rene-wagner-remains-fc-head-coach"
+      ]
+    },
+    {
+      "id": "koeln-22",
+      "tier": "kann",
+      "title": "Kuriositäten und Anekdoten",
+      "icon": "🤪",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Seltsame Fäden zum BVB",
+          "t": "Zwischen Köln und Dortmund gibt es kuriose Verbindungen: Hennes IX. feierte sein Debüt 2019 ausgerechnet gegen den BVB. Peter Stöger wurde 2017 in Köln entlassen und saß wenige Tage später auf der Dortmunder Bank. Anthony Modeste wechselte 2022 von Köln zum BVB. Und 2026 wollte Dortmund Said El Mala – vergeblich."
+        },
+        {
+          "h": "Daum gegen Hoeneß",
+          "t": "Christoph Daum führte den FC 1989 und 1990 zweimal zur Vizemeisterschaft. Legendär wurde sein Dauerstreit mit Bayern-Manager Uli Hoeneß im Titelkampf 1989. Zur Meisterschaft reichte es nicht – mitten in der WM 1990 wurde Daum entlassen."
+        },
+        {
+          "h": "Funkel, der Feuerwehrmann",
+          "t": "Friedhelm Funkel rettete den FC gleich zweimal: 2021 übernahm er kurz vor Saisonende und hielt die Klasse in der Relegation gegen Holstein Kiel – nach einem 0:1 im Hinspiel mit einem 5:1 im Rückspiel. 2025 kam er für ganze zwei Spiele zurück und holte den Aufstieg."
+        }
+      ],
+      "cards": [
+        {
+          "id": "koeln-22-1",
+          "type": "mc",
+          "q": "Gegen welchen Gegner feierte Hennes IX. 2019 sein Debüt?",
+          "options": [
+            "Borussia Dortmund",
+            "Borussia Mönchengladbach",
+            "Bayern München",
+            "Bayer Leverkusen"
+          ],
+          "answer": 0,
+          "explain": "Ausgerechnet gegen den BVB – eine von vielen kuriosen Köln-Dortmund-Verbindungen."
+        },
+        {
+          "id": "koeln-22-2",
+          "type": "tf",
+          "q": "Christoph Daum wurde mit dem FC Deutscher Meister.",
+          "answer": false,
+          "explain": "Falsch: Unter Daum wurde der FC 1989 und 1990 nur Vizemeister."
+        },
+        {
+          "id": "koeln-22-3",
+          "type": "cloze",
+          "q": "Friedhelm Funkel rettete den FC 2021 in der Relegation gegen ___.",
+          "options": [
+            "Holstein Kiel",
+            "Hamburger SV",
+            "Fortuna Düsseldorf",
+            "Arminia Bielefeld"
+          ],
+          "answer": 0,
+          "explain": "Nach 0:1 zu Hause gewann der FC in Kiel 5:1."
+        },
+        {
+          "id": "koeln-22-4",
+          "type": "mc",
+          "q": "Mit wem lieferte sich Christoph Daum 1989 einen legendären Streit?",
+          "options": [
+            "Uli Hoeneß",
+            "Franz Beckenbauer",
+            "Karl-Heinz Rummenigge",
+            "Jupp Heynckes"
+          ],
+          "answer": 0,
+          "explain": "Der Zoff zwischen Daum und Bayern-Manager Hoeneß prägte den Titelkampf 1989."
+        },
+        {
+          "id": "koeln-22-5",
+          "type": "match",
+          "q": "Ordne jede Köln-Dortmund-Verbindung ihrem Jahr zu.",
+          "pairs": [
+            [
+              "Stöger wechselt von Köln zum BVB",
+              "2017"
+            ],
+            [
+              "Hennes IX. debütiert gegen Dortmund",
+              "2019"
+            ],
+            [
+              "Modeste geht zum BVB",
+              "2022"
+            ],
+            [
+              "BVB scheitert im Werben um El Mala",
+              "2026"
+            ]
+          ],
+          "explain": "Vier Geschichten, die du im Gespräch mit Fans beider Clubs nutzen kannst."
+        },
+        {
+          "id": "koeln-22-6",
+          "type": "flash",
+          "q": "Nenne eine kuriose Verbindung zwischen dem FC und dem BVB.",
+          "a": "Z. B.: Peter Stöger ging 2017 direkt von Köln zum BVB; Hennes IX. debütierte 2019 gegen Dortmund; Modeste wechselte 2022 zum BVB; 2026 wollte der BVB El Mala, bekam ihn aber nicht."
+        }
+      ],
+      "sources": [
+        "https://fc-koeln.de/en/club/about-the-club/hennes-the-mascot-of-1-fc-koeln",
+        "https://sport.sky.de/fussball/artikel/borussia-dortmund-trennt-sich-von-peter-bosz-peter-stoeger-uebernimmt/11164735/34252",
+        "https://www.bundesliga.com/de/bundesliga/news/anthony-modeste-borussia-dortmund-wechsel-haller-ersatz-1-fc-koln-20808",
+        "https://www.bundesliga.com/de/bundesliga/news/borussia-dortmund-said-el-mala-1-fc-koln-transfer-angebot-verhandlungsende-38606",
+        "https://en.wikipedia.org/wiki/Christoph_Daum",
+        "https://www.bayer04.de/en-us/news/bayer04/legend-christoph-daum-the-man-who-taught-us-to-want",
+        "https://www.90min.de/posts/wildes-tor-spektakel-in-kiel-koln-macht-klassenerhalt-fix-01f6weaqreqg",
+        "https://www.abendzeitung-muenchen.de/sport/fussball/koeln-retter-funkel-in-rente-werner-laesst-zukunft-offen-art-731463"
+      ]
+    }
+  ],
+  "smalltalk": {
+    "terms": [
+      {
+        "id": "koeln-t-effzeh",
+        "term": "Effzeh",
+        "meaning": "„FC“ so geschrieben, wie man es spricht – der wichtigste Spitzname des 1. FC Köln",
+        "example": "Bist du auch Effzeh-Fan?"
+      },
+      {
+        "id": "koeln-t-geissboecke",
+        "term": "Geißböcke",
+        "meaning": "Spitzname der FC-Spieler, abgeleitet vom Maskottchen Hennes",
+        "example": "Die Geißböcke haben heute richtig gekämpft."
+      },
+      {
+        "id": "koeln-t-hennes",
+        "term": "Hennes",
+        "meaning": "Der lebende Geißbock und Maskottchen des FC – seit 2019 Hennes IX.",
+        "example": "War Hennes heute auch im Stadion?"
+      },
+      {
+        "id": "koeln-t-diva",
+        "term": "Launische Diva",
+        "meaning": "Liebevoll-genervter Spitzname für den unberechenbaren FC",
+        "example": "Typisch launische Diva – erst Leipzig schlagen, dann in Kiel verlieren."
+      },
+      {
+        "id": "koeln-t-rheinderby",
+        "term": "Rheinderby",
+        "meaning": "Das Duell 1. FC Köln gegen Borussia Mönchengladbach – das wichtigste Spiel der Saison",
+        "example": "Fährst du zum Rheinderby nach Gladbach?"
+      },
+      {
+        "id": "koeln-t-fohlen",
+        "term": "Fohlen",
+        "meaning": "Spitzname von Borussia Mönchengladbach, dem größten Rivalen",
+        "example": "Gegen die Fohlen zählt nur ein Sieg."
+      },
+      {
+        "id": "koeln-t-fahrstuhl",
+        "term": "Fahrstuhlmannschaft",
+        "meaning": "Team, das ständig zwischen 1. und 2. Liga pendelt – beim FC sieben Abstiege seit 1998",
+        "example": "Hoffentlich ist die Zeit als Fahrstuhlmannschaft endlich vorbei."
+      },
+      {
+        "id": "koeln-t-suedkurve",
+        "term": "Südkurve",
+        "meaning": "Stehplatzbereich der aktiven FC-Fans im RheinEnergieStadion",
+        "example": "In der Südkurve ist die Stimmung am besten."
+      },
+      {
+        "id": "koeln-t-muengersdorf",
+        "term": "Müngersdorf",
+        "meaning": "Stadtteil, in dem das RheinEnergieStadion steht – oft als Synonym für das Stadion",
+        "example": "Samstag geht's nach Müngersdorf."
+      },
+      {
+        "id": "koeln-t-geissbockheim",
+        "term": "Geißbockheim",
+        "meaning": "Vereinsheim und Trainingsgelände des FC im Kölner Grüngürtel, eröffnet 1953",
+        "example": "Beim Training am Geißbockheim kann man die Profis aus der Nähe sehen."
+      },
+      {
+        "id": "koeln-t-koelsch",
+        "term": "Kölsch",
+        "meaning": "Das helle Kölner Bier – und zugleich der Kölner Dialekt",
+        "example": "Nach dem Spiel noch ein Kölsch?"
+      },
+      {
+        "id": "koeln-t-stange",
+        "term": "Stange",
+        "meaning": "Das kleine, schmale Glas, aus dem man Kölsch trinkt",
+        "example": "Noch 'ne Stange für mich, bitte."
+      },
+      {
+        "id": "koeln-t-alaaf",
+        "term": "Kölle Alaaf",
+        "meaning": "Kölner Karnevalsruf – nicht „Helau“!",
+        "example": "Kölle Alaaf – und nächste Woche drei Punkte!"
+      },
+      {
+        "id": "koeln-t-merstonn",
+        "term": "Mer stonn zo dir",
+        "meaning": "„Wir stehen zu dir“ – Titel der FC-Hymne der Höhner",
+        "example": "Wenn „Mer stonn zo dir“ läuft, hab ich Gänsehaut."
+      },
+      {
+        "id": "koeln-t-poldi",
+        "term": "Poldi",
+        "meaning": "Lukas Podolski, Weltmeister 2014 und FC-Idol aus der eigenen Jugend",
+        "example": "So einen wie Poldi bräuchten wir mal wieder."
+      },
+      {
+        "id": "koeln-t-litti",
+        "term": "Litti",
+        "meaning": "Pierre Littbarski, Dribbelkünstler und Weltmeister 1990",
+        "example": "Litti hat 1983 das Pokalfinale entschieden."
+      }
+    ],
+    "phrases": [
+      {
+        "id": "koeln-p-01",
+        "situation": "Jemand erzählt, dass der FC verloren hat",
+        "say": "Et hätt noch immer jot jejange – nächste Woche wird's besser.",
+        "why": "Artikel 3 des Kölschen Grundgesetzes – Trost, den jeder Kölner versteht."
+      },
+      {
+        "id": "koeln-p-02",
+        "situation": "Das Gespräch kommt auf die Vereinsgeschichte",
+        "say": "Ihr wart ja der erste Meister der Bundesliga – das kann euch keiner nehmen.",
+        "why": "Der Titel 1963/64 ist der größte Stolz vieler Fans."
+      },
+      {
+        "id": "koeln-p-03",
+        "situation": "Jemand jammert über Abstiege und Trainerwechsel",
+        "say": "Et kütt wie et kütt – aber der Fahrstuhl fährt ja auch immer wieder hoch.",
+        "why": "Zeigt, dass du die Fahrstuhl-Geschichte kennst, und nimmt es mit Humor."
+      },
+      {
+        "id": "koeln-p-04",
+        "situation": "Du willst locker ins Gespräch einsteigen",
+        "say": "Wie geht's eigentlich Hennes? Ist der Neunte noch fit?",
+        "why": "Das Maskottchen ist ein sicherer, sympathischer Eisbrecher."
+      },
+      {
+        "id": "koeln-p-05",
+        "situation": "Es geht um den aktuellen Kader (Stand Dezember 2026)",
+        "say": "Gut, dass El Mala geblieben ist – die Nummer 10 passt zu ihm.",
+        "why": "El Mala ist der Star; dass der FC ihn 2026 gegen Dortmund gehalten hat, freut jeden Fan."
+      },
+      {
+        "id": "koeln-p-06",
+        "situation": "Ein Fan schwärmt vom Derby",
+        "say": "Gegen Gladbach zu gewinnen ist doch das Schönste, oder?",
+        "why": "Das Rheinderby ist das emotionalste Spiel – mit der Frage öffnest du Geschichten."
+      },
+      {
+        "id": "koeln-p-07",
+        "situation": "Ihr redet über Vereinstreue im modernen Fußball",
+        "say": "Einen wie Jonas Hector, der als Nationalspieler mit in die 2. Liga geht, gibt's kaum noch.",
+        "why": "Hector ist das Symbol für Treue – Fans hören das gern."
+      },
+      {
+        "id": "koeln-p-08",
+        "situation": "Ihr steht in der Kneipe und das Glas ist leer",
+        "say": "Machste mir noch 'ne Stange?",
+        "why": "Kölsch kommt in der Stange – so bestellt man in Köln."
+      },
+      {
+        "id": "koeln-p-09",
+        "situation": "Die Hymne läuft im Stadion oder im Fernsehen",
+        "say": "Mer stonn zo dir, FC Kölle!",
+        "why": "Wer mitsingt, gehört dazu."
+      }
+    ],
+    "donts": [
+      {
+        "id": "koeln-d-01",
+        "dont": "Gladbach loben oder ein Gladbach-Trikot tragen",
+        "why": "Borussia Mönchengladbach ist der größte Rivale – das Rheinderby ist heilig."
+      },
+      {
+        "id": "koeln-d-02",
+        "dont": "In Köln ein Altbier bestellen",
+        "why": "Alt ist das Bier aus Düsseldorf, dem Rivalen. In Köln trinkt man Kölsch."
+      },
+      {
+        "id": "koeln-d-03",
+        "dont": "„Helau“ rufen",
+        "why": "Der Kölner Karnevalsruf ist „Alaaf“ – „Helau“ verbindet man mit Düsseldorf und Mainz."
+      },
+      {
+        "id": "koeln-d-04",
+        "dont": "Als Außenstehender über die vielen Abstiege spotten",
+        "why": "Fans machen selbst Galgenhumor – von Fremden kommt das als Herablassung an."
+      },
+      {
+        "id": "koeln-d-05",
+        "dont": "Den FC mit Fortuna Köln oder Viktoria Köln verwechseln",
+        "why": "Das sind eigene Kölner Vereine – der FC ist der Bundesligist und will als „der“ Club der Stadt gelten."
+      },
+      {
+        "id": "koeln-d-06",
+        "dont": "Leverkusen als „großen Nachbarn“ bezeichnen",
+        "why": "Für viele Kölner ist Bayer der Werksclub vor den Toren – „größer“ als der FC will man ihn nicht sehen."
+      }
+    ]
+  }
+}
