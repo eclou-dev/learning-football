@@ -1,0 +1,1010 @@
+{
+  "area": "allgemein",
+  "title": "Fußball in Deutschland",
+  "stand": "2026-12-15",
+  "lessons": [
+    {
+      "id": "allgemein-01",
+      "tier": "muss",
+      "title": "Wer ist wer: FIFA, UEFA, DFB, DFL",
+      "icon": "🏛️",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Ganz oben: die FIFA",
+          "t": "An der Spitze steht die FIFA, der Weltverband mit Sitz in Zürich. Ihr wichtigstes Produkt ist die Weltmeisterschaft – zuletzt 2026 in den USA, Kanada und Mexiko, erstmals mit 48 Teams. Wenn Fans über „die da oben“ schimpfen, über Geld, Macht und umstrittene WM-Vergaben, ist meistens die FIFA gemeint."
+        },
+        {
+          "h": "Europa: die UEFA",
+          "t": "Eine Etage tiefer sitzt die UEFA, der europäische Verband mit Sitz in Nyon am Genfersee. Ihr gehören die großen Klubwettbewerbe – Champions League, Europa League und Conference League – und die Europameisterschaft der Nationalteams. Die Champions-League-Hymne vor jedem Spiel ist quasi ihr Erkennungszeichen."
+        },
+        {
+          "h": "Deutschland: der DFB",
+          "t": "Der Deutsche Fußball-Bund wurde 1900 in Leipzig gegründet und sitzt heute auf dem DFB-Campus in Frankfurt am Main. Er ist der Dachverband für den ganzen Fußball im Land: Er verantwortet die Nationalmannschaft, den DFB-Pokal, die 3. Liga, die Schiedsrichter und den riesigen Amateurfußball."
+        },
+        {
+          "h": "Die Profis: die DFL",
+          "t": "Bundesliga und 2. Bundesliga organisieren sich selbst – in der DFL (Deutsche Fußball Liga), dem Zusammenschluss der 36 Profiklubs, entstanden um die Jahrtausendwende. Die DFL macht den Spielplan, vergibt die Lizenzen und verkauft die TV-Rechte. Merksatz: Der DFB kümmert sich um Nationalmannschaft und Pokal, die DFL ums Ligageschäft der Profis."
+        }
+      ],
+      "cards": [
+        {
+          "id": "allgemein-01-1",
+          "type": "match",
+          "q": "Ordne jeder Organisation ihre typische Aufgabe zu.",
+          "pairs": [
+            ["FIFA", "Weltmeisterschaft"],
+            ["UEFA", "Champions League"],
+            ["DFB", "Nationalmannschaft"],
+            ["DFL", "TV-Rechte der Bundesliga"]
+          ],
+          "explain": "FIFA = Welt, UEFA = Europa, DFB = Dachverband in Deutschland, DFL = Verband der 36 Profiklubs."
+        },
+        {
+          "id": "allgemein-01-2",
+          "type": "mc",
+          "q": "Welcher Verband richtet die Champions League aus?",
+          "options": ["UEFA", "FIFA", "DFL", "DFB"],
+          "answer": 0,
+          "explain": "Alle drei Europapokale – Champions League, Europa League und Conference League – gehören der UEFA."
+        },
+        {
+          "id": "allgemein-01-3",
+          "type": "tf",
+          "q": "Die Bundesliga wird vom DFB vermarktet; die DFL ist nur für die 3. Liga zuständig.",
+          "answer": false,
+          "explain": "Genau andersherum: Die DFL organisiert und vermarktet Bundesliga und 2. Bundesliga, die 3. Liga gehört zum DFB."
+        },
+        {
+          "id": "allgemein-01-4",
+          "type": "cloze",
+          "q": "Der Weltverband FIFA hat seinen Sitz in ___.",
+          "options": ["Zürich", "Nyon", "Frankfurt am Main", "Paris"],
+          "answer": 0,
+          "explain": "Die FIFA sitzt in Zürich, die UEFA in Nyon (ebenfalls Schweiz), der DFB in Frankfurt am Main."
+        },
+        {
+          "id": "allgemein-01-5",
+          "type": "flash",
+          "q": "Was ist der Unterschied zwischen DFB und DFL?",
+          "a": "DFB = Dachverband für ganz Fußball-Deutschland (Nationalmannschaft, DFB-Pokal, 3. Liga, Schiedsrichter, Amateure). DFL = Zusammenschluss der 36 Profiklubs, organisiert und vermarktet Bundesliga und 2. Bundesliga."
+        }
+      ],
+      "sources": [
+        "https://www.bpb.de/themen/sport/bundesliga/179401/wie-wird-die-organisation-der-bundesliga-durchgefuehrt-und-wer-ist-verantwortlich/",
+        "https://en.wikipedia.org/wiki/Deutsche_Fu%C3%9Fball_Liga",
+        "https://www.zdfheute.de/sport/fussball-fifa-machtkampf-infantino-sitzung-zuerich-100.html",
+        "https://www.dfb.de/news/ab-2027-video-assist-center-zieht-von-koeln-an-den-dfb-campus-nach-frankfurt"
+      ]
+    },
+    {
+      "id": "allgemein-02",
+      "tier": "muss",
+      "title": "Das Ligasystem: Aufstieg, Abstieg, Relegation",
+      "icon": "🪜",
+      "volatile": false,
+      "story": [
+        {
+          "h": "18 Teams, 34 Spieltage",
+          "t": "In der Bundesliga spielen 18 Mannschaften. Jede tritt zweimal gegen jede andere an, einmal zu Hause, einmal auswärts – das ergibt 34 Spieltage von August bis Mai, mit einer Winterpause rund um den Jahreswechsel. Wer am Ende oben steht, bekommt die Meisterschale – keinen Pokal!"
+        },
+        {
+          "h": "Die Pyramide darunter",
+          "t": "Unter der Bundesliga liegt die 2. Bundesliga, ebenfalls mit 18 Klubs; beide Profiligen gehören zur DFL. Darunter folgt die 3. Liga – die höchste Spielklasse, die der DFB selbst organisiert –, danach die Regionalligen. Viele große Traditionsnamen haben schon Jahre in Liga zwei oder drei verbracht, deshalb sind auch die unteren Ligen ein Riesenthema."
+        },
+        {
+          "h": "Auf- und Abstieg",
+          "t": "Spannung gibt es nicht nur oben: Die Plätze 17 und 18 steigen direkt in die 2. Bundesliga ab, deren Erster und Zweiter steigen direkt auf. Der Tabellen-16. muss in die Relegation – zwei Spiele, Hin- und Rückspiel, gegen den Dritten der 2. Bundesliga. Wer in beiden Spielen zusammen mehr Tore schießt, spielt in der nächsten Saison in der Bundesliga."
+        },
+        {
+          "h": "Warum alle Platz 16 fürchten",
+          "t": "Wie brutal die Relegation sein kann, zeigte der Mai 2026: Der VfL Wolfsburg, seit 1997 ununterbrochen in der Bundesliga, verlor gegen den SC Paderborn – das entscheidende Tor fiel in der Verlängerung. Für Wolfsburg war es der erste Abstieg überhaupt. Deshalb ist der „Abstiegskampf“ für Fans oft genauso aufregend wie das Rennen um die Meisterschaft."
+        }
+      ],
+      "cards": [
+        {
+          "id": "allgemein-02-1",
+          "type": "mc",
+          "q": "Wie viele Spieltage hat eine Bundesliga-Saison?",
+          "options": ["34", "30", "38", "36"],
+          "answer": 0,
+          "explain": "18 Teams spielen je zweimal gegeneinander: 17 Gegner × 2 = 34 Spieltage."
+        },
+        {
+          "id": "allgemein-02-2",
+          "type": "cloze",
+          "q": "Der Tabellen-16. der Bundesliga spielt in der ___ gegen den Dritten der 2. Bundesliga.",
+          "options": ["Relegation", "Abstiegsrunde", "Endrunde"],
+          "answer": 0,
+          "explain": "Die Relegation besteht aus Hin- und Rückspiel; der Sieger bekommt den letzten Bundesliga-Platz."
+        },
+        {
+          "id": "allgemein-02-3",
+          "type": "tf",
+          "q": "Die Plätze 17 und 18 der Bundesliga steigen direkt in die 2. Bundesliga ab.",
+          "answer": true,
+          "explain": "Richtig. Nur der 16. bekommt mit der Relegation noch eine letzte Chance."
+        },
+        {
+          "id": "allgemein-02-4",
+          "type": "tf",
+          "q": "Die 3. Liga wird wie die Bundesliga von der DFL organisiert.",
+          "answer": false,
+          "explain": "Die 3. Liga ist die höchste Spielklasse des DFB. Die DFL ist nur für Bundesliga und 2. Bundesliga zuständig."
+        },
+        {
+          "id": "allgemein-02-5",
+          "type": "order",
+          "q": "Ordne die Ligen von oben nach unten.",
+          "items": ["Bundesliga", "2. Bundesliga", "3. Liga", "Regionalliga"],
+          "explain": "Die beiden Bundesligen gehören zur DFL, ab der 3. Liga abwärts ist der DFB bzw. sind die Landesverbände zuständig."
+        },
+        {
+          "id": "allgemein-02-6",
+          "type": "mc",
+          "q": "Welcher Klub stieg im Mai 2026 nach der Relegation zum ersten Mal überhaupt aus der Bundesliga ab?",
+          "options": ["VfL Wolfsburg", "Hamburger SV", "Werder Bremen", "FC Schalke 04"],
+          "answer": 0,
+          "explain": "Wolfsburg verlor gegen den SC Paderborn und musste nach 29 Jahren Bundesliga erstmals runter. HSV, Werder und Schalke waren schon früher abgestiegen."
+        }
+      ],
+      "sources": [
+        "https://www.bundesliga.com/de/bundesliga/news/bundesliga-alle-infos-zur-relegation-termin-modus-abstieg-aufstieg-3008",
+        "https://www.bundesliga.com/en/bundesliga/news/how-does-promotion-and-relegation-work-in-the-bundesliga-10645",
+        "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-relegation-rueckspiel-sc-paderborn-07-vfl-wolfsburg-tore-ergebnis-100.html",
+        "https://abcnews.com/Sports/wireStory/wolfsburg-relegated-bundesliga-after-playoff-defeat-paderborn-133297680",
+        "https://www.bundesliga.com/en/bundesliga/news/wolfsburg-relegated-second-division-de-bruyne-dzeko-grafite-37361"
+      ]
+    },
+    {
+      "id": "allgemein-03",
+      "tier": "muss",
+      "title": "DFB-Pokal und Europapokal",
+      "icon": "🏆",
+      "volatile": false,
+      "story": [
+        {
+          "h": "David gegen Goliath",
+          "t": "Neben der Liga gibt es den DFB-Pokal: ein K.-o.-Turnier, in dem jede Runde mit nur einem Spiel entschieden wird. In der ersten Runde treffen Profis auf Amateurklubs – und die Amateure haben Heimrecht. Deshalb gibt es fast jedes Jahr Sensationen, und deshalb sagt jeder Fan irgendwann: „Der Pokal hat seine eigenen Gesetze.“"
+        },
+        {
+          "h": "Berlin, Berlin!",
+          "t": "Das Finale findet seit 1985 jedes Jahr im Berliner Olympiastadion statt, meist Ende Mai. Schon ab dem Viertelfinale singen Fans „Berlin, Berlin, wir fahren nach Berlin“. Rekordsieger ist der FC Bayern, der 2026 mit einem 3:0 gegen den VfB Stuttgart seinen 21. Pokal holte."
+        },
+        {
+          "h": "Europas Bühne",
+          "t": "Die besten Klubs spielen zusätzlich im Europapokal der UEFA, unter der Woche: die Champions League („Königsklasse“) meist dienstags und mittwochs, Europa League und Conference League meist donnerstags. Seit 2024/25 startet die Champions League mit einer Ligaphase aus 36 Teams, danach geht es im K.-o.-System bis zum Finale."
+        },
+        {
+          "h": "So kommt man rein",
+          "t": "Das Ticket gibt es über die Bundesliga-Tabelle: In der Regel spielen die ersten vier in der Champions League, der Fünfte und der DFB-Pokalsieger in der Europa League und der Sechste in der Qualifikation zur Conference League. Ist der Pokalsieger schon über die Liga qualifiziert, rückt der Nächste in der Tabelle nach. Starke Europapokal-Jahre können Deutschland Zusatzplätze bringen."
+        }
+      ],
+      "cards": [
+        {
+          "id": "allgemein-03-1",
+          "type": "mc",
+          "q": "Wo findet das DFB-Pokalfinale jedes Jahr statt?",
+          "options": ["Olympiastadion Berlin", "Allianz Arena München", "Signal Iduna Park Dortmund", "RheinEnergieStadion Köln"],
+          "answer": 0,
+          "explain": "Seit 1985 ist Berlin fester Finalort – daher der Fangesang „Berlin, Berlin, wir fahren nach Berlin“."
+        },
+        {
+          "id": "allgemein-03-2",
+          "type": "tf",
+          "q": "Im DFB-Pokal wird jede Runde in Hin- und Rückspiel entschieden.",
+          "answer": false,
+          "explain": "Jede Runde ist ein einziges Spiel – genau das macht Überraschungen so wahrscheinlich."
+        },
+        {
+          "id": "allgemein-03-3",
+          "type": "cloze",
+          "q": "In der Regel qualifizieren sich die ersten ___ der Bundesliga für die Champions League.",
+          "options": ["vier", "zwei", "sechs"],
+          "answer": 0,
+          "explain": "Platz 1–4: Champions League, Platz 5 und Pokalsieger: Europa League, Platz 6: Conference-League-Qualifikation."
+        },
+        {
+          "id": "allgemein-03-4",
+          "type": "match",
+          "q": "Ordne die Wettbewerbe richtig ein.",
+          "pairs": [
+            ["Champions League", "Königsklasse der UEFA"],
+            ["Europa League", "Zweitwichtigster Europapokal"],
+            ["Conference League", "Dritter Europapokal der UEFA"],
+            ["DFB-Pokal", "Nationales K.-o.-Turnier"]
+          ],
+          "explain": "Die drei Europapokale gehören zur UEFA, der DFB-Pokal zum DFB."
+        },
+        {
+          "id": "allgemein-03-5",
+          "type": "mc",
+          "q": "Was bekommt der DFB-Pokalsieger neben dem Titel?",
+          "options": ["Einen Startplatz in der Europa League", "Einen festen Startplatz in der Champions League", "Einen Startplatz in der Conference League"],
+          "answer": 0,
+          "explain": "Der Pokalsieger ist für die Europa League qualifiziert. Ist er schon über die Liga dabei, rückt der Nächste in der Tabelle nach."
+        },
+        {
+          "id": "allgemein-03-6",
+          "type": "flash",
+          "q": "Warum sagt man „Der Pokal hat seine eigenen Gesetze“?",
+          "a": "Weil im K.-o.-Modus ein einziges Spiel entscheidet und Amateure in der ersten Runde Heimrecht haben – Favoriten stolpern deshalb immer wieder."
+        }
+      ],
+      "sources": [
+        "https://www.dfb.de/news/40-jahre-berlin-das-dfb-pokalfinale-feiert-jubilaeum",
+        "https://www.dfb.de/news/dfb-pokalfinale-der-maenner-bleibt-bis-2030-in-berlin",
+        "https://www.dfb.de/news/vfb-entthront-fc-bayern-gewinnt-zum-21-mal-den-dfb-pokal",
+        "https://www.dfb.de/news/von-beckum-bis-vestenbergsgreuth-zehn-sensationen-der-ersten-pokalrunde",
+        "https://www.zdfheute.de/sport/fussball-champions-league-internationale-platzvergabe-100.html",
+        "https://sport.sky.de/fussball/artikel/bundesliga-erhaelt-keinen-extraplatz-fuer-die-champions-league-ueber-das-uefa-ranking/13541260/35311"
+      ]
+    },
+    {
+      "id": "allgemein-04",
+      "tier": "muss",
+      "title": "Die Nationalmannschaft: vier Sterne, drei EM-Titel",
+      "icon": "⭐",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Das Wunder von Bern",
+          "t": "1954 gewann Deutschland in Bern seinen ersten WM-Titel, im Finale 3:2 gegen das hoch favorisierte Ungarn. Neun Jahre nach Kriegsende wurde der Sieg zu einer Art Gründungsmythos der jungen Bundesrepublik. Das „Wunder von Bern“ kennt in Deutschland fast jeder – auch wer sich sonst nicht für Fußball interessiert."
+        },
+        {
+          "h": "1974 und 1990: Beckenbauer",
+          "t": "1974 holte Deutschland den Titel bei der WM im eigenen Land, im Finale gegen die Niederlande – Kapitän war Franz Beckenbauer. 1990 führte derselbe Beckenbauer, diesmal als Teamchef, die Mannschaft in Italien zum dritten Stern, im Finale gegen Argentinien."
+        },
+        {
+          "h": "2014: der vierte Stern",
+          "t": "In Brasilien 2014 kam Titel Nummer vier: erst das legendäre 7:1 im Halbfinale gegen Gastgeber Brasilien, dann ein 1:0 nach Verlängerung im Finale gegen Argentinien – das Tor schoss Mario Götze. Trainer war Joachim Löw. Seitdem trägt das Trikot vier Sterne, einen für jeden WM-Titel."
+        },
+        {
+          "h": "Drei Mal Europameister",
+          "t": "Europameister wurde Deutschland 1972, 1980 und 1996; 1996 entschied Oliver Bierhoff das Finale gegen Tschechien per Golden Goal. Die Heim-EM 2024 endete dagegen bitter: Viertelfinal-Aus in Stuttgart, 1:2 nach Verlängerung gegen den späteren Europameister Spanien."
+        }
+      ],
+      "cards": [
+        {
+          "id": "allgemein-04-1",
+          "type": "order",
+          "q": "Bringe die vier WM-Titel in die richtige zeitliche Reihenfolge.",
+          "items": [
+            "Wunder von Bern gegen Ungarn",
+            "Heim-WM mit Kapitän Beckenbauer",
+            "Titel in Italien mit Teamchef Beckenbauer",
+            "Götze-Tor gegen Argentinien in Brasilien"
+          ],
+          "explain": "1954, 1974, 1990, 2014 – jeder Titel ist ein Stern auf dem Trikot."
+        },
+        {
+          "id": "allgemein-04-2",
+          "type": "mc",
+          "q": "Wie oft wurde Deutschland Fußball-Weltmeister?",
+          "options": ["Viermal", "Dreimal", "Fünfmal", "Zweimal"],
+          "answer": 0,
+          "explain": "1954, 1974, 1990 und 2014 – daher die vier Sterne."
+        },
+        {
+          "id": "allgemein-04-3",
+          "type": "cloze",
+          "q": "Den ersten WM-Titel 1954 nennt man das „Wunder von ___“.",
+          "options": ["Bern", "Rom", "Wembley", "Rio"],
+          "answer": 0,
+          "explain": "Das Finale gegen Ungarn fand in Bern (Schweiz) statt."
+        },
+        {
+          "id": "allgemein-04-4",
+          "type": "tf",
+          "q": "Deutschland wurde bei der Heim-EM 2024 Europameister.",
+          "answer": false,
+          "explain": "Aus im Viertelfinale gegen Spanien. Die drei EM-Titel stammen aus 1972, 1980 und 1996."
+        },
+        {
+          "id": "allgemein-04-5",
+          "type": "mc",
+          "q": "Wer schoss Deutschland 2014 im WM-Finale gegen Argentinien zum Titel?",
+          "options": ["Mario Götze", "Thomas Müller", "Miroslav Klose", "Oliver Bierhoff"],
+          "answer": 0,
+          "explain": "Götze traf in der Verlängerung zum 1:0. Bierhoff war der Held des EM-Finales 1996."
+        }
+      ],
+      "sources": [
+        "https://www.deutschland.de/de/topic/leben/fussball-wie-oft-deutschland-welt-und-europameister-wurde",
+        "https://en.wikipedia.com/wiki/Germany_national_football_team_honours",
+        "https://www.dfb.de/news/detail/traum-geplatzt-dfb-team-unterliegt-spanien-262938/",
+        "https://datencenter.dfb.de/datencenter/europameisterschaft/2024-in-deutschland/viertelfinale/spanien-deutschland-2338341"
+      ]
+    },
+    {
+      "id": "allgemein-05",
+      "tier": "muss",
+      "title": "Aktuell: Double-Sieger, WM-Aus, neuer Bundestrainer",
+      "icon": "📰",
+      "volatile": true,
+      "story": [
+        {
+          "h": "Bayern holt das Double",
+          "t": "Stand Dezember 2026: Amtierender Deutscher Meister ist – wie so oft – der FC Bayern München. In der Saison 2025/26 machte das Team von Trainer Vincent Kompany den 35. Meistertitel schon vier Spieltage vor Schluss klar. Im Mai 2026 kam der DFB-Pokal dazu: 3:0 gegen den VfB Stuttgart, alle drei Tore von Harry Kane. Meisterschaft plus Pokal nennt man „Double“."
+        },
+        {
+          "h": "Das WM-Debakel 2026",
+          "t": "Die WM 2026 in Nordamerika wurde für die Nationalmannschaft zur Enttäuschung: Nach der Vorrunde schied das Team von Julian Nagelsmann gleich im ersten K.-o.-Spiel, dem Sechzehntelfinale, gegen Paraguay im Elfmeterschießen aus. Nach den Vorrunden-Pleiten 2018 und 2022 war es das dritte WM-Scheitern in Folge. Weltmeister wurde Spanien mit einem 1:0 nach Verlängerung gegen Argentinien."
+        },
+        {
+          "h": "Klopp übernimmt",
+          "t": "Im Juli 2026 stellte der DFB einen neuen Bundestrainer vor: Jürgen Klopp, früher Erfolgstrainer in Mainz, Dortmund und Liverpool. Er ist seit August 2026 im Amt, sein Vertrag läuft bis 2030. Sein Debüt in der Nations League im September endete 1:1 in den Niederlanden. Das nächste große Turnier ist die EM 2028 in Großbritannien und Irland (Stand Dezember 2026)."
+        }
+      ],
+      "cards": [
+        {
+          "id": "allgemein-05-1",
+          "type": "mc",
+          "q": "Wer ist Bundestrainer der Männer-Nationalmannschaft (Stand Dezember 2026)?",
+          "options": ["Jürgen Klopp", "Julian Nagelsmann", "Hansi Flick", "Joachim Löw"],
+          "answer": 0,
+          "explain": "Klopp folgte nach dem WM-Aus 2026 auf Julian Nagelsmann. Flick und Löw waren frühere Bundestrainer."
+        },
+        {
+          "id": "allgemein-05-2",
+          "type": "mc",
+          "q": "Gegen wen schied Deutschland bei der WM 2026 aus?",
+          "options": ["Paraguay", "Spanien", "Argentinien", "Elfenbeinküste"],
+          "answer": 0,
+          "explain": "Aus im Sechzehntelfinale im Elfmeterschießen. Gegen die Elfenbeinküste hatte Deutschland in der Vorrunde noch gewonnen."
+        },
+        {
+          "id": "allgemein-05-3",
+          "type": "tf",
+          "q": "Der FC Bayern gewann in der Saison 2025/26 sowohl die Meisterschaft als auch den DFB-Pokal.",
+          "answer": true,
+          "explain": "Richtig – das Double: 35. Meistertitel und Pokalsieg 3:0 gegen Stuttgart in Berlin."
+        },
+        {
+          "id": "allgemein-05-4",
+          "type": "cloze",
+          "q": "Im Pokalfinale 2026 schoss ___ alle drei Bayern-Tore gegen Stuttgart.",
+          "options": ["Harry Kane", "Jamal Musiala", "Michael Olise"],
+          "answer": 0,
+          "explain": "Kane traf dreimal – ein lupenreiner Hattrick im Finale."
+        },
+        {
+          "id": "allgemein-05-5",
+          "type": "mc",
+          "q": "Wer wurde 2026 Fußball-Weltmeister?",
+          "options": ["Spanien", "Argentinien", "Frankreich", "England"],
+          "answer": 0,
+          "explain": "Spanien schlug Titelverteidiger Argentinien im Finale 1:0 nach Verlängerung – zwei Jahre nach dem EM-Titel."
+        }
+      ],
+      "sources": [
+        "https://fcbayern.com/de/news/2026/04/die-zahlen-zur-35-deutschen-meisterschaft",
+        "https://www.dfb.de/news/neuendorf-gratuliert-dem-fc-bayern-zur-meisterschaft-beeindruckende-konstanz-und-dominanz",
+        "https://www.zdfheute.de/sport/fussball-dfb-pokal-2025-26-finale-fc-bayern-muenchen-vfb-stuttgart-tore-ergebnis-100.html",
+        "https://www.dfb.de/news/aus-nach-elfmeterschiessen-deutschland-scheitert-an-paraguay",
+        "https://www.zdfheute.de/sport/fussball-wm/fussball-wm-2026-deutschland-paraguay-aus-analyse-100.html",
+        "https://inside.fifa.com/de/news/spanien-gewinnt-die-fifa-fussball-weltmeisterschaft-2026-new-yorknew-jersey",
+        "https://www.sportschau.de/fussball/fifa-wm-2026/juergen-klopp-ist-neuer-bundestrainer,wm-juergen-klopp-wird-bundestrainer-100.html",
+        "https://www.zdfheute.de/sport/fussball-nationalmannschaft-bundestrainer-klopp-arbeitsstart-100.html",
+        "https://www.dfb.de/news/deutschland-beim-klopp-debuet-mit-remis"
+      ]
+    },
+    {
+      "id": "allgemein-06",
+      "tier": "sollte",
+      "title": "Bundesliga-Geschichte in vier Momenten",
+      "icon": "📜",
+      "volatile": false,
+      "story": [
+        {
+          "h": "1963: die Geburt",
+          "t": "Lange wurde der Deutsche Meister in regionalen Oberligen und einer Endrunde ermittelt. Erst 1963 startete die Bundesliga als landesweite Liga – mit 16 Klubs, ausgewählt aus 46 Bewerbern. Erster Bundesliga-Meister wurde 1964 der 1. FC Köln. Seit 1965 spielen 18 Teams in der Liga."
+        },
+        {
+          "h": "Die Bayern-Ära",
+          "t": "Der FC Bayern war 1963 gar nicht dabei – er stieg erst 1965 auf. Dann wurde er zur Übermacht: Mit Beckenbauer, Gerd Müller und Sepp Maier prägte er die 1970er, später folgten Serien wie elf Meisterschaften am Stück von 2013 bis 2023. Heute ist Bayern mit riesigem Abstand Rekordmeister."
+        },
+        {
+          "h": "Aus „Vizekusen“ wird Meister",
+          "t": "Bayer Leverkusen hieß lange spöttisch „Vizekusen“, weil der Klub so oft knapp Zweiter wurde. 2024 dann die Wende: Unter Trainer Xabi Alonso wurde Leverkusen erstmals Meister – als erstes Team der Bundesliga-Geschichte ohne eine einzige Niederlage – und holte auch noch den DFB-Pokal."
+        },
+        {
+          "h": "Der „Kölner Keller“",
+          "t": "Seit der Saison 2017/18 hilft ein Video-Assistent (VAR) dem Schiedsrichter bei Toren, Elfmetern, Roten Karten und Verwechslungen. Die Videoschiedsrichter saßen jahrelang in einem Studio in Köln-Deutz – daher sprechen Fans vom „Kölner Keller“, oft mit Augenrollen, wenn eine Entscheidung strittig ist."
+        }
+      ],
+      "cards": [
+        {
+          "id": "allgemein-06-1",
+          "type": "mc",
+          "q": "Wer wurde 1964 erster Meister der Bundesliga?",
+          "options": ["1. FC Köln", "FC Bayern München", "Hamburger SV", "Borussia Dortmund"],
+          "answer": 0,
+          "explain": "Der 1. FC Köln gewann die erste Bundesliga-Saison 1963/64."
+        },
+        {
+          "id": "allgemein-06-2",
+          "type": "cloze",
+          "q": "Die Bundesliga startete im Jahr ___.",
+          "options": ["1963", "1954", "1974", "1949"],
+          "answer": 0,
+          "explain": "Erster Spieltag war im August 1963, zunächst mit 16 Klubs."
+        },
+        {
+          "id": "allgemein-06-3",
+          "type": "flash",
+          "q": "Warum hieß Bayer Leverkusen „Vizekusen“ – und was änderte sich 2024?",
+          "a": "Weil der Klub immer wieder knapp Zweiter wurde. 2024 wurde Leverkusen unter Xabi Alonso erstmals Meister – ungeschlagen – und holte dazu den DFB-Pokal."
+        },
+        {
+          "id": "allgemein-06-4",
+          "type": "flash",
+          "q": "Was meinen Fans mit dem „Kölner Keller“?",
+          "a": "Den Videobeweis (VAR): Die Video-Assistenten der Bundesliga saßen jahrelang in einem Studio in Köln-Deutz."
+        },
+        {
+          "id": "allgemein-06-5",
+          "type": "tf",
+          "q": "Der FC Bayern gehörte 1963 zu den Gründungsmitgliedern der Bundesliga.",
+          "answer": false,
+          "explain": "Bayern stieg erst 1965 in die Bundesliga auf – und wurde danach zum Rekordmeister."
+        }
+      ],
+      "sources": [
+        "https://www.dfb.de/news/detail/saison-19631964-wie-alles-begann-35097",
+        "https://en.wikipedia.org/wiki/1963%E2%80%9364_Bundesliga",
+        "https://www.bundesliga.com/de/bundesliga/news/60-jahre-bundesliga-1963-1973-aufbruch-anfang-grundung-24515",
+        "https://www.bundesliga.com/en/bundesliga/news/xabi-alonsos-bayer-leverkusens-become-first-bundesliga-team-to-go-unbeaten-throughout-a-season-26289",
+        "https://www.srf.ch/sport/fussball/internationale-ligen/erster-meistertitel-wie-aus-vizekusen-bayer-neverlusen-wurde",
+        "https://www.bundesliga.com/en/bundesliga/news/var-what-is-video-assistant-referee-and-how-does-it-work-10566",
+        "https://sport.sky.de/fussball/artikel/kein-platz-letzte-saison-fuer-video-beweis-im-koelner-keller/13403834/35311"
+      ]
+    },
+    {
+      "id": "allgemein-07",
+      "tier": "sollte",
+      "title": "Geld und Macht: 50+1 und Transfers",
+      "icon": "💶",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Was 50+1 bedeutet",
+          "t": "In Deutschland kann ein Investor nicht einfach einen Klub kaufen. Die 50+1-Regel besagt: Auch wenn die Profiabteilung als Firma ausgegliedert ist, muss der Verein – also seine Mitglieder – die Mehrheit der Stimmrechte behalten. Viele Fans sind stolz darauf, denn anderswo in Europa gehören Topklubs oft Milliardären oder Staatsfonds."
+        },
+        {
+          "h": "Die Ausnahmen",
+          "t": "Ausnahmen gibt es für Klubs, die ein Geldgeber mehr als 20 Jahre lang ununterbrochen und erheblich gefördert hat: Bayer Leverkusen gehört dem Bayer-Konzern, der VfL Wolfsburg Volkswagen. RB Leipzig erfüllt die Regel formal, hat aber nur sehr wenige stimmberechtigte Mitglieder – viele Fans sehen darin eine Umgehung. Das Bundeskartellamt hält 50+1 grundsätzlich für zulässig, verlangt aber Nachbesserungen."
+        },
+        {
+          "h": "Tennisbälle gegen Investoren",
+          "t": "Wie ernst Fans das Thema nehmen, zeigte der Winter 2023/24: Die DFL wollte einen Finanzinvestor an den Medienerlösen beteiligen. In vielen Stadien flogen daraufhin Tennisbälle aufs Feld, Spiele wurden minutenlang unterbrochen. Im Februar 2024 brach die DFL den Deal ab – ein Sieg der Fankurven."
+        },
+        {
+          "h": "Transfers: Fenster, Ablöse, Leihe",
+          "t": "Spieler wechseln nur in zwei Transferfenstern: im Sommer (Juli/August) und im Winter (Januar). Der letzte Tag heißt „Deadline Day“. Hat ein Spieler noch Vertrag, zahlt der neue Klub eine Ablöse; läuft der Vertrag aus, wechselt er ablösefrei. Bei einer Leihe spielt er auf Zeit woanders und kehrt danach zurück – oft, damit junge Spieler Spielpraxis sammeln."
+        }
+      ],
+      "cards": [
+        {
+          "id": "allgemein-07-1",
+          "type": "mc",
+          "q": "Was besagt die 50+1-Regel?",
+          "options": [
+            "Der Verein muss die Mehrheit der Stimmrechte an seiner Profiabteilung behalten.",
+            "Mindestens die Hälfte des Kaders muss aus Deutschland stammen.",
+            "Mehr als die Hälfte der TV-Gelder muss an die 2. Bundesliga gehen."
+          ],
+          "answer": 0,
+          "explain": "50 % plus eine Stimme bleiben beim Verein und seinen Mitgliedern – Investoren können so nicht die Kontrolle übernehmen."
+        },
+        {
+          "id": "allgemein-07-2",
+          "type": "match",
+          "q": "Ordne jedem Klub seinen großen Geldgeber zu.",
+          "pairs": [
+            ["Bayer Leverkusen", "Bayer-Konzern"],
+            ["VfL Wolfsburg", "Volkswagen"],
+            ["RB Leipzig", "Red Bull"]
+          ],
+          "explain": "Leverkusen und Wolfsburg sind offizielle Ausnahmen von 50+1, RB Leipzig erfüllt die Regel formal."
+        },
+        {
+          "id": "allgemein-07-3",
+          "type": "tf",
+          "q": "Im Februar 2024 brach die DFL nach massiven Fanprotesten den geplanten Einstieg eines Investors ab.",
+          "answer": true,
+          "explain": "Richtig. Die Tennisball-Proteste in den Stadien gelten als Wendepunkt."
+        },
+        {
+          "id": "allgemein-07-4",
+          "type": "cloze",
+          "q": "Wechselt ein Spieler nach Vertragsende zu einem neuen Klub, ist der Wechsel ___.",
+          "options": ["ablösefrei", "eine Leihe", "ein Tauschgeschäft"],
+          "answer": 0,
+          "explain": "Ohne laufenden Vertrag muss der neue Klub keine Ablöse zahlen."
+        },
+        {
+          "id": "allgemein-07-5",
+          "type": "mc",
+          "q": "Was ist eine Leihe?",
+          "options": [
+            "Ein Spieler spielt befristet für einen anderen Klub und kehrt danach zurück.",
+            "Ein Klub leiht sich Geld, um eine Ablöse zu bezahlen.",
+            "Ein Spieler trainiert probeweise bei einem neuen Klub mit."
+          ],
+          "answer": 0,
+          "explain": "Typisch für junge Spieler, die woanders Spielpraxis sammeln sollen."
+        },
+        {
+          "id": "allgemein-07-6",
+          "type": "flash",
+          "q": "Was ist ein Transferfenster – und was der „Deadline Day“?",
+          "a": "Die Zeiträume, in denen Klubs Spieler verpflichten dürfen: Sommer (Juli/August) und Winter (Januar). Deadline Day = letzter Tag eines Fensters, oft mit hektischen Last-Minute-Wechseln."
+        }
+      ],
+      "sources": [
+        "https://www.zdfheute.de/sport/fussball-bundesliga-50-plus-1-dfl-aufsichtsrat-fernando-carro-bundeskartellamt-analyse-100.html",
+        "https://www.otto-schmidt.de/news/unternehmens-und-gesellschaftsrecht/bundeskartellamt-sieht-nachbesserungsbedarf-bei-50-1-2025-06-17.html",
+        "https://www.wbs.legal/sportrecht/keine-ausnahmen-mehr-fuer-leverkusen-und-wolfsburg-501-regel-bundeskartellamt-fordert-nachbesserung-83164/",
+        "https://sport.sky.de/a/13077670",
+        "https://global.espn.com/football/story/_/id/39569286/german-league-abandons-private-equity-deal-fan-protests",
+        "https://www.bundesliga.com/en/bundesliga/news/official-bundesliga-transfer-centre-summer-2026-37051",
+        "https://www.bundesliga.com/en/bundesliga/news/official-bundesliga-transfer-centre-winter-january-2026-35159"
+      ]
+    },
+    {
+      "id": "allgemein-08",
+      "tier": "sollte",
+      "title": "Derbys und Rivalitäten",
+      "icon": "⚔️",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Der Klassiker",
+          "t": "Das prestigeträchtigste Duell der letzten Jahrzehnte ist Bayern gegen Dortmund, genannt „Der Klassiker“. Hier geht es oft direkt um die Meisterschaft. 2013 trafen sich beide sogar im Champions-League-Finale in Wembley – Bayern gewann 2:1."
+        },
+        {
+          "h": "Derbys mit Herzblut",
+          "t": "Echte Derbys leben von Nachbarschaft: Im Revierderby treffen Dortmund und Schalke aufeinander, im Rheinderby Köln und Gladbach, im Nordderby der HSV und Werder Bremen. Für viele Fans zählt ein Derbysieg mehr als drei normale Punkte – wer verliert, muss sich das bis zum Rückspiel anhören."
+        },
+        {
+          "h": "Stadt- und Regionalduelle",
+          "t": "Auch innerhalb einer Stadt oder Region kracht es: In Berlin spielen Union und Hertha um die Vorherrschaft, in München der FC Bayern und der TSV 1860, in Franken der 1. FC Nürnberg und die SpVgg Greuther Fürth im Frankenderby. Weil Klubs auf- und absteigen, fallen manche Derbys jahrelang aus – umso größer ist die Vorfreude, wenn sie zurückkehren."
+        }
+      ],
+      "cards": [
+        {
+          "id": "allgemein-08-1",
+          "type": "match",
+          "q": "Ordne jedem Derby die beiden Klubs zu.",
+          "pairs": [
+            ["Revierderby", "Dortmund – Schalke"],
+            ["Rheinderby", "Köln – Gladbach"],
+            ["Nordderby", "HSV – Werder Bremen"],
+            ["Der Klassiker", "Bayern – Dortmund"]
+          ],
+          "explain": "Revier = Ruhrgebiet, Rhein = Rheinland, Nord = Hamburg/Bremen. Der Klassiker ist kein Nachbarschaftsderby, sondern das Spitzenduell."
+        },
+        {
+          "id": "allgemein-08-2",
+          "type": "mc",
+          "q": "Welche Vereine treffen im Frankenderby aufeinander?",
+          "options": ["1. FC Nürnberg und SpVgg Greuther Fürth", "FC Augsburg und TSV 1860 München", "FC Bayern und TSV 1860 München", "1. FSV Mainz 05 und 1. FC Kaiserslautern"],
+          "answer": 0,
+          "explain": "Nürnberg und Fürth liegen direkt nebeneinander in Franken. Bayern gegen 1860 ist das Münchner Stadtderby."
+        },
+        {
+          "id": "allgemein-08-3",
+          "type": "cloze",
+          "q": "Im Berliner Stadtderby spielt der 1. FC Union gegen ___.",
+          "options": ["Hertha BSC", "RB Leipzig", "Energie Cottbus"],
+          "answer": 0,
+          "explain": "Union aus Köpenick gegen Hertha – das Duell um die Nummer eins in der Hauptstadt."
+        },
+        {
+          "id": "allgemein-08-4",
+          "type": "tf",
+          "q": "Bayern und Dortmund standen sich 2013 im Champions-League-Finale gegenüber.",
+          "answer": true,
+          "explain": "Ein rein deutsches Finale in Wembley, Bayern gewann 2:1."
+        }
+      ],
+      "sources": [
+        "https://www.bundesliga.com/en/bundesliga/news/germany-s-european-champions-bayern-munich-borussia-dortmund-hamburg-overview-4942",
+        "https://ran.joyn.de/sports/fussball/bundesliga/das-wurde-aus-den-gruendungsmitgliedern-der-bundesliga-schalke-vor-rueckkehr-87112",
+        "https://www.bundesliga.com/de/bundesliga/news/borussia-dortmund-fc-bayern-muenchen-spieltag-1-spielbericht-highlights-38748"
+      ]
+    },
+    {
+      "id": "allgemein-09",
+      "tier": "sollte",
+      "title": "Fankultur: Kurve, Ultras, Pyro",
+      "icon": "📣",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Die Kurve",
+          "t": "Das Herz eines Stadions ist die Kurve hinter dem Tor: Hier stehen die lautesten Fans, singen 90 Minuten durch und schwenken Fahnen. Große Stehplatzbereiche mit vergleichsweise günstigen Tickets gelten als Markenzeichen der Bundesliga – viele Fans verteidigen sie als Kern ihrer Fußballkultur."
+        },
+        {
+          "h": "Ultras und Choreos",
+          "t": "Den Ton in der Kurve geben meist Ultras an: besonders engagierte, organisierte Fangruppen. Sie koordinieren die Gesänge, gestalten riesige Choreografien („Choreos“), die vor dem Anpfiff über ganze Tribünen gezogen werden, und fahren zu jedem Auswärtsspiel. Ultras sind nicht dasselbe wie Hooligans, denen es vor allem um Gewalt geht."
+        },
+        {
+          "h": "Die Pyro-Debatte",
+          "t": "Bengalos und andere Pyrotechnik sind in deutschen Stadien verboten. Ultras sehen sie als Teil ihrer Kultur, Verbände und Polizei warnen vor Verletzungen. Für jedes gezündete Feuer haftet der Klub: Das DFB-Sportgericht verhängt regelmäßig Geldstrafen – nach dem Pokalfinale 2026 etwa jeweils 260.000 Euro gegen Bayern und Stuttgart."
+        },
+        {
+          "h": "Mitreden statt zuschauen",
+          "t": "Viele Fans verstehen sich als Teil ihres Vereins, nicht als Kunden. Sie protestieren gegen hohe Ticketpreise, ungeliebte Anstoßzeiten oder Investoren – manchmal mit Erfolg: Die Montagsspiele der Bundesliga wurden nach Protesten ab 2021/22 abgeschafft, der DFL-Investorendeal platzte 2024."
+        }
+      ],
+      "cards": [
+        {
+          "id": "allgemein-09-1",
+          "type": "mc",
+          "q": "Was ist eine Choreo?",
+          "options": [
+            "Ein großes Bild aus Fahnen und Bannern, das Fans vor dem Anpfiff auf der Tribüne zeigen",
+            "Die einstudierte Aufwärmübung der Mannschaft",
+            "Ein einstudierter Jubeltanz der Spieler nach einem Tor"
+          ],
+          "answer": 0,
+          "explain": "Choreos werden oft wochenlang von Ultragruppen vorbereitet und von tausenden Fans gemeinsam hochgehalten."
+        },
+        {
+          "id": "allgemein-09-2",
+          "type": "tf",
+          "q": "Pyrotechnik ist in deutschen Stadien erlaubt, solange sie nur in der Fankurve gezündet wird.",
+          "answer": false,
+          "explain": "Pyrotechnik ist in allen deutschen Stadien verboten; die Vereine werden dafür bestraft."
+        },
+        {
+          "id": "allgemein-09-3",
+          "type": "cloze",
+          "q": "Den lautesten Fanbereich hinter dem Tor nennt man die ___.",
+          "options": ["Kurve", "Haupttribüne", "Gegengerade"],
+          "answer": 0,
+          "explain": "Haupttribüne und Gegengerade liegen an den Längsseiten des Spielfelds."
+        },
+        {
+          "id": "allgemein-09-4",
+          "type": "flash",
+          "q": "Was unterscheidet Ultras von Hooligans?",
+          "a": "Ultras sind organisierte Fans, die für Stimmung, Gesänge und Choreos sorgen. Hooligans geht es vor allem um Gewalt – das sind zwei verschiedene Szenen."
+        },
+        {
+          "id": "allgemein-09-5",
+          "type": "mc",
+          "q": "Wen bestraft das DFB-Sportgericht, wenn Fans im Stadion Pyrotechnik zünden?",
+          "options": ["Den Verein, dessen Fans gezündet haben", "Die Stadt, in der das Stadion steht", "Den Schiedsrichter des Spiels"],
+          "answer": 0,
+          "explain": "Klubs haften für ihre Fans – die Geldstrafen gehen teils in die Hunderttausende."
+        }
+      ],
+      "sources": [
+        "https://www.dfb.de/news/jeweils-260000-euro-geldstrafe-fuer-bayern-und-stuttgart",
+        "https://www.t-online.de/sport/fussball/bundesliga/id_101373104/pyrotechnik-im-stadion-dfb-verschaerft-strafen-deutlich-.html",
+        "https://www.goal.com/de/meldungen/erfolgreicher-protest-bundesliga-montagsspiele-werden-abgeschafft/1m6rjc8bl9srt1ahinbyimbgng",
+        "https://www.thelocal.de/20181122/german-league-to-ditch-monday-matches-from-2021",
+        "https://sport.sky.de/a/13077670"
+      ]
+    },
+    {
+      "id": "allgemein-10",
+      "tier": "sollte",
+      "title": "Spieltag, Konferenz und wo man zuschaut",
+      "icon": "📺",
+      "volatile": true,
+      "story": [
+        {
+          "h": "Der Rhythmus eines Spieltags",
+          "t": "Ein Bundesliga-Spieltag verteilt sich übers Wochenende: Freitag 20:30 Uhr das Eröffnungsspiel, samstags um 15:30 Uhr die meisten Partien gleichzeitig, um 18:30 Uhr das „Topspiel“, sonntags weitere Spiele am Nachmittag und Abend. Samstag 15:30 Uhr ist Kult – dann läuft die „Konferenz“, die live zwischen allen Spielen hin- und herschaltet."
+        },
+        {
+          "h": "Englische Woche",
+          "t": "Manchmal wird ein Spieltag unter der Woche gespielt, dienstags oder mittwochs. Das heißt „Englische Woche“ – drei Spiele in rund acht Tagen. Für Teams, die zusätzlich im Europapokal antreten, wird es dann eng; Trainer lassen Stammspieler rotieren, und Fans diskutieren über müde Beine."
+        },
+        {
+          "h": "Wo läuft’s? (Stand Dezember 2026)",
+          "t": "Die TV-Rechte vergibt die DFL, der aktuelle Vertrag gilt von 2025/26 bis 2028/29. Stand Dezember 2026: Sky zeigt das Freitagsspiel, die Samstags-Einzelspiele und das Topspiel um 18:30 Uhr. DAZN hat die Samstagskonferenz und die Sonntagsspiele. Im Free-TV laufen einige Spiele pro Saison bei Sat.1, Zusammenfassungen gibt es samstags in der ARD-Sportschau."
+        }
+      ],
+      "cards": [
+        {
+          "id": "allgemein-10-1",
+          "type": "mc",
+          "q": "Zu welcher Zeit laufen samstags die meisten Bundesliga-Spiele gleichzeitig?",
+          "options": ["15:30 Uhr", "13:00 Uhr", "18:30 Uhr", "20:15 Uhr"],
+          "answer": 0,
+          "explain": "Samstag 15:30 Uhr ist die klassische Anstoßzeit. Um 18:30 Uhr folgt ein einzelnes Topspiel."
+        },
+        {
+          "id": "allgemein-10-2",
+          "type": "cloze",
+          "q": "Wird ein Bundesliga-Spieltag unter der Woche ausgetragen, spricht man von einer ___ Woche.",
+          "options": ["Englischen", "Doppelten", "Kurzen"],
+          "answer": 0,
+          "explain": "Der Begriff kommt daher, dass in England traditionell auch unter der Woche gespielt wird."
+        },
+        {
+          "id": "allgemein-10-3",
+          "type": "match",
+          "q": "Wo läuft was? Ordne zu (Stand Dezember 2026).",
+          "pairs": [
+            ["Sky", "Topspiel am Samstag um 18:30 Uhr"],
+            ["DAZN", "Samstagskonferenz um 15:30 Uhr"],
+            ["Sat.1", "Einige Live-Spiele im Free-TV"],
+            ["ARD-Sportschau", "Zusammenfassungen am Samstagabend"]
+          ],
+          "explain": "Seit 2025/26 hat DAZN die Konferenz, Sky die Einzelspiele inklusive Topspiel. Der Vertrag läuft bis 2028/29."
+        },
+        {
+          "id": "allgemein-10-4",
+          "type": "tf",
+          "q": "Das „Topspiel“ der Bundesliga wird samstags um 18:30 Uhr angepfiffen.",
+          "answer": true,
+          "explain": "Richtig. Freitags ist um 20:30 Uhr Anstoß, samstags um 15:30 und 18:30 Uhr."
+        }
+      ],
+      "sources": [
+        "https://www.bundesliga.com/de/bundesliga/news/medienrechte-vergabe-2025-26-bis-2028-29-29352",
+        "https://www.zdfheute.de/sport/bundesliga-tv-rechte-sky-dazn-konferenz-100.html",
+        "https://ran.joyn.de/sports/fussball/bundesliga/bundesliga-rechte-alle-uebertragungen-live-spiele-pakete-und-sender-free-tv-weiter-nur-bei-ran-72471",
+        "https://www.goal.com/de/listen/uebertragung-bundesliga-ab-saison-2025-26-was-aendert-sich/blte35e1cb17e2d2e01",
+        "https://www.stuttgarter-zeitung.de/sport/sport-mix/bundesliga-start-202627-saisonstart-spielplan-termine-tv-uebertragung-das-muessen-fans-wissen-79320519.html"
+      ]
+    },
+    {
+      "id": "allgemein-11",
+      "tier": "kann",
+      "title": "Rekordjäger: Müller, Lewandowski, Kane",
+      "icon": "📊",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Der Bomber der Nation",
+          "t": "Gerd Müller ist der Rekordtorschütze der Bundesliga: 365 Tore in 427 Spielen, alle für den FC Bayern. In der Saison 1971/72 traf er 40-mal – eine Marke, die fast 50 Jahre hielt. Siebenmal wurde er Torschützenkönig, öfter als jeder andere. Sein Spitzname: „Bomber der Nation“."
+        },
+        {
+          "h": "Lewandowskis 41",
+          "t": "In der Saison 2020/21 knackte Robert Lewandowski Müllers Saisonrekord: Mit einem Tor in der 90. Minute am letzten Spieltag gegen Augsburg kam er auf 41 Treffer. In der ewigen Torjägerliste steht er hinter Müller auf Platz zwei. 2022 wechselte er zum FC Barcelona."
+        },
+        {
+          "h": "Kane jagt die Marken",
+          "t": "Harry Kane, seit 2023 beim FC Bayern, wurde in seinen ersten drei Bundesliga-Spielzeiten jedes Mal Torschützenkönig – das hatte vor ihm niemand geschafft. 2025/26 kam er auf 36 Ligatore und gewann als bester Torjäger Europas den Goldenen Schuh. Lewandowskis 41 blieben aber unerreicht."
+        }
+      ],
+      "cards": [
+        {
+          "id": "allgemein-11-1",
+          "type": "mc",
+          "q": "Wer ist Rekordtorschütze der Bundesliga?",
+          "options": ["Gerd Müller", "Robert Lewandowski", "Klaus Fischer", "Harry Kane"],
+          "answer": 0,
+          "explain": "365 Bundesliga-Tore – Lewandowski folgt auf Platz zwei."
+        },
+        {
+          "id": "allgemein-11-2",
+          "type": "tf",
+          "q": "Robert Lewandowski hält mit 41 Toren den Rekord für die meisten Treffer in einer Bundesliga-Saison.",
+          "answer": true,
+          "explain": "Aufgestellt 2020/21. Er übertraf damit Gerd Müllers 40 Tore von 1971/72."
+        },
+        {
+          "id": "allgemein-11-3",
+          "type": "cloze",
+          "q": "Gerd Müllers Spitzname lautet „Bomber der ___“.",
+          "options": ["Nation", "Liga", "Herzen"],
+          "answer": 0,
+          "explain": "Der „Bomber der Nation“ war 1974 auch Weltmeister – er schoss im Finale das Siegtor."
+        },
+        {
+          "id": "allgemein-11-4",
+          "type": "flash",
+          "q": "Was ist an Harry Kanes Bundesliga-Bilanz besonders?",
+          "a": "Er wurde in seinen ersten drei Bundesliga-Saisons jeweils Torschützenkönig – ein Novum. 2025/26 traf er 36-mal und holte den Goldenen Schuh als bester Torjäger Europas."
+        },
+        {
+          "id": "allgemein-11-5",
+          "type": "order",
+          "q": "Bringe in die zeitliche Reihenfolge.",
+          "items": [
+            "Die Bundesliga startet",
+            "Gerd Müller trifft 40-mal in einer Saison",
+            "Lewandowski schafft 41 Saisontore",
+            "Kane wird zum dritten Mal in Folge Torschützenkönig"
+          ],
+          "explain": "1963, 1972, 2021, 2026."
+        }
+      ],
+      "sources": [
+        "https://www.bundesliga.com/de/bundesliga/news/gerd-muller-bomber-der-nation-fc-bayern-munchen-rekord-torschutze-bundesliga-24051",
+        "https://www.guinnessworldrecords.com/world-records/478174-most-bundesliga-goals-scored-by-a-player",
+        "https://www.bundesliga.com/de/bundesliga/news/robert-lewandowski-41-saisontore-2020-2021-gerd-muller-rekord-24079",
+        "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-torjaeger-harry-kane-kanone-100.html",
+        "https://www.bundesliga.com/en/bundesliga/news/harry-kane-top-scorer-2025-26-third-time-bayern-munich-37407",
+        "https://www.bundesliga.com/de/bundesliga/news/kane-erhaelt-goldenen-schuh-38550"
+      ]
+    },
+    {
+      "id": "allgemein-12",
+      "tier": "kann",
+      "title": "Henkelpott, Schale, Supercup",
+      "icon": "👑",
+      "volatile": false,
+      "story": [
+        {
+          "h": "Bayerns Henkelpötte",
+          "t": "Der Pokal der Champions League heißt wegen seiner großen Griffe „Henkelpott“. Der FC Bayern hat ihn sechsmal gewonnen: 1974, 1975 und 1976 (damals noch „Europapokal der Landesmeister“), dann 2001, 2013 und 2020. 2013 und 2020 holte Bayern sogar das „Triple“ aus Meisterschaft, DFB-Pokal und Champions League."
+        },
+        {
+          "h": "Die anderen deutschen Sieger",
+          "t": "Nur zwei weitere deutsche Klubs haben Europas wichtigsten Klubtitel geholt: der Hamburger SV 1983 und Borussia Dortmund 1997 – beide im Finale gegen Juventus Turin. Die Europa League gewann zuletzt Eintracht Frankfurt 2022 im Elfmeterschießen gegen die Glasgow Rangers. Der SC Freiburg verlor das Finale 2026 deutlich gegen Aston Villa."
+        },
+        {
+          "h": "Schale und Supercup",
+          "t": "Der Deutsche Meister bekommt keinen Pokal, sondern die Meisterschale, im Volksmund „Salatschüssel“ – gefeiert wird mit Bierduschen. Vor jeder Saison treffen Meister und Pokalsieger im Supercup aufeinander, der heute „Franz Beckenbauer Supercup“ heißt. Holt ein Klub das Double, spielt der Vizemeister mit: So gewann Bayern im August 2026 mit 2:1 in Dortmund."
+        }
+      ],
+      "cards": [
+        {
+          "id": "allgemein-12-1",
+          "type": "mc",
+          "q": "Wie oft hat der FC Bayern den wichtigsten Europapokal (Landesmeister-Cup bzw. Champions League) gewonnen?",
+          "options": ["Sechsmal", "Viermal", "Achtmal", "Zweimal"],
+          "answer": 0,
+          "explain": "1974, 1975, 1976, 2001, 2013 und 2020."
+        },
+        {
+          "id": "allgemein-12-2",
+          "type": "match",
+          "q": "Ordne jedem Klub seinen großen Europapokal-Triumph zu.",
+          "pairs": [
+            ["Hamburger SV", "Landesmeister-Cup 1983"],
+            ["Borussia Dortmund", "Champions League 1997"],
+            ["Eintracht Frankfurt", "Europa League 2022"]
+          ],
+          "explain": "HSV und BVB schlugen im Finale jeweils Juventus Turin, Frankfurt gewann im Elfmeterschießen gegen die Rangers."
+        },
+        {
+          "id": "allgemein-12-3",
+          "type": "cloze",
+          "q": "Die Trophäe für den Deutschen Meister ist die ___.",
+          "options": ["Meisterschale", "Torjägerkanone", "Viktoria"],
+          "answer": 0,
+          "explain": "Die Torjägerkanone bekommt der beste Torschütze; die „Viktoria“ war die Meistertrophäe vor 1945."
+        },
+        {
+          "id": "allgemein-12-4",
+          "type": "tf",
+          "q": "Im Supercup treffen normalerweise der Deutsche Meister und der DFB-Pokalsieger aufeinander.",
+          "answer": true,
+          "explain": "Richtig. Hat ein Klub beides gewonnen, ist der Vizemeister der Gegner."
+        },
+        {
+          "id": "allgemein-12-5",
+          "type": "mc",
+          "q": "Was versteht man unter einem „Triple“?",
+          "options": [
+            "Meisterschaft, DFB-Pokal und Champions League in einer Saison",
+            "Drei Meisterschaften in Folge",
+            "Drei Tore eines Spielers in einem Spiel"
+          ],
+          "answer": 0,
+          "explain": "Drei Tore eines Spielers sind ein Hattrick. Bayern holte das Triple 2013 und 2020."
+        },
+        {
+          "id": "allgemein-12-6",
+          "type": "tf",
+          "q": "Der SC Freiburg gewann 2026 die Europa League.",
+          "answer": false,
+          "explain": "Freiburg erreichte das Finale in Istanbul, verlor aber 0:3 gegen Aston Villa."
+        }
+      ],
+      "sources": [
+        "https://www.goal.com/de/meldungen/bayern-muenchen-champions-league-wie-oft-gewonnen-sieger/1bhdjyfth1gek1ke5jc9ievn78",
+        "https://www.bundesliga.com/en/bundesliga/news/germany-s-european-champions-bayern-munich-borussia-dortmund-hamburg-overview-4942",
+        "https://www.bundesliga.com/de/bundesliga/news/sc-freiburg-europa-league-finale-endspiel-uefa-cup-alle-deutschen-teams-37273",
+        "https://www.zdfheute.de/sport/fussball-europa-league-finale-freiburg-aston-villa-100.html",
+        "https://fcbayern.com/de/news/2026/08/nachbericht-supercup-borussia-dortmund-vs.-fc-bayern",
+        "https://www.zdfheute.de/sport/fussball-supercup-fc-bayern-muenchen-borussia-dortmund-100.html"
+      ]
+    },
+    {
+      "id": "allgemein-13",
+      "tier": "kann",
+      "title": "Saison 2026/27: Wer oben steht",
+      "icon": "📈",
+      "volatile": true,
+      "story": [
+        {
+          "h": "Neu dabei",
+          "t": "Stand Dezember 2026: In die Saison 2026/27 sind drei Aufsteiger gestartet – der FC Schalke 04 kehrte in die Bundesliga zurück, die SV Elversberg spielt zum ersten Mal erstklassig, und der SC Paderborn kam über die Relegation. Abgestiegen waren der 1. FC Heidenheim, der FC St. Pauli und der VfL Wolfsburg. Mit Schalke ist auch das Revierderby gegen Dortmund zurück."
+        },
+        {
+          "h": "Die Spitze im Dezember",
+          "t": "Nach dem 13. Spieltag (Mitte Dezember 2026) führt Borussia Dortmund die Tabelle an, zuletzt mit einem 4:2 gegen Augsburg. Dahinter lauert ein enges Verfolgerfeld, unter anderem mit Bayer Leverkusen, dem SC Freiburg und Meister FC Bayern. Den Supercup im August hatte noch Bayern gewonnen. Tipp fürs Gespräch: Tabellen ändern sich jede Woche – frag lieber, wie’s gerade steht!"
+        }
+      ],
+      "cards": [
+        {
+          "id": "allgemein-13-1",
+          "type": "mc",
+          "q": "Wer stand Mitte Dezember 2026 an der Spitze der Bundesliga?",
+          "options": ["Borussia Dortmund", "FC Bayern München", "Bayer Leverkusen", "RB Leipzig"],
+          "answer": 0,
+          "explain": "Nach 13 Spieltagen führte der BVB vor einem engen Verfolgerfeld. Stand Dezember 2026 – das kann sich schnell ändern."
+        },
+        {
+          "id": "allgemein-13-2",
+          "type": "tf",
+          "q": "Die SV Elversberg spielt in der Saison 2026/27 zum ersten Mal in der Bundesliga.",
+          "answer": true,
+          "explain": "Richtig – Elversberg stieg 2026 direkt auf, zusammen mit Schalke; Paderborn kam über die Relegation."
+        },
+        {
+          "id": "allgemein-13-3",
+          "type": "mc",
+          "q": "Welcher Traditionsklub kehrte 2026 in die Bundesliga zurück, sodass es wieder ein Revierderby gibt?",
+          "options": ["FC Schalke 04", "VfL Bochum", "MSV Duisburg", "Rot-Weiss Essen"],
+          "answer": 0,
+          "explain": "Das Revierderby ist Dortmund gegen Schalke – mit Schalkes Aufstieg ist es zurück in der Bundesliga."
+        },
+        {
+          "id": "allgemein-13-4",
+          "type": "mc",
+          "q": "Wer gewann den Supercup im August 2026?",
+          "options": ["FC Bayern München", "Borussia Dortmund", "VfB Stuttgart"],
+          "answer": 0,
+          "explain": "Bayern gewann als Double-Sieger 2:1 beim Vizemeister Dortmund."
+        }
+      ],
+      "sources": [
+        "https://www.diefalsche9.de/die-teilnehmer-der-2-bundesliga-2026-27/",
+        "https://www.90min.de/bundesligasaison-25-26-diese-entscheidungen-sind-am-34-spieltag-noch-gefallen",
+        "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-relegation-rueckspiel-sc-paderborn-07-vfl-wolfsburg-tore-ergebnis-100.html",
+        "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/tabelle",
+        "https://datencenter.dfb.de/de/competitions/bundesliga/seasons/2026-2027/matchday/current",
+        "https://www.onvista.de/news/2026/12-12-roundup-dortmund-legt-vor-und-sichert-tabellenfuehrung-0-10-26591230",
+        "https://fcbayern.com/de/news/2026/08/nachbericht-supercup-borussia-dortmund-vs.-fc-bayern"
+      ]
+    }
+  ],
+  "smalltalk": {
+    "terms": [
+      { "id": "allgemein-t-meisterschale", "term": "Meisterschale", "meaning": "Trophäe für den Deutschen Meister – eine Schale, kein Pokal; scherzhaft „Salatschüssel“", "example": "Wer holt dieses Jahr die Schale?" },
+      { "id": "allgemein-t-relegation", "term": "Relegation", "meaning": "Zwei Entscheidungsspiele zwischen dem 16. der Bundesliga und dem Dritten der 2. Bundesliga", "example": "Hauptsache nicht in die Relegation – das sind die zwei nervigsten Spiele des Jahres." },
+      { "id": "allgemein-t-doppelpack", "term": "Doppelpack", "meaning": "Zwei Tore eines Spielers in einem Spiel", "example": "Mit seinem Doppelpack hat er das Spiel praktisch allein entschieden." },
+      { "id": "allgemein-t-hattrick", "term": "Hattrick", "meaning": "Drei Tore eines Spielers in einem Spiel", "example": "Kane mit Hattrick im Pokalfinale 2026 – stärker geht’s kaum." },
+      { "id": "allgemein-t-englische-woche", "term": "Englische Woche", "meaning": "Bundesliga-Spieltag unter der Woche, also drei Spiele in rund acht Tagen", "example": "Englische Woche – da wird der Trainer bestimmt rotieren." },
+      { "id": "allgemein-t-ultras", "term": "Ultras", "meaning": "Besonders engagierte, organisierte Fangruppen, die in der Kurve den Ton angeben", "example": "Die Ultras haben eine Woche an der Choreo gebastelt." },
+      { "id": "allgemein-t-choreo", "term": "Choreo", "meaning": "Großes Bild aus Fahnen, Bannern und Folien, das Fans vor dem Anpfiff über die Tribüne ziehen", "example": "Hast du die Choreo vor dem Derby gesehen? Gänsehaut!" },
+      { "id": "allgemein-t-abstiegskampf", "term": "Abstiegskampf", "meaning": "Der Kampf der Teams am Tabellenende, nicht in die 2. Liga abzusteigen", "example": "Jetzt hilft nur noch Abstiegskampf pur – schön spielen ist vorbei." },
+      { "id": "allgemein-t-rekordmeister", "term": "Rekordmeister", "meaning": "Spitzname für den FC Bayern, der mit Abstand die meisten Meistertitel hat", "example": "Gegen den Rekordmeister ist ein Punkt schon ein Erfolg." },
+      { "id": "allgemein-t-double", "term": "Double", "meaning": "Meisterschaft und DFB-Pokal in derselben Saison", "example": "Bayern hat 2026 wieder das Double geholt." },
+      { "id": "allgemein-t-triple", "term": "Triple", "meaning": "Meisterschaft, DFB-Pokal und Champions League in derselben Saison", "example": "Das Triple von 2013 war das Größte, was ein deutscher Klub je geschafft hat." },
+      { "id": "allgemein-t-henkelpott", "term": "Henkelpott", "meaning": "Spitzname für den Champions-League-Pokal wegen seiner großen Henkel", "example": "Einmal den Henkelpott in den Händen halten – davon träumt jeder Profi." },
+      { "id": "allgemein-t-sechs-punkte-spiel", "term": "Sechs-Punkte-Spiel", "meaning": "Duell zweier direkter Tabellennachbarn – der Sieger holt drei Punkte und nimmt dem Rivalen drei weg", "example": "Das Spiel am Samstag ist ein echtes Sechs-Punkte-Spiel im Abstiegskampf." },
+      { "id": "allgemein-t-konferenz", "term": "Konferenz", "meaning": "Live-Übertragung, die samstags um 15:30 Uhr zwischen allen gleichzeitigen Spielen hin- und herschaltet", "example": "Samstags schau ich nur Konferenz – da verpasst man kein Tor." },
+      { "id": "allgemein-t-kurve", "term": "Kurve", "meaning": "Fanblock hinter dem Tor, meist mit Stehplätzen und den lautesten Fans", "example": "Ich steh lieber in der Kurve als auf der Haupttribüne." },
+      { "id": "allgemein-t-bierdusche", "term": "Bierdusche", "meaning": "Traditionelle Meisterfeier, bei der Spieler den Trainer mit Bier übergießen", "example": "Spätestens bei der Bierdusche weiß man: Die Schale ist sicher." },
+      { "id": "allgemein-t-koelner-keller", "term": "Kölner Keller", "meaning": "Spitzname für den Videobeweis (VAR), weil die Video-Assistenten lange in Köln saßen", "example": "Mal sehen, ob sich der Kölner Keller meldet – das war doch Elfmeter!" },
+      { "id": "allgemein-t-derby", "term": "Derby", "meaning": "Spiel zweier benachbarter Rivalen, z. B. Revierderby oder Rheinderby", "example": "Im Derby zählt die Tabelle nicht." }
+    ],
+    "phrases": [
+      { "id": "allgemein-p-01", "situation": "Ein Bundesligist ist im DFB-Pokal gegen einen Amateurklub rausgeflogen", "say": "Tja, der Pokal hat eben seine eigenen Gesetze.", "why": "Der Klassiker unter den Fußballsprüchen – passt bei jeder Pokalsensation." },
+      { "id": "allgemein-p-02", "situation": "Das Gespräch kommt auf die Nationalmannschaft", "say": "Nach dem WM-Aus gegen Paraguay – meinst du, Klopp kriegt die Begeisterung zurück?", "why": "Zeigt, dass du aktuell im Bilde bist (Stand Dezember 2026), und lädt zum Mitreden ein." },
+      { "id": "allgemein-p-03", "situation": "Jemand jammert über die Tabellenlage seines Klubs im unteren Drittel", "say": "Jetzt kommen die Sechs-Punkte-Spiele – da zählt nur noch Abstiegskampf.", "why": "Typische Fansprache; zeigt Verständnis für die Nervosität im Tabellenkeller." },
+      { "id": "allgemein-p-04", "situation": "Jemand sagt, Bayern werde ja sowieso immer Meister", "say": "Meistens schon – aber Leverkusen hat 2024 gezeigt, dass es auch anders geht.", "why": "Leverkusens ungeschlagene Meistersaison ist das beste Gegenbeispiel zur Bayern-Dominanz." },
+      { "id": "allgemein-p-05", "situation": "Du wirst gefragt, ob du am Samstag Fußball schaust", "say": "Klar, 15:30 Uhr Konferenz – oder guckst du lieber ein Einzelspiel?", "why": "Die Samstagskonferenz ist Kult; die Frage nach Konferenz oder Einzelspiel ist ein typischer Gesprächseinstieg." },
+      { "id": "allgemein-p-06", "situation": "Ein Fan erzählt von der Stimmung im Stadion", "say": "Gab’s eine Choreo? Die Kurve ist ja oft das eigentliche Highlight.", "why": "Fans sind stolz auf ihre Kurve – das Interesse daran kommt gut an." }
+    ],
+    "donts": [
+      { "id": "allgemein-d-01", "dont": "„Soccer“ sagen", "why": "In Deutschland heißt es Fußball – „Soccer“ klingt nach jemandem, der keine Ahnung hat." },
+      { "id": "allgemein-d-02", "dont": "Ultras pauschal als Hooligans bezeichnen", "why": "Ultras verstehen sich als Stimmungsmacher ihres Vereins; Hooligans sind eine gewaltorientierte, andere Szene." },
+      { "id": "allgemein-d-03", "dont": "RB Leipzig vor Traditionsfans als Vorbild loben", "why": "Viele Fans sehen in RB eine Umgehung der 50+1-Regel – das Thema ist emotional aufgeladen." },
+      { "id": "allgemein-d-04", "dont": "Im Gästeblock oder in der gegnerischen Kurve die falschen Farben tragen", "why": "Gilt als Provokation; Fanblöcke sind bewusst getrennt, besonders bei Derbys." }
+    ]
+  }
+}
