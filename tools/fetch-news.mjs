@@ -45,10 +45,25 @@ export function parseRss(xml) {
   return items;
 }
 
+// Frauenfußball ist bewusst nicht Teil der App – solche Meldungen werden ausgefiltert
+const EXCLUDE = /frauen|\bdfb-frauen\b|women|juniorinnen|spielerinnen/i;
+
+const relevant = items => items.filter(n => !EXCLUDE.test(n.title));
+
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const PAUSE_MS = 4000; // Abstand zwischen Abfragen, sonst antwortet Google News mit HTTP 429
+
+// Bei HTTP 429 oder 5xx bis zu 3-mal mit wachsender Wartezeit (15 s, 30 s, 60 s) erneut versuchen
 async function fetchFeed(q) {
-  const res = await fetch(feedUrl(q), { headers: { 'User-Agent': 'Mozilla/5.0 (news-fetch)' } });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  return parseRss(await res.text());
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(feedUrl(q), { headers: { 'User-Agent': 'Mozilla/5.0 (news-fetch)' } });
+    if (res.ok) return relevant(parseRss(await res.text()));
+    const retryable = res.status === 429 || res.status >= 500;
+    if (!retryable || attempt >= 3) throw new Error(`HTTP ${res.status}`);
+    const wait = 15000 * 2 ** attempt;
+    console.warn(`… ${q}: HTTP ${res.status}, neuer Versuch in ${wait / 1000} s`);
+    await sleep(wait);
+  }
 }
 
 function merge(lists) {
@@ -62,15 +77,17 @@ function merge(lists) {
 async function main() {
   const fromFile = process.argv.indexOf('--from-file');
   if (fromFile > 0) {
-    console.log(JSON.stringify(parseRss(readFileSync(process.argv[fromFile + 1], 'utf8')).slice(0, 5), null, 2));
+    console.log(JSON.stringify(relevant(parseRss(readFileSync(process.argv[fromFile + 1], 'utf8'))).slice(0, 5), null, 2));
     return;
   }
   const prev = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : { items: {} };
   const items = {};
-  let ok = 0;
+  let ok = 0, first = true;
   for (const [area, queries] of Object.entries(FEEDS)) {
     const lists = [];
     for (const q of queries) {
+      if (!first) await sleep(PAUSE_MS);
+      first = false;
       try { lists.push(await fetchFeed(q)); ok++; }
       catch (e) { console.warn(`⚠ ${area} (${q}): ${e.message}`); }
     }
