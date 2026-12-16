@@ -1,6 +1,6 @@
 import * as store from './store.js';
 import { schedule, isDue, MASTERED, nextDueLabel } from './srs.js';
-import { C, AREAS, TIERS, loadContent, standLabel, lessonMinutes } from './content.js';
+import { C, AREAS, TIERS, GROUPS, loadContent, standLabel, lessonMinutes, roleLabel } from './content.js';
 import { renderCard } from './quiz.js';
 import { esc, shuffle, el, toast, relTime } from './util.js';
 
@@ -18,6 +18,8 @@ const routes = {
   smalltalk: viewSmalltalk,
   begriffe: viewTermPractice,
   schwach: viewWeakPractice,
+  koepfe: viewPeople,
+  'koepfe-ueben': viewPeoplePractice,
   news: viewNews,
   profil: viewProfile,
 };
@@ -28,7 +30,7 @@ function route() {
   const [name, ...args] = (location.hash.replace(/^#\/?/, '') || 'heute').split('/');
   const fn = routes[name] || viewToday;
   document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('active', a.dataset.tab === name ||
-    (name === 'lektion' && a.dataset.tab === 'pfad') || (name === 'begriffe' && a.dataset.tab === 'smalltalk')));
+    (name === 'lektion' && a.dataset.tab === 'pfad') || (name === 'begriffe' && a.dataset.tab === 'smalltalk') || (name === 'koepfe-ueben' && a.dataset.tab === 'koepfe')));
   view.innerHTML = '';
   window.scrollTo(0, 0);
   fn(...args.map(decodeURIComponent));
@@ -116,6 +118,14 @@ function viewToday() {
       <div class="section-title">Als Nächstes</div>
       ${lessonRow(next, { next: true })}
     ` : `<div class="card"><b>🏆 Alle Lektionen geschafft!</b><p class="small muted">Bleib mit den täglichen Wiederholungen dran, damit alles sitzt.</p></div>`}
+
+    ${C.personCards.length ? (() => {
+      const learnedP = C.people.filter(p => st.cards[`kp:${p.id}:rolle`]).length;
+      return `
+      <a class="card tap" href="#/koepfe-ueben/alle">
+        <div class="row"><div class="icon-bubble">👥</div>
+          <div class="grow"><b>Köpfe kennen</b><div class="small muted">Trainer, Stars & Bosse – ${learnedP} von ${C.people.length} gelernt</div></div><div>›</div></div>
+      </a>`; })() : ''}
 
     ${newTerms && doneLessons >= 2 ? `
       <a class="card tap" href="#/begriffe">
@@ -386,6 +396,13 @@ function viewTermPractice(filter = 'alle') {
   });
 }
 
+function cardLabel(c) {
+  if (c.type === 'term') return `Begriff: ${c.term}`;
+  if (c.type === 'person-role') return `Rolle von ${c.person.name}`;
+  if (c.type === 'person-who') return `Wer ist „${roleLabel(c.person)}“?`;
+  return c.q || '';
+}
+
 function weakCards() {
   return knownCards().filter(([, cs]) => cs.ko > 0)
     .sort((a, b) => (b[1].ko + b[1].lapses) - (a[1].ko + a[1].lapses) || a[1].s - b[1].s)
@@ -398,6 +415,91 @@ function viewWeakPractice() {
   runSession({
     cards: shuffle(cards),
     onFinish: res => resultScreen(res, { title: 'Schwachstellen', buttons: [{ label: 'Fertig', onClick: () => go('#/profil') }] }),
+  });
+}
+
+// ---------------------------------------------------------------- Köpfe
+let peopleFilter = 'koeln';
+let peopleSearch = '';
+const initials = name => name.split(/\s+/).filter(Boolean).map(w => w[0]).slice(0, 2).join('').toUpperCase();
+
+function viewPeople() {
+  const st = S();
+  const filters = Object.values(AREAS).filter(a => C.people.some(p => p.area === a.key)).map(a => [a.key, a.short]);
+  if (!C.people.length) {
+    view.innerHTML = `<h1>Köpfe</h1><div class="card empty">Noch keine Personen hinterlegt.</div>`;
+    return;
+  }
+  const inArea = C.people.filter(p => p.area === peopleFilter);
+  const learned = C.people.filter(p => p.area === peopleFilter && st.cards[`kp:${p.id}:rolle`]).length;
+  const stand = C.peopleStand[peopleFilter];
+  view.innerHTML = `
+    <h1>Köpfe</h1>
+    <p class="muted small">Wer ist wer – Trainer, Verantwortliche und die wichtigsten Spieler. ⭐ = unbedingt kennen.</p>
+    <div class="segmented">${filters.map(([k, n]) => `<button data-f="${k}" class="${k === peopleFilter ? 'active' : ''}">${esc(n)}</button>`).join('')}</div>
+    <a class="card tap cta-card" href="#/koepfe-ueben/${peopleFilter}">
+      <div class="row"><div class="icon-bubble ${peopleFilter}">👥</div>
+        <div class="grow"><b>Köpfe üben</b><div class="small muted">${learned} von ${inArea.length} gelernt${stand ? ` · 🕒 ${esc(standLabel(peopleFilter))}` : ''}</div></div><div>›</div></div>
+    </a>
+    <input type="search" class="search" placeholder="Name oder Rolle suchen …" value="${esc(peopleSearch)}" aria-label="Suchen">
+    <div class="people-list"></div>
+  `;
+  const list = view.querySelector('.people-list');
+  const draw = () => {
+    const q = peopleSearch.trim().toLowerCase();
+    const ps = inArea.filter(p => !q || `${p.name} ${p.role} ${p.club || ''} ${p.nation || ''}`.toLowerCase().includes(q));
+    list.innerHTML = Object.entries(GROUPS).map(([g, gName]) => {
+      const gp = ps.filter(p => p.group === g);
+      if (!gp.length) return '';
+      return `<div class="section-title">${esc(gName)}</div>` + gp.map(p => {
+        const cs = st.cards[`kp:${p.id}:rolle`];
+        const meta = [p.number ? `#${p.number}` : '', p.nation, p.since ? `seit ${p.since}` : ''].filter(Boolean).join(' · ');
+        return `
+          <div class="card person ${p.area}">
+            <div class="row" style="align-items:flex-start">
+              <div class="icon-bubble ${p.area} avatar">${p.number ? esc(p.number) : esc(initials(p.name))}</div>
+              <div class="grow">
+                <div class="row" style="gap:6px"><b class="grow">${esc(p.name)}${p.key ? ' <span title="unbedingt kennen">⭐</span>' : ''}</b>
+                  ${cs ? `<span class="small muted">${cs.s >= MASTERED ? '✓ sitzt' : '✓'}</span>` : ''}</div>
+                <div class="role">${esc(p.role)}${p.club ? ` <span class="muted">· ${esc(p.club)}</span>` : ''}</div>
+                ${meta ? `<div class="small muted">${esc(meta)}</div>` : ''}
+                <div class="small" style="margin-top:6px">${esc(p.fact)}</div>
+              </div>
+            </div>
+          </div>`;
+      }).join('');
+    }).join('') || '<div class="card empty small">Keine Treffer.</div>';
+  };
+  draw();
+  view.querySelector('.search').oninput = e => { peopleSearch = e.target.value; draw(); };
+  view.querySelectorAll('.segmented button').forEach(b => b.onclick = () => { peopleFilter = b.dataset.f; peopleSearch = ''; viewPeople(); });
+}
+
+function viewPeoplePractice(filter = 'alle') {
+  const st = S();
+  const pool = C.personCards.filter(c => filter === 'alle' || c.area === filter);
+  const due = shuffle(pool.filter(c => isDue(st.cards[c.id])));
+  const fresh = pool.filter(c => !st.cards[c.id]);
+  // neue Karten: erst die „unbedingt kennen“-Personen, erst Rolle, dann „Wer ist …?“
+  const rank = c => (c.key ? 0 : 2) + (c.type === 'person-role' ? 0 : 1);
+  const freshSorted = shuffle(fresh).sort((a, b) => rank(a) - rank(b));
+  const cards = [...due, ...freshSorted].slice(0, 10);
+  const back = filter === 'alle' ? '#/heute' : '#/koepfe';
+  if (!cards.length) {
+    view.innerHTML = `<h1>Köpfe üben</h1><div class="card empty">✅ Alle Köpfe gelernt und nichts fällig.<br><span class="small">Sie kommen in der Wiederholung wieder.</span></div>
+      <a class="btn block" href="${back}">Zurück</a>`;
+    return;
+  }
+  runSession({
+    cards: shuffle(cards),
+    area: filter === 'alle' ? '' : filter,
+    onFinish: res => resultScreen(res, {
+      title: 'Köpfe',
+      buttons: [
+        { label: 'Noch eine Runde', onClick: () => go(`#/koepfe-ueben/${filter}`) },
+        { label: 'Fertig', cls: 'secondary', onClick: () => go(back) },
+      ],
+    }),
   });
 }
 
@@ -491,7 +593,7 @@ function viewProfile() {
     <div class="section-title">Schwachstellen</div>
     ${weak.length ? `
       <div class="card">
-        ${weak.map(w => `<div class="news-item"><div class="t">${esc(w.card.q || w.card.term)}</div>
+        ${weak.map(w => `<div class="news-item"><div class="t">${esc(cardLabel(w.card))}</div>
           <div class="small muted">${areaChip(w.card.area)} ${w.cs.ko}× falsch · nächste Abfrage ${nextDueLabel(w.cs)}</div></div>`).join('')}
       </div>
       <a class="btn block" href="#/schwach">Schwachstellen üben</a>` : `<div class="card empty small">Noch keine – weiter so!</div>`}

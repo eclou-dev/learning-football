@@ -16,6 +16,7 @@ Der Lernstand liegt nur im Speicher des Handys (Sicherung als Datei unter „For
 | Verteiltes Wiederholen | Falsch → in 10 Min. nochmal; richtig → 1, 3, 7, 14, 30, 60 Tage (`js/srs.js`) |
 | Themen mischen | Wiederholungen kommen aus allen Bereichen gemischt |
 | Anwendung | Smalltalk-Bereich mit Fan-Begriffen (werden abgefragt), Gesprächssätzen und No-Gos |
+| Wer ist wer | Bereich „Köpfe“: Trainer, Führung und wichtigste Spieler mit Rolle; daraus entstehen automatisch Abfragekarten |
 
 ## Auf dem Handy installieren
 
@@ -43,6 +44,8 @@ Actions → „News aktualisieren“ → Run workflow.
 ## Inhalte pflegen
 
 - Inhalte: `content/allgemein.json`, `content/koeln.json`, `content/bvb.json`
+- Köpfe (Wer ist wer): `content/koepfe/koeln.json`, `content/koepfe/bvb.json`, `content/koepfe/allgemein.json` –
+  bei Trainerwechsel oder Transfer hier anpassen (Personen-`id` nie ändern)
 - Format: [`content/SCHEMA.md`](content/SCHEMA.md)
 - Prüfen: `node tools/validate-content.mjs`
 - Zeitabhängige Lektionen (Kader, Trainer, Tabelle) sind mit `"volatile": true` markiert und zeigen „Stand …“.

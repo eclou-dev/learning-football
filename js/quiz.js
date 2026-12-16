@@ -1,6 +1,6 @@
 // Zeigt eine Abfragekarte an und meldet das Ergebnis: done(grade) mit 0 = falsch, 1 = richtig, 2 = leicht.
 import { esc, shuffle, el } from './util.js';
-import { C, AREAS, standLabel } from './content.js';
+import { C, AREAS, standLabel, roleLabel } from './content.js';
 
 const TYPE_LABEL = {
   mc: 'Wähle die richtige Antwort',
@@ -10,7 +10,28 @@ const TYPE_LABEL = {
   match: 'Ordne zu',
   flash: 'Weißt du es?',
   term: 'Smalltalk-Begriff',
+  'person-role': 'Köpfe – welche Rolle?',
+  'person-who': 'Köpfe – wer ist das?',
 };
+
+const pickDistinct = (values, exclude, n) => [...new Set(values)].filter(v => v !== exclude).slice(0, n);
+
+// Personen-Karten werden zu Multiple Choice; Ablenker kommen aus demselben Bereich, bevorzugt aus derselben Gruppe.
+function personToMc(card) {
+  const p = card.person;
+  const others = C.people.filter(o => o.id !== p.id && o.area === p.area);
+  const sameGroup = shuffle(others.filter(o => o.group === p.group));
+  const rest = shuffle(others.filter(o => o.group !== p.group));
+  const fact = p.fact || '';
+  if (card.type === 'person-role') {
+    const right = roleLabel(p);
+    const options = [right, ...pickDistinct([...rest, ...sameGroup].map(roleLabel), right, 3)];
+    return { ...card, type: 'mc', q: `Welche Rolle hat ${p.name}?`, options, answer: 0, explain: fact };
+  }
+  const where = p.club || AREAS[p.area]?.name || '';
+  const options = [p.name, ...pickDistinct([...sameGroup, ...rest].map(o => o.name), p.name, 3)];
+  return { ...card, type: 'mc', q: `${where}: Wer ist „${p.role}“?`, options, answer: 0, explain: `${p.name}. ${fact}` };
+}
 
 // Smalltalk-Begriffe werden zu Multiple-Choice-Karten mit Bedeutungen anderer Begriffe als Ablenker.
 function termToMc(card) {
@@ -26,7 +47,8 @@ function termToMc(card) {
 }
 
 export function renderCard(root, original, done) {
-  const card = original.type === 'term' ? termToMc(original) : original;
+  const card = original.type === 'term' ? termToMc(original)
+    : original.type?.startsWith('person-') ? personToMc(original) : original;
   const area = AREAS[card.area];
   const footer = el('<div class="action-bar hidden"><div class="inner"></div></div>');
   document.body.append(footer);

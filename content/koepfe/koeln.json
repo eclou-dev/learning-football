@@ -1,0 +1,300 @@
+{
+  "area": "koeln",
+  "stand": "2026-12-16",
+  "people": [
+    {
+      "id": "koeln-k-wagner",
+      "name": "René Wagner",
+      "group": "trainer",
+      "role": "Cheftrainer",
+      "since": "2026",
+      "nation": "Deutschland",
+      "key": true,
+      "fact": "Der Dresdner war lange Assistent von Steffen Baumgart, übernahm im März 2026 als Co-Trainer von Kwasniok, hielt die Klasse und hat Vertrag bis 2028 – ist aber nicht unumstritten.",
+      "sources": [
+        "https://fc.de/en/news/all-news/rene-wagner-remains-fc-head-coach",
+        "https://www.bundesliga.com/de/bundesliga/news/fc-koeln-rene-wagner-neuer-trainer-portrait-36610",
+        "https://www.zdfheute.de/sport/bundesliga-koeln-entlaesst-kwasniok-wagner-uebernimmt-100.html",
+        "https://www.volksstimme.de/panorama/koln-schlagt-leipzig-4-1-und-verschafft-wagner-luft-4373029"
+      ]
+    },
+    {
+      "id": "koeln-k-mckenna",
+      "name": "Kevin McKenna",
+      "group": "trainer",
+      "role": "Co-Trainer, früherer FC-Verteidiger",
+      "since": "2026",
+      "nation": "Kanada",
+      "fact": "Der Kanadier spielte 2007–2014 für den FC (63 Länderspiele für Kanada) und kehrte im Juni 2026 als Co-Trainer zurück – an die Seite von Wagner, mit dem er schon unter Baumgart arbeitete.",
+      "sources": [
+        "https://fc.de/en/news/all-news/kevin-mc-kenna-returns-as-assistant-coach",
+        "https://www.90min.de/trainer-transfer-alter-bekannter-kehrt-zum-1-fc-koln-zuruck"
+      ]
+    },
+    {
+      "id": "koeln-k-reutershahn",
+      "name": "Armin Reutershahn",
+      "group": "trainer",
+      "role": "Co-Trainer, erfahrener Routinier",
+      "since": "2026",
+      "nation": "Deutschland",
+      "fact": "Der 66-Jährige war Co-Trainer u. a. in Frankfurt, Dortmund, Hoffenheim und bei Hertha; im März 2026 holte der FC ihn als Routinier an Wagners Seite.",
+      "sources": [
+        "https://fc.de/en/news/all-news/armin-reuthershahn-joins-coaching-staff",
+        "https://fc.de/en/news/all-news/armin-reutershahn-remains-with-fc",
+        "https://www.90min.de/1-fc-koln-verkundet-verpflichtung-von-co-trainer-routinier"
+      ]
+    },
+    {
+      "id": "koeln-k-stobbe",
+      "name": "Jörn Stobbe",
+      "group": "fuehrung",
+      "role": "Präsident",
+      "since": "2025",
+      "key": true,
+      "fact": "Der Immobilienmanager wurde im September 2025 nach einer über achtstündigen Mitgliederversammlung mit rund 65 Prozent zum Präsidenten gewählt.",
+      "sources": [
+        "https://fc.de/en/news/all-news/new-fc-board-of-directors-elected",
+        "https://www.news.de/sport/858992065/nach-mammut-sitzung-stobbe-neuer-fc-praesident-1-fc-koeln-news-der-dpa-aktuell-zu-bundesliga/1/"
+      ]
+    },
+    {
+      "id": "koeln-k-kessler",
+      "name": "Thomas Kessler",
+      "group": "fuehrung",
+      "role": "Geschäftsführer Sport",
+      "since": "2026",
+      "nation": "Deutschland",
+      "key": true,
+      "fact": "Gebürtiger Kölner und früherer FC-Torwart aus der eigenen Jugend; erst Sportdirektor, seit Januar 2026 Sport-Geschäftsführer mit Vertrag bis 2028.",
+      "sources": [
+        "https://fc.de/en/news/all-news/1-fc-koeln-setup-managing-directors-for-the-future",
+        "https://sport.sky.de/fussball/artikel/thomas-kessler-beim-1-fc-koeln-vom-sportdirektor-zum-sport-geschaeftsfuehrer-befoerdert/13497531/34943",
+        "https://en.wikipedia.org/wiki/Thomas_Kessler_(footballer)"
+      ]
+    },
+    {
+      "id": "koeln-k-tueroff",
+      "name": "Philipp Türoff",
+      "group": "fuehrung",
+      "role": "Kaufmännischer Geschäftsführer",
+      "since": "2022",
+      "fact": "Der frühere Birkenstock-Manager kümmert sich seit 2022 um die Finanzen; unter ihm schrieb der hoch verschuldete Klub wieder Gewinne. Vertrag bis 2029.",
+      "sources": [
+        "https://fc.de/en/club/about-the-club/boards/philipp-tueroff",
+        "https://fc.de/en/news/all-news/1-fc-koeln-setup-managing-directors-for-the-future",
+        "https://www.90min.de/rekordzahlen-beim-fc-koln-schafft-spielraum-fur-transfers-und-zukunftsprojekt"
+      ]
+    },
+    {
+      "id": "koeln-k-steidten",
+      "name": "Tim Steidten",
+      "group": "fuehrung",
+      "role": "Direktor Kaderplanung und Recruiting",
+      "since": "2026",
+      "fact": "Der frühere Technische Direktor von West Ham kennt den englischen Markt – er gilt als Kopf hinter den England-Transfers wie Simpson-Pusey, Heskey und Moore.",
+      "sources": [
+        "https://www.thewesthamway.com/2026/03/16/former-west-ham-director-tim-steidten-takes-up-new-role/",
+        "https://www.90min.de/drei-england-transfercoups-darum-wollen-die-insel-talente-zum-effzeh",
+        "https://bulinews.com/koln-reach-full-agreement-for-second-signing-manchester-city"
+      ]
+    },
+    {
+      "id": "koeln-k-schwaebe",
+      "name": "Marvin Schwäbe",
+      "group": "tor",
+      "role": "Kapitän und Stammtorwart",
+      "number": 1,
+      "since": "2021",
+      "nation": "Deutschland",
+      "key": true,
+      "fact": "Ein Torwart als Kapitän ist selten. Seit einem Sturz gegen Bayern im November 2026 plagen ihn Rückenprobleme; eine Rückkehr wird erst im Januar erwartet.",
+      "sources": [
+        "https://www.90min.de/koln-kapitan-wagner-verkundet-entscheidung",
+        "https://ms-aktuell.de/welt/schwaebe-koeln-ruecken-03-12-2026/",
+        "https://bulinews.com/1-koln-confirm-schwabe-miss-saturday-trip-mainz",
+        "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/1-fc-koeln"
+      ]
+    },
+    {
+      "id": "koeln-k-zieler",
+      "name": "Ron-Robert Zieler",
+      "group": "tor",
+      "role": "Ersatztorwart, vertritt den verletzten Kapitän",
+      "number": 20,
+      "since": "2025",
+      "nation": "Deutschland",
+      "fact": "Weltmeister von 2014 und gebürtiger Kölner aus der FC-Jugend. Beim 4:1 gegen Leipzig hielt er stark – sein erstes Bundesligaspiel seit über sechs Jahren.",
+      "sources": [
+        "https://fc.de/en/news/all-news/ron-robert-zieler-returns-to-fc",
+        "https://www.kicker.de/koeln-gegen-leipzig-2026-bundesliga-5226923/spielbericht",
+        "https://www.bundesliga.com/en/bundesliga/news/mikey-moore-said-el-mala-partnership-flourishing-cologne-leipzig-zieler-40400"
+      ]
+    },
+    {
+      "id": "koeln-k-simpson-pusey",
+      "name": "Jahmai Simpson-Pusey",
+      "group": "abwehr",
+      "role": "Junger Innenverteidiger",
+      "number": 22,
+      "since": "2026",
+      "nation": "England",
+      "fact": "Kam im Januar 2026 als Leihe von Manchester City, überzeugte und wurde im Juni fest verpflichtet (Vertrag bis 2030). Begründung: Spielzeit, Fans, Verein.",
+      "sources": [
+        "https://fc.de/en/news/all-news/jahmai-simpson-pusey-joins-permanently",
+        "https://www.bundesliga.com/en/bundesliga/news/cologne-sign-jahmai-simpson-pusey-manchester-city-37795"
+      ]
+    },
+    {
+      "id": "koeln-k-lochoshvili",
+      "name": "Luka Lochoshvili",
+      "group": "abwehr",
+      "role": "Innenverteidiger, Neuzugang aus Nürnberg",
+      "number": 24,
+      "since": "2026",
+      "nation": "Georgien",
+      "fact": "Der Georgier bekam 2022 den FIFA-Fair-Play-Preis: Er rettete einem bewusstlosen Gegenspieler auf dem Platz das Leben.",
+      "sources": [
+        "https://fc.de/en/news/all-news/fc-sign-luka-lochoshvili",
+        "https://www.bundesliga.com/de/bundesliga/news/1-fc-koln-luka-lochoshvili-1-fc-nurnberg-transfer-wechsel-38071"
+      ]
+    },
+    {
+      "id": "koeln-k-mensah",
+      "name": "Gideon Mensah",
+      "group": "abwehr",
+      "role": "Linksverteidiger",
+      "number": 14,
+      "since": "2026",
+      "nation": "Ghana",
+      "fact": "Der Ghanaer (WM 2026) trägt die Nr. 14 von Klublegende Jonas Hector – erst nachdem Hector selbst sein Okay gegeben hatte.",
+      "sources": [
+        "https://www.bundesliga.com/en/bundesliga/news/cologne-gideon-mensah-jonas-hector-shirt-number-38410",
+        "https://fc.de/en/news/all-news/fc-sign-gideon-mensah",
+        "https://www.bundesliga.com/en/bundesliga/news/who-is-gideon-mensah-cologne-ghana-world-cup-38188"
+      ]
+    },
+    {
+      "id": "koeln-k-sebulonsen",
+      "name": "Sebastian Sebulonsen",
+      "group": "abwehr",
+      "role": "Rechtsverteidiger",
+      "number": 28,
+      "since": "2025",
+      "nation": "Norwegen",
+      "fact": "Der norwegische Nationalspieler kam 2025 von Brøndby Kopenhagen und ist nach einer Oberschenkelverletzung zum Saisonstart wieder Stammkraft rechts hinten.",
+      "sources": [
+        "https://fc.de/en/news/all-news/fc-sign-sebastian-sebulonsen",
+        "https://www.ligainsider.de/sebastian-sebulonsen_38632/sebulonsen-beim-fc-gefragt-mit-vollgas-in-die-startelf-418438/",
+        "https://www.kicker.de/koeln-gegen-leipzig-2026-bundesliga-5226923/spielbericht"
+      ]
+    },
+    {
+      "id": "koeln-k-krauss",
+      "name": "Tom Krauß",
+      "group": "mittelfeld",
+      "role": "Defensiver Mittelfeldspieler (Sechser)",
+      "number": 5,
+      "since": "2025",
+      "nation": "Deutschland",
+      "key": true,
+      "fact": "2025 von Mainz ausgeliehen; nach dem Klassenerhalt griff die Kaufpflicht (Vertrag bis 2029). Er soll die Lücke füllen, die Eric Martel hinterlassen hat.",
+      "sources": [
+        "https://fc.de/en/news/all-news/tom-krauss-signs-long-term-for-fc",
+        "https://www.90min.de/offiziell-1-fc-koln-verkundet-krauss-deal",
+        "https://www.bundesliga.com/en/bundesliga/news/cologne-2026-27-season-preview-said-el-mala-rene-wagner-relegation-battle-38830"
+      ]
+    },
+    {
+      "id": "koeln-k-johannesson",
+      "name": "Ísak Jóhannesson",
+      "group": "mittelfeld",
+      "role": "Zentraler Mittelfeldspieler",
+      "number": 8,
+      "since": "2025",
+      "nation": "Island",
+      "fact": "Der isländische Nationalspieler kam 2025 für rund 5,5 Mio. Euro aus Düsseldorf; zum Pflichtspielstart 2026/27 traf er gleich doppelt.",
+      "sources": [
+        "https://fc.de/en/news/all-news/fc-sign-isak-johannesson",
+        "https://www.ligainsider.de/isak-johannesson_35249/johannesson-ueberzeugt-mit-doppelpack-416808/",
+        "https://www.kicker.de/1-fc-koeln/kader"
+      ]
+    },
+    {
+      "id": "koeln-k-maina",
+      "name": "Linton Maina",
+      "group": "mittelfeld",
+      "role": "Flügelspieler, Tempodribbler",
+      "number": 37,
+      "since": "2022",
+      "nation": "Deutschland",
+      "fact": "Der schnelle Flügelspieler kam 2022 ablösefrei aus Hannover; im Sommer 2026 galt er als Wechselkandidat, überzeugte dann aber unter Wagner und blieb.",
+      "sources": [
+        "https://www.ligainsider.de/linton-maina_18217/maina-ueberzeugt-in-der-vorbereitung-und-will-bleiben-416040/",
+        "https://www.kicker.de/koeln-gegen-leipzig-2026-bundesliga-5226923/spielbericht"
+      ]
+    },
+    {
+      "id": "koeln-k-thielmann",
+      "name": "Jan Thielmann",
+      "group": "mittelfeld",
+      "role": "Eigengewächs, offensiver Allrounder",
+      "number": 29,
+      "since": "2019",
+      "nation": "Deutschland",
+      "fact": "Aus der eigenen Jugend, Profi seit 2019 und Vertrag bis 2028. Kann Zehner, zweite Spitze oder rechts spielen – ist aber unzufrieden mit seiner Spielzeit.",
+      "sources": [
+        "https://fc.de/en/news/all-news/fc-extend-with-jan-thielmann",
+        "https://www.ligainsider.de/jan-thielmann_21998/thielmann-hadert-mit-rolle-wagner-lobt-haltung-419516/"
+      ]
+    },
+    {
+      "id": "koeln-k-el-mala",
+      "name": "Said El Mala",
+      "group": "sturm",
+      "role": "Offensivstar, Linksaußen",
+      "number": 10,
+      "since": "2024",
+      "nation": "Deutschland",
+      "key": true,
+      "fact": "Der BVB wollte ihn 2026, doch er verlängerte bis 2031 und bekam Podolskis Nr. 10. Im Herbst 2026 debütierte er als erster FC-Spieler seit Hector im DFB-Team.",
+      "sources": [
+        "https://www.bundesliga.com/de/bundesliga/news/said-el-mala-bleibt-1-fc-koeln-botschaft-10-38717",
+        "https://www.bundesliga.com/de/bundesliga/news/1-fc-koln-said-el-mala-trikot-umtausch-ruckennummer-10-38724",
+        "https://ran.joyn.de/sports/fussball/bundesliga/said-el-mala-nicht-bvb-oder-rb-koelner-trifft-ueberraschende-zukunfts-entscheidung-173617",
+        "https://www.leinetal24.de/sport/fussball/fc-juwel-el-mala-feiert-emotionales-dfb-debuet-gegen-serbien-zr-94521883.html"
+      ]
+    },
+    {
+      "id": "koeln-k-ache",
+      "name": "Ragnar Ache",
+      "group": "sturm",
+      "role": "Mittelstürmer",
+      "number": 9,
+      "since": "2025",
+      "nation": "Deutschland",
+      "key": true,
+      "fact": "Kam 2025 per Ausstiegsklausel für rund 4–5 Mio. Euro aus Kaiserslautern, wo er zuvor 18 Saisontore erzielt hatte; beim 4:1 gegen Leipzig traf er als Joker.",
+      "sources": [
+        "https://fc.de/en/news/all-news/ragnar-ache-joins-1-fc-koeln",
+        "https://www.bundesliga.com/de/2bundesliga/news/1-fc-koln-ragnar-ache-1-fc-kaiserslautern-vertrag-2029-transfer-wechsel-32428",
+        "https://www.kicker.de/koeln-gegen-leipzig-2026-bundesliga-5226923/spielbericht"
+      ]
+    },
+    {
+      "id": "koeln-k-moore",
+      "name": "Mikey Moore",
+      "group": "sturm",
+      "role": "Offensivspieler, Leihgabe von Tottenham",
+      "since": "2026",
+      "nation": "England",
+      "key": true,
+      "fact": "Bis Saisonende von Tottenham ausgeliehen, ohne Kaufoption. Beim 4:1 gegen Leipzig im Dezember 2026 schoss er seinen ersten Bundesliga-Doppelpack.",
+      "sources": [
+        "https://www.tottenhamhotspur.com/news/1087833/mikey-joins-koln-on-loan",
+        "https://fc.de/en/news/all-news/moore-at-the-double-in-leipzig-win",
+        "https://www.kicker.de/koeln-gegen-leipzig-2026-bundesliga-5226923/spielbericht"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "area": "allgemein",
+  "stand": "2026-12-16",
+  "people": [
+    {
+      "id": "allgemein-k-klopp",
+      "name": "Jürgen Klopp",
+      "group": "verband",
+      "role": "Bundestrainer",
+      "club": "Nationalmannschaft",
+      "since": "2026",
+      "nation": "Deutschland",
+      "key": true,
+      "fact": "Folgte nach dem WM-Aus 2026 auf Julian Nagelsmann, Vertrag bis 2030. Im November gab es ein 5:0 gegen die Niederlande und den Einzug ins Nations-League-Viertelfinale.",
+      "sources": [
+        "https://www.dfb.de/news/juergen-klopp-als-bundestrainer-vorgestellt",
+        "https://www.sportschau.de/fussball/fifa-wm-2026/juergen-klopp-ist-neuer-bundestrainer,wm-juergen-klopp-wird-bundestrainer-100.html",
+        "https://www.gulftoday.ae/sport/2026/11/18/wirtz-feels-the-fun-as-germany-run-riot-over-netherlands-in-nations-league"
+      ]
+    },
+    {
+      "id": "allgemein-k-kimmich",
+      "name": "Joshua Kimmich",
+      "group": "verband",
+      "role": "Kapitän",
+      "club": "Nationalmannschaft",
+      "since": "2024",
+      "nation": "Deutschland",
+      "key": true,
+      "fact": "Seit Herbst 2024 Kapitän, Klopp hat ihn im Amt bestätigt. Mit über 115 Länderspielen der erfahrenste Spieler im Kader; im Verein spielt er beim FC Bayern.",
+      "sources": [
+        "https://www.sport1.de/news/fussball/dfb-team/2026/09/kimmich-bleibt-unter-klopp-kapitaen",
+        "https://ran.joyn.de/sports/fussball/dfb-team-joshua-kimmich-bleibt-unter-juergen-klopp-kapitaen-161581",
+        "https://www.volksstimme.de/sport/fussball/50-duell-mit-erzrivale-holland-wirtz-vor-50-dfb-einsatz-4356654"
+      ]
+    },
+    {
+      "id": "allgemein-k-wirtz",
+      "name": "Florian Wirtz",
+      "group": "verband",
+      "role": "Spielmacher",
+      "club": "Nationalmannschaft",
+      "since": "2021",
+      "nation": "Deutschland",
+      "key": true,
+      "fact": "Ex-Leverkusener, spielt heute beim FC Liverpool. Feierte im November 2026 sein 50. Länderspiel mit zwei Toren beim 5:0 gegen die Niederlande.",
+      "sources": [
+        "https://www.liverpoolfc.com/news/internationals-florian-wirtz-scores-twice-germany-beat-netherlands",
+        "https://www.volksstimme.de/sport/fussball/50-duell-mit-erzrivale-holland-wirtz-vor-50-dfb-einsatz-4356654",
+        "https://theanalyst.com/players/135/florian-wirtz/national"
+      ]
+    },
+    {
+      "id": "allgemein-k-neuendorf",
+      "name": "Bernd Neuendorf",
+      "group": "verband",
+      "role": "Präsident",
+      "club": "DFB",
+      "since": "2022",
+      "nation": "Deutschland",
+      "fact": "Chef des größten Sportfachverbands der Welt seit 2022. Im November 2025 einstimmig für eine zweite Amtszeit bis 2029 wiedergewählt.",
+      "sources": [
+        "https://www.dfb.de/news/bernd-neuendorf-als-dfb-praesident-wiedergewaehlt",
+        "https://www.zdfheute.de/sport/fussball-dfb-bundestag-praesident-neuendorf-wiederwahl-100.html"
+      ]
+    },
+    {
+      "id": "allgemein-k-voeller",
+      "name": "Rudi Völler",
+      "group": "verband",
+      "role": "Sportdirektor Nationalmannschaft",
+      "club": "DFB",
+      "since": "2023",
+      "nation": "Deutschland",
+      "fact": "Weltmeister von 1990 und Ex-Teamchef. Dachte nach der WM 2026 an Rücktritt, macht aber auch neben Klopp weiter – Vertrag bis zur EM 2028.",
+      "sources": [
+        "https://www.zdfheute.de/sport/fussball-wm/wm-dfb-rudi-voeller-sportdirektor-100.html",
+        "https://www.sport1.de/news/fussball/wm/2026/07/auch-neben-klopp-voeller-macht-weiter",
+        "https://www.dfb.de/news/rudi-voeller-verlaengert-beim-dfb-bis-2028"
+      ]
+    },
+    {
+      "id": "allgemein-k-mertesacker",
+      "name": "Per Mertesacker",
+      "group": "verband",
+      "role": "Geschäftsführer Sport (ab 1. Januar 2027)",
+      "club": "DFB",
+      "since": "2027",
+      "nation": "Deutschland",
+      "fact": "Weltmeister von 2014 und lange Chef der Arsenal-Akademie. Löst zum Jahreswechsel Andreas Rettig ab und ist dann für Nationalteams und Nachwuchs zuständig.",
+      "sources": [
+        "https://www.dfb.de/news/per-mertesacker-wird-dfb-geschaeftsfuehrer-sport",
+        "https://www.sportschau.de/fussball/nationalmannschaft/dfb-macht-mertesacker-zum-geschaeftsfuehrer,bericht-dfb-mertesacker-geschaeftsfuehrer-100.html"
+      ]
+    },
+    {
+      "id": "allgemein-k-kompany",
+      "name": "Vincent Kompany",
+      "group": "klub",
+      "role": "Cheftrainer",
+      "club": "FC Bayern München",
+      "since": "2024",
+      "nation": "Belgien",
+      "key": true,
+      "fact": "Ex-Abwehrchef von Manchester City, holte 2025/26 das Double mit Bayern. Vertrag bis 2029, erlebt im Dezember 2026 aber seine schwächste Phase in München.",
+      "sources": [
+        "https://fcbayern.com/de/news/2025/10/fc-bayern-verlaengert-vertrag-mit-trainer-vincent-kompany",
+        "https://www.bavarianfootballworks.com/bayern-munich-bundesliga/293959/bayern-munich-hit-worst-run-under-vincent-kompany"
+      ]
+    },
+    {
+      "id": "allgemein-k-kane",
+      "name": "Harry Kane",
+      "group": "klub",
+      "role": "Torjäger, Mittelstürmer",
+      "club": "FC Bayern München",
+      "since": "2023",
+      "nation": "England",
+      "number": 9,
+      "key": true,
+      "fact": "Englischer Rekordtorschütze, dreimal in Folge Bundesliga-Torschützenkönig. Fällt nach einem Syndesmoseriss aus dem Spiel gegen Köln (20.11.2026) mehrere Monate aus.",
+      "sources": [
+        "https://fcbayern.com/de/news/2026/05/harry-kane-fuer-die-meisten-tore-geehrt",
+        "https://www.90min.de/wird-der-fc-bayern-kaputtgetreten-so-verletzten-sich-kane-olise",
+        "https://schwaebische.de/regional/bayern/klare-comeback-plaene-von-kane-level-wieder-erreichen-5082580"
+      ]
+    },
+    {
+      "id": "allgemein-k-neuer",
+      "name": "Manuel Neuer",
+      "group": "klub",
+      "role": "Torwart und Kapitän",
+      "club": "FC Bayern München",
+      "since": "2011",
+      "nation": "Deutschland",
+      "number": 1,
+      "key": true,
+      "fact": "Weltmeister 2014 und mit 40 noch die Nummer eins. Sein Vertrag läuft bis 2027 – er hat angedeutet, dass dies seine letzte Saison wird.",
+      "sources": [
+        "https://fcbayern.com/de/news/2026/05/manuel-neuer-und-sven-ulreich-verlaengern-bis-2027",
+        "https://www.sport1.de/news/fussball/bundesliga/2026/07/fc-bayern-sieht-stark-danach-aus-neuer-deutet-karriereende-an"
+      ]
+    },
+    {
+      "id": "allgemein-k-olise",
+      "name": "Michael Olise",
+      "group": "klub",
+      "role": "Flügelspieler",
+      "club": "FC Bayern München",
+      "since": "2024",
+      "nation": "Frankreich",
+      "number": 17,
+      "fact": "Französischer Nationalspieler, stellte bei der WM 2026 den Turnierrekord für Torvorlagen ein. Real Madrid und Paris sollen an ihm interessiert sein.",
+      "sources": [
+        "https://fcbayern.com/en/teams/professionals/michael-olise",
+        "https://fcbayern.com/de/news/2026/12/michael-olise-einer-wie-keiner"
+      ]
+    },
+    {
+      "id": "allgemein-k-musiala",
+      "name": "Jamal Musiala",
+      "group": "klub",
+      "role": "Offensiver Mittelfeldspieler",
+      "club": "FC Bayern München",
+      "nation": "Deutschland",
+      "fact": "Bayerns Eigengewächs und Nationalspieler. Im Herbst 2026 sorgte ein öffentlicher Streit zwischen Klubbossen und seinem Umfeld um Vertrag und Gesundheit für Schlagzeilen.",
+      "sources": [
+        "https://www.zdfheute.de/sport/fussball-fc-bayern-muenchen-musiala-verletzung-dilemma-eberl-100.html",
+        "https://www.footballtransfers.com/en/transfer-news/de-bundesliga/2026/11/bayern-munich-official-statement-jamal-musiala-condition",
+        "https://www.volksstimme.de/panorama/die-bayern-und-die-akte-musiala-wie-es-zur-eskalation-kam-4364272"
+      ]
+    },
+    {
+      "id": "allgemein-k-eberl",
+      "name": "Max Eberl",
+      "group": "klub",
+      "role": "Sportvorstand",
+      "club": "FC Bayern München",
+      "since": "2024",
+      "nation": "Deutschland",
+      "fact": "Früher lange Manager in Gladbach, verantwortet bei Bayern Kader und Transfers. Nach anfänglicher Kritik von Uli Hoeneß wurde sein Vertrag bis 2029 verlängert.",
+      "sources": [
+        "https://fcbayern.com/de/news/2026/08/jan-christian-dreesen-und-max-eberl-vertragsverlaengerungen-bis-2029",
+        "https://fcbayern.com/de/club/fcb-ag/max-eberl"
+      ]
+    },
+    {
+      "id": "allgemein-k-hoeness",
+      "name": "Uli Hoeneß",
+      "group": "klub",
+      "role": "Ehrenpräsident",
+      "club": "FC Bayern München",
+      "since": "2019",
+      "nation": "Deutschland",
+      "key": true,
+      "fact": "Ex-Spieler, Manager und Präsident – prägt den Klub seit über 50 Jahren. Seine Meinung zu Spielern und Verträgen sorgt bis heute regelmäßig für Schlagzeilen.",
+      "sources": [
+        "https://fcbayern.com/de/news/2019/11/uli-hoeness-zum-sechsten-ehrenpraesidenten-des-fc-bayern-ernannt",
+        "https://www.volksstimme.de/panorama/bayern-jahreshauptversammlung-ohne-hoeness-und-rummenigge-4360295"
+      ]
+    },
+    {
+      "id": "allgemein-k-martinez-novell",
+      "name": "Carles Martínez Novell",
+      "group": "klub",
+      "role": "Cheftrainer",
+      "club": "Bayer 04 Leverkusen",
+      "since": "2026",
+      "nation": "Spanien",
+      "fact": "Kam im Sommer 2026 vom FC Toulouse als Nachfolger von Kasper Hjulmand. Nach Xabi Alonso wieder ein Spanier auf Leverkusens Bank – Leverkusen spielt oben mit.",
+      "sources": [
+        "https://www.bayer04.de/en-us/news/bayer04/carles-martinez-novell-is-new-bayer-04-head-coach",
+        "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-carles-martinez-novell-bayer-leverkusen-trainer-100.html"
+      ]
+    },
+    {
+      "id": "allgemein-k-schick",
+      "name": "Patrik Schick",
+      "group": "klub",
+      "role": "Torjäger, Mittelstürmer",
+      "club": "Bayer 04 Leverkusen",
+      "since": "2020",
+      "nation": "Tschechien",
+      "number": 14,
+      "fact": "Traf ausgerechnet beim 2:1 in Dortmund Ende November zu seinem 100. Bundesligator – als erster Tscheche überhaupt.",
+      "sources": [
+        "https://www.bundesliga.com/en/bundesliga/news/patrik-schick-100th-goal-bayer-leverkusen-record-dortmund-40172",
+        "https://www.bundesliga.com/de/bundesliga/news/patrik-schick-bayer-04-leverkusen-hattrick-40298"
+      ]
+    },
+    {
+      "id": "allgemein-k-schuster",
+      "name": "Julian Schuster",
+      "group": "klub",
+      "role": "Cheftrainer",
+      "club": "SC Freiburg",
+      "since": "2024",
+      "nation": "Deutschland",
+      "fact": "Ex-Kapitän des SC und Nachfolger von Christian Streich. Freiburg überwintert nach dem 4:1 in Mainz sicher auf einem Champions-League-Platz.",
+      "sources": [
+        "https://www.schwarzwaelder-bote.de/sport/sc-freiburg/auf-champions-league-kurs-der-sc-freiburg-ueberwintert-sicher-in-den-top-vier-verdientermassen-79854617.html",
+        "https://www.bundesliga.com/en/bundesliga/news/how-come-freiburg-are-so-good-this-season-schuster-matanovic-scherhant-40412",
+        "https://www.zdfheute.de/sport/fussball-sc-freiburg-julian-schuster-erfolg-bolzplatz-100.html"
+      ]
+    }
+  ]
+}

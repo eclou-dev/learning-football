@@ -1,0 +1,291 @@
+{
+  "area": "bvb",
+  "stand": "2026-12-16",
+  "people": [
+    {
+      "id": "bvb-k-niko-kovac",
+      "name": "Niko Kovač",
+      "group": "trainer",
+      "role": "Cheftrainer",
+      "since": "2025",
+      "nation": "Kroatien",
+      "key": true,
+      "fact": "Der gebürtige Berliner und Ex-Bayern-Trainer kam im Februar 2025; im Oktober 2026 verlängerte der BVB seinen Vertrag bis 2029.",
+      "sources": [
+        "https://www.bvb.de/de/en/news/news-overview/news.html/2026/10/13/BVB-Extends-Contract-with-Kovac-Through-2029.html",
+        "https://www.bundesliga.com/de/bundesliga/news/bvb-borussia-dortmund-vertragsverlangerung-niko-kovac-lars-ricken-39527"
+      ]
+    },
+    {
+      "id": "bvb-k-robert-kovac",
+      "name": "Robert Kovač",
+      "group": "trainer",
+      "role": "Co-Trainer, Bruder des Cheftrainers",
+      "since": "2025",
+      "nation": "Kroatien",
+      "fact": "Der jüngere Bruder von Niko spielte selbst 2007 bis 2009 als Verteidiger für den BVB und erlebte dort noch das erste Jahr unter Jürgen Klopp.",
+      "sources": [
+        "https://www.bvb.de/de/de/mannschaften/fussball/trainer/robert-kovac.html",
+        "https://www.bvb.de/de/en/news/news-overview/news.html/2026/10/13/BVB-Extends-Contract-with-Kovac-Through-2029.html"
+      ]
+    },
+    {
+      "id": "bvb-k-watzke",
+      "name": "Hans-Joachim Watzke",
+      "group": "fuehrung",
+      "role": "Präsident des Vereins",
+      "since": "2025",
+      "nation": "Deutschland",
+      "key": true,
+      "fact": "Führte den BVB ab 2005 als Geschäftsführer aus der Beinahe-Pleite; im November 2025 wechselte er an die Spitze des Vereins als Präsident.",
+      "sources": [
+        "https://www.bvb.de/de/en/news/news-overview/news.html/2025/11/26/Presidential-committee-appoints-Cramer-as-new-CEO-and-Schlenker-to-management-team.html",
+        "https://app.boersengefluester.de/en/newswire/DE0005493092/borussia-dortmund-gmbh-co-kgaa/hans-joachim-watzke-legt-sein-amt-als-geschaftsfuhrer-der-borussia-dortmund-geschaftsfuhrungs-gmbh-nieder-und-wird-zum-prasidenten-des-ballspielverein-borussia-09-ev-dortmund-gewahlt-2234596"
+      ]
+    },
+    {
+      "id": "bvb-k-cramer",
+      "name": "Carsten Cramer",
+      "group": "fuehrung",
+      "role": "Vorsitzender der Geschäftsführung",
+      "since": "2025",
+      "nation": "Deutschland",
+      "fact": "Wurde im November 2025 Sprecher der Geschäftsführung und ist seit September 2026 deren Vorsitzender – Vertrag bis 2031.",
+      "sources": [
+        "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/9/28/BVB-setzt-auf-Kontinuitaet-Cramer-Ricken-und-Tress-verlaengern-vorzeitig.html",
+        "https://www.bundesliga.com/de/bundesliga/news/dreifache-bvb-verlangerung-39376"
+      ]
+    },
+    {
+      "id": "bvb-k-ricken",
+      "name": "Lars Ricken",
+      "group": "fuehrung",
+      "role": "Geschäftsführer Sport",
+      "since": "2024",
+      "nation": "Deutschland",
+      "fact": "Vereinslegende: Erzielte 1997 im Champions-League-Finale gegen Juventus das berühmte Heber-Tor; heute verantwortet er den Sport.",
+      "sources": [
+        "https://www.bvb.de/News/Uebersicht/Lars-Ricken-wird-Geschaeftsfuehrer-Sport",
+        "https://www.blick.ch/sport/fussball/international/bundesliga/hitzfelds-champions-league-held-von-1997-lars-ricken-wird-beim-bvb-geschaeftsfuehrer-sport-id19664012.html",
+        "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/9/28/BVB-setzt-auf-Kontinuitaet-Cramer-Ricken-und-Tress-verlaengern-vorzeitig.html"
+      ]
+    },
+    {
+      "id": "bvb-k-book",
+      "name": "Ole Book",
+      "group": "fuehrung",
+      "role": "Sportdirektor",
+      "since": "2026",
+      "nation": "Deutschland",
+      "fact": "Kam im März 2026 als Nachfolger von Sebastian Kehl von der SV Elversberg, die er aus der Regionalliga bis in die 2. Liga geführt hatte.",
+      "sources": [
+        "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/3/23/Borussia-Dortmund-verpflichtet-Ole-Book.html",
+        "https://www.bundesliga.com/de/bundesliga/news/borussia-dortmund-ole-book-sportdirektor-perlentaucher-sv-elversberg-36619"
+      ]
+    },
+    {
+      "id": "bvb-k-kobel",
+      "name": "Gregor Kobel",
+      "group": "tor",
+      "role": "Stammtorwart",
+      "since": "2021",
+      "nation": "Schweiz",
+      "number": 1,
+      "key": true,
+      "fact": "Schweizer Nationaltorwart; wurde im Dezember 2026 am Knie operiert und soll Anfang Januar 2027 wieder im Tor stehen.",
+      "sources": [
+        "https://www.bundesliga.com/en/bundesliga/news/gregor-kobel-borussia-dortmund-goalkeeper-out-for-rest-of-the-year-40362",
+        "https://bvbwld.de/2026/08/20/von-kobel-bis-reggiani-das-sind-die-rueckennummern-des-bvb-fuer-die-saison-2026-27/"
+      ]
+    },
+    {
+      "id": "bvb-k-schlotterbeck",
+      "name": "Nico Schlotterbeck",
+      "group": "abwehr",
+      "role": "Abwehrchef, Vize-Kapitän",
+      "since": "2022",
+      "nation": "Deutschland",
+      "number": 4,
+      "key": true,
+      "fact": "Nationalspieler, der im April 2026 trotz Interesse großer Klubs bis 2031 verlängerte – mit Ausstiegsklausel; traf bei der WM 2026 beim 7:1 gegen Curaçao.",
+      "sources": [
+        "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/4/10/BVB-verlaengert-mit-Nico-Schlotterbeck.html",
+        "https://www.sportschau.de/regional/wdr/wdr-nationalspieler-schlotterbeck-verlaengert-beim-bvb-bis-2031-100.html",
+        "https://dfb.de/news/71-gegen-curacao-kantersieg-zum-auftakt"
+      ]
+    },
+    {
+      "id": "bvb-k-anton",
+      "name": "Waldemar Anton",
+      "group": "abwehr",
+      "role": "Innenverteidiger in der Dreierkette",
+      "since": "2024",
+      "nation": "Deutschland",
+      "number": 3,
+      "fact": "Kam 2024 vom VfB Stuttgart, wo er Kapitän war; zuletzt durch Verletzungen gebremst, Medien berichten über eine baldige Vertragsverlängerung.",
+      "sources": [
+        "https://www.ligainsider.de/waldemar-anton_5837/kova-hofft-auf-kurzfristige-anton-rueckkehr-421833/",
+        "https://bvbwld.de/2026/12/12/abc-so-startet-der-bvb-gegen-augsburg/"
+      ]
+    },
+    {
+      "id": "bvb-k-ryerson",
+      "name": "Julian Ryerson",
+      "group": "abwehr",
+      "role": "Rechter Außenbahnspieler, Vorlagengeber",
+      "since": "2023",
+      "nation": "Norwegen",
+      "number": 26,
+      "fact": "Der Norweger war 2025/26 mit 15 Vorlagen Zweiter der Bundesliga-Assistwertung – ein Dauerläufer auf der rechten Seite.",
+      "sources": [
+        "https://www.bvb.de/de/en/teams/football/player/julian-ryerson.html",
+        "https://www.leinetal24.de/sport/fussball/bvb-offiziell-neuer-vertrag-julian-ryerson-verlaengerung-bis-2028-zr-93335993.html"
+      ]
+    },
+    {
+      "id": "bvb-k-riedl",
+      "name": "Jan-Luca Riedl",
+      "group": "abwehr",
+      "role": "Abwehrtalent aus der eigenen Jugend",
+      "since": "2023",
+      "nation": "Deutschland",
+      "fact": "Debütierte mit 17 im Revierderby auf Schalke und vier Tage später in der Champions League – gegen Inter leitete er Beiers Siegtor ein.",
+      "sources": [
+        "https://www.bvb.de/de/en/news/news-overview/news.html/2026/12/9/Guirassy-Chasing-History-and-Riedls-Four-Days-for-the-Ages.html",
+        "https://www.bundesliga.com/en/bundesliga/news/who-is-jan-luca-riedl-borussia-dortmund-breakthrough-defender-schlotterbeck-40367"
+      ]
+    },
+    {
+      "id": "bvb-k-can",
+      "name": "Emre Can",
+      "group": "mittelfeld",
+      "role": "Kapitän, defensiver Mittelfeldspieler",
+      "since": "2020",
+      "nation": "Deutschland",
+      "number": 23,
+      "key": true,
+      "fact": "Fehlt seit einem Kreuzbandriss im Februar 2026 (in der Reha zusätzlich an den Adduktoren operiert); sein Comeback-Ziel ist Januar 2027.",
+      "sources": [
+        "https://ms-aktuell.de/welt/emre-can-bvb-28-11-2026/",
+        "https://www.soester-anzeiger.de/sport/fussball/weiterer-eingriff-comeback-von-bvb-kapitaen-can-weiter-offen-zr-94528342.html",
+        "https://bvbwld.de/2026/08/20/von-kobel-bis-reggiani-das-sind-die-rueckennummern-des-bvb-fuer-die-saison-2026-27/"
+      ]
+    },
+    {
+      "id": "bvb-k-nmecha",
+      "name": "Felix Nmecha",
+      "group": "mittelfeld",
+      "role": "Antreiber im zentralen Mittelfeld",
+      "since": "2023",
+      "nation": "Deutschland",
+      "number": 8,
+      "key": true,
+      "fact": "Schoss im WM-Auftaktspiel 2026 gegen Curaçao (7:1) das erste deutsche Turniertor; gilt unter Kovač als Schlüsselspieler, Vertrag bis 2030.",
+      "sources": [
+        "https://dfb.de/news/71-gegen-curacao-kantersieg-zum-auftakt",
+        "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/10/11/Talent-Tiefe-Teamgeist-Felix-Nmecha-im-Interview.html"
+      ]
+    },
+    {
+      "id": "bvb-k-bellingham",
+      "name": "Jobe Bellingham",
+      "group": "mittelfeld",
+      "role": "Box-to-Box-Mittelfeldspieler",
+      "since": "2025",
+      "nation": "England",
+      "number": 7,
+      "fact": "Der jüngere Bruder von Real-Star und Ex-BVB-Profi Jude Bellingham kam 2025 aus England vom AFC Sunderland nach Dortmund.",
+      "sources": [
+        "https://www.bvb.de/de/en/teams/football/player/jobe-bellingham.html",
+        "https://bvbwld.de/2026/08/20/von-kobel-bis-reggiani-das-sind-die-rueckennummern-des-bvb-fuer-die-saison-2026-27/"
+      ]
+    },
+    {
+      "id": "bvb-k-veerman",
+      "name": "Joey Veerman",
+      "group": "mittelfeld",
+      "role": "Spielmacher und Standardschütze",
+      "since": "2026",
+      "nation": "Niederlande",
+      "number": 25,
+      "fact": "Kam im August 2026 für rund 22 Mio. Euro von PSV Eindhoven, wo er dreimal Meister und Vorlagenkönig der Eredivisie wurde – Kovačs Wunschspieler.",
+      "sources": [
+        "https://www.bvb.de/de/en/news/news-overview/news.html/2026/8/18/Joey-Veerman-Joins-BVB.html",
+        "https://nltimes.nl/2026/08/18/joey-veerman-joins-borussia-dortmund-psv-eu22m-deal",
+        "https://eredivisie.nl/nieuws/assistkoning-veerman-verlaat-psv-voor-borussia-dortmund/"
+      ]
+    },
+    {
+      "id": "bvb-k-karetsas",
+      "name": "Konstantinos Karetsas",
+      "group": "mittelfeld",
+      "role": "Offensivtalent, Brandt-Nachfolger",
+      "since": "2026",
+      "nation": "Griechenland",
+      "number": 19,
+      "fact": "Der griechische Nationalspieler (Jahrgang 2007) kam im Sommer 2026 für rund 30 Mio. Euro aus Genk – der größte Verkauf in Genks Geschichte.",
+      "sources": [
+        "https://www.bvb.de/de/en/news/news-overview/news.html/2026/8/3/BVB-Signs-Konstantinos-Karetsas.html",
+        "https://www.dhnet.be/sports/football/mercato/2026/08/03/officiel-plus-gros-transfert-de-lhistoire-de-genk-konstantinos-karetsas-rejoint-dortmund-GOODFQ2AOBD3FKSHTAEERXKJNM/"
+      ]
+    },
+    {
+      "id": "bvb-k-nwaneri",
+      "name": "Ethan Nwaneri",
+      "group": "mittelfeld",
+      "role": "Leihspieler vom FC Arsenal",
+      "since": "2026",
+      "nation": "England",
+      "fact": "Das Arsenal-Eigengewächs kam am letzten Transfertag 2026 für eine Saison per Leihe ohne Kaufoption – wie einst Sancho und Bellingham ein Engländer beim BVB.",
+      "sources": [
+        "https://www.bvb.de/de/en/news/news-overview/news.html/2026/9/1/BVB-signs-Ethan-Nwaneri-on-loan.html",
+        "https://bundesliga.com/en/bundesliga/news/ethan-nwaneri-on-dortmund-loan-move-arsenal-bellingham-38994"
+      ]
+    },
+    {
+      "id": "bvb-k-guirassy",
+      "name": "Serhou Guirassy",
+      "group": "sturm",
+      "role": "Torjäger, Mittelstürmer",
+      "since": "2024",
+      "nation": "Guinea",
+      "number": 9,
+      "key": true,
+      "fact": "Der Nationalspieler Guineas schoss das 1:0-Siegtor im Derby auf Schalke (Dez. 2026); seit 2024 trafen in der Champions League nur Kane und Mbappé öfter.",
+      "sources": [
+        "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/6/Derbysieger-Der-BVB-triumphiert-auf-Schalke.html",
+        "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/10/20/Phaenomen-Guirassy-Nur-Kane-und-Mbappe-vor-dem-BVB-Stuermer.html"
+      ]
+    },
+    {
+      "id": "bvb-k-beier",
+      "name": "Maximilian Beier",
+      "group": "sturm",
+      "role": "Flinker Angreifer, Joker",
+      "since": "2024",
+      "nation": "Deutschland",
+      "number": 14,
+      "key": true,
+      "fact": "Schoss im Dezember 2026 in der Nachspielzeit das 2:1-Siegtor gegen Inter Mailand – und jubelte, wie so oft, mit einer Dartwurf-Geste.",
+      "sources": [
+        "https://www.bvb.de/de/en/news/news-overview/news.html/2026/12/9/Borussia-Bags-Dramatic-Late-Win-Over-Inter.html",
+        "https://www.volksstimme.de/panorama/nach-magischer-nacht-beier-freut-sich-auf-darts-wm-4371426"
+      ]
+    },
+    {
+      "id": "bvb-k-fabio-silva",
+      "name": "Fábio Silva",
+      "group": "sturm",
+      "role": "Zweiter Stürmer neben Guirassy",
+      "since": "2025",
+      "nation": "Portugal",
+      "number": 21,
+      "fact": "Der Portugiese kam 2025 von den Wolverhampton Wanderers; mit Guirassy bildet er ein Sturmduo, das Fans und Medien „Silvassy“ nennen.",
+      "sources": [
+        "https://www.bvb.de/de/en/news/news-overview/news.html/2025/8/30/Fabio-Silva-joins-BVB.html",
+        "https://www.90min.de/offensiv-flaute-beim-bvb-es-braucht-mehr-silvassy",
+        "https://www.bundesliga.com/de/bundesliga/news/bvb-borussia-dortmund-neues-traumduo-silva-guirassy-bromance-39097"
+      ]
+    }
+  ]
+}
