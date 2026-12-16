@@ -9,7 +9,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const AREAS = ['allgemein', 'koeln', 'bvb'];
 const TIERS = ['muss', 'sollte', 'kann'];
 const files = process.argv.slice(2).length
-  ? process.argv.slice(2)
+  ? process.argv.slice(2).filter(f => !f.includes('koepfe'))
   : AREAS.map(a => join(root, 'content', `${a}.json`)).filter(existsSync);
 
 const errors = [];
@@ -105,6 +105,40 @@ for (const file of files) {
   summary.push(`${data.area}: ${data.lessons.length} Lektionen, ${cards} Karten ` +
     `(muss ${tierCards.muss} / sollte ${tierCards.sollte} / kann ${tierCards.kann}), ` +
     `${(st.terms || []).length} Begriffe, ${(st.phrases || []).length} Sätze, ${(st.donts || []).length} No-Gos`);
+}
+
+// ---------- Köpfe ----------
+const GROUPS = ['trainer', 'fuehrung', 'tor', 'abwehr', 'mittelfeld', 'sturm', 'verband', 'klub'];
+const peopleFiles = process.argv.slice(2).length
+  ? process.argv.slice(2).filter(f => f.includes('koepfe'))
+  : AREAS.map(a => join(root, 'content', 'koepfe', `${a}.json`)).filter(existsSync);
+for (const file of peopleFiles) {
+  let data;
+  try { data = JSON.parse(readFileSync(file, 'utf8')); }
+  catch (e) { err(file, `kein gültiges JSON: ${e.message}`); continue; }
+  const f = `koepfe/${data.area || file}`;
+  if (!AREAS.includes(data.area)) err(f, 'area ungültig');
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(data.stand || '')) err(f, 'stand muss YYYY-MM-DD sein');
+  if (!Array.isArray(data.people) || data.people.length < 6) { err(f, 'people braucht mindestens 6 Einträge'); continue; }
+  const names = new Set();
+  data.people.forEach((p, i) => {
+    const w = `${f}/people[${i}]${p.name ? ' ' + p.name : ''}`;
+    uniqueId(w, p.id);
+    if (isStr(p.id) && !p.id.startsWith(`${data.area}-k-`)) err(w, `id muss mit "${data.area}-k-" beginnen`);
+    if (!isStr(p.name)) err(w, 'name fehlt');
+    else { if (names.has(p.name)) err(w, 'Name doppelt'); names.add(p.name); }
+    if (!GROUPS.includes(p.group)) err(w, `group ungültig (${GROUPS.join(', ')})`);
+    if (!isStr(p.role)) err(w, 'role fehlt'); else if (p.role.length > 60) err(w, `role zu lang (${p.role.length} > 60)`);
+    if (!isStr(p.fact)) err(w, 'fact fehlt'); else if (p.fact.length > 200) err(w, `fact zu lang (${p.fact.length} > 200)`);
+    if (data.area === 'allgemein' && !isStr(p.club)) err(w, 'club fehlt (bei allgemein Pflicht)');
+    if (p.number !== undefined && !(Number.isInteger(p.number) && p.number > 0 && p.number < 100)) err(w, 'number ungültig');
+    if (p.key !== undefined && typeof p.key !== 'boolean') err(w, 'key muss true/false sein');
+    if (!Array.isArray(p.sources) || !p.sources.length) warn(w, 'sources fehlt');
+  });
+  const roles = new Set(data.people.map(p => p.role));
+  if (roles.size < 4) err(f, 'mindestens 4 verschiedene Rollen nötig (Ablenker)');
+  summary.push(`koepfe/${data.area}: ${data.people.length} Personen (${data.people.filter(p => p.key).length} key), ` +
+    GROUPS.map(g => [g, data.people.filter(p => p.group === g).length]).filter(x => x[1]).map(x => x.join(' ')).join(', '));
 }
 
 summary.forEach(s => console.log('✓', s));

@@ -16,7 +16,18 @@ export const C = {
   lessonById: {},
   cardById: {},     // kartenId -> { ...karte, area, lessonId }
   termCards: [],    // aus Smalltalk-Begriffen erzeugte Karten
+  people: [],       // „Köpfe“: Trainer, Führung, Spieler
+  peopleStand: {},  // area -> Stand der Köpfe-Liste
+  personCards: [],  // aus den Köpfen erzeugte Karten
 };
+
+export const GROUPS = {
+  trainer: 'Trainerteam', fuehrung: 'Führung', tor: 'Tor', abwehr: 'Abwehr',
+  mittelfeld: 'Mittelfeld', sturm: 'Sturm', verband: 'Verband & Nationalteam', klub: 'Andere Klubs',
+};
+
+/** Rolle inkl. Verein (bei „Allgemein“ steht der Verein separat in club) */
+export const roleLabel = p => (p.club ? `${p.role} · ${p.club}` : p.role);
 
 export async function loadContent() {
   const keys = Object.keys(AREAS);
@@ -27,6 +38,19 @@ export async function loadContent() {
     } catch { return null; }
   }));
   keys.forEach((k, i) => { if (results[i]) C.areas[k] = results[i]; });
+
+  const people = await Promise.all(keys.map(async k => {
+    try {
+      const r = await fetch(`content/koepfe/${k}.json`, { cache: 'no-cache' });
+      return r.ok ? await r.json() : null;
+    } catch { return null; }
+  }));
+  keys.forEach((k, i) => {
+    if (!people[i]) return;
+    C.peopleStand[k] = people[i].stand;
+    for (const p of people[i].people || []) C.people.push({ ...p, area: k });
+  });
+  buildPersonCards();
 
   for (const [area, data] of Object.entries(C.areas)) {
     for (const l of data.lessons || []) {
@@ -42,6 +66,21 @@ export async function loadContent() {
   }
   C.lessons = buildPlan();
   return C;
+}
+
+// Aus jeder Person entstehen Karten: „Welche Rolle hat …?“ und – wenn die Rolle eindeutig ist – „Wer ist …?“
+function buildPersonCards() {
+  for (const area of Object.keys(AREAS)) {
+    const ps = C.people.filter(p => p.area === area);
+    const count = {};
+    ps.forEach(p => { count[roleLabel(p)] = (count[roleLabel(p)] || 0) + 1; });
+    for (const p of ps) {
+      const base = { area, person: p, volatile: true, key: !!p.key };
+      const cards = [{ ...base, id: `kp:${p.id}:rolle`, type: 'person-role' }];
+      if (count[roleLabel(p)] === 1) cards.push({ ...base, id: `kp:${p.id}:wer`, type: 'person-who' });
+      for (const c of cards) { C.cardById[c.id] = c; C.personCards.push(c); }
+    }
+  }
 }
 
 // Lernplan: erst alle „Muss“-Lektionen, dann „Sollte“, dann „Kann“.

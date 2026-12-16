@@ -49,3 +49,30 @@ Alle Karten haben `id` (`<lesson-id>-<n>`, z. B. `koeln-01-1`), `type`, optional
 | `flash`| `q`, `a` (Antwort, Selbsteinschätzung) | „Wofür steht die ‚Gelbe Wand‘?“ |
 
 Die App mischt die Antwortoptionen selbst; die richtige Antwort darf also immer an beliebiger Stelle stehen.
+
+## Köpfe (Wer ist wer)
+
+Je Bereich eine Datei unter `content/koepfe/`: `koeln.json`, `bvb.json`, `allgemein.json`.
+Daraus erzeugt die App automatisch Abfragekarten („Welche Rolle hat …?“, „Wer ist …?“).
+
+```jsonc
+{
+  "area": "koeln",
+  "stand": "2026-12-16",
+  "people": [
+    {
+      "id": "koeln-k-wagner",          // <area>-k-<slug>, stabil, nie ändern
+      "name": "René Wagner",
+      "group": "trainer",              // trainer | fuehrung | tor | abwehr | mittelfeld | sturm | verband | klub
+      "role": "Cheftrainer",           // kurz, max. 60 Zeichen, eindeutig verständlich
+      "club": "1. FC Köln",            // nur bei allgemein (z. B. „FC Bayern München“, „DFB“)
+      "since": "2026",                 // seit wann in dieser Rolle/im Verein (Jahr), optional
+      "nation": "Deutschland",         // optional
+      "number": 10,                    // Rückennummer, nur Spieler, optional
+      "key": true,                     // true = muss man kennen (wird zuerst abgefragt)
+      "fact": "Ein Satz fürs Gespräch, max. 200 Zeichen.",
+      "sources": ["https://…"]
+    }
+  ]
+}
+```
