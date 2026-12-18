@@ -1,0 +1,212 @@
+{
+ "photos": {
+  "allgemein-k-klopp": {
+   "qid": "Q83106",
+   "file": "Jürgen Klopp, Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 04.jpg",
+   "src": "img/koepfe/allgemein-k-klopp.jpg",
+   "author": "Mehdi Bolourian",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg"
+  },
+  "allgemein-k-kimmich": {
+   "qid": "Q13865408",
+   "file": "Joshua Kimmich Ecuador v Germany 25 June 2026-149.jpg",
+   "src": "img/koepfe/allgemein-k-kimmich.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Joshua_Kimmich_Ecuador_v_Germany_25_June_2026-149.jpg"
+  },
+  "allgemein-k-wirtz": {
+   "qid": "Q94699949",
+   "file": "Florian Wirtz Ecuador v Germany 25 June 2026-181 (cropped).jpg",
+   "src": "img/koepfe/allgemein-k-wirtz.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_(cropped).jpg"
+  },
+  "allgemein-k-neuendorf": {
+   "qid": "Q823939",
+   "file": "11. Nationaler Aktionstag für die Erhaltung schriftlichen Kulturguts-9521.jpg",
+   "src": "img/koepfe/allgemein-k-neuendorf.jpg",
+   "author": "Raimond Spekking",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:11._Nationaler_Aktionstag_f%C3%BCr_die_Erhaltung_schriftlichen_Kulturguts-9521.jpg",
+   "crop": {
+    "x": 0.42,
+    "y": 0.3,
+    "s": 0.75
+   }
+  },
+  "allgemein-k-voeller": {
+   "qid": "Q44464",
+   "file": "Rudi Völler Bühne (cropped).jpg",
+   "src": "img/koepfe/allgemein-k-voeller.jpg",
+   "author": "9EkieraM1",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rudi_V%C3%B6ller_B%C3%BChne_(cropped).jpg",
+   "crop": {
+    "x": 0.5,
+    "y": 0.2,
+    "s": 0.55
+   }
+  },
+  "allgemein-k-mertesacker": {
+   "qid": "Q70550",
+   "file": "FIFA WC-qualification 2014 - Austria vs. Germany 2012-09-11 - Per Mertesacker 01 (cropped).JPG",
+   "src": "img/koepfe/allgemein-k-mertesacker.jpg",
+   "author": "Michael Kranewitter",
+   "license": "CC BY 3.0 at",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/at/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:FIFA_WC-qualification_2014_-_Austria_vs._Germany_2012-09-11_-_Per_Mertesacker_01_(cropped).JPG"
+  },
+  "allgemein-k-kompany": {
+   "qid": "Q201381"
+  },
+  "allgemein-k-kane": {
+   "qid": "Q969725"
+  },
+  "allgemein-k-neuer": {
+   "qid": "Q107365"
+  },
+  "allgemein-k-olise": {
+   "qid": "Q62050484"
+  },
+  "allgemein-k-musiala": {
+   "qid": "Q96072055"
+  },
+  "allgemein-k-eberl": {
+   "qid": "Q872137"
+  },
+  "allgemein-k-hoeness": {
+   "qid": "Q44340"
+  },
+  "allgemein-k-schick": {
+   "qid": "Q16910257"
+  },
+  "allgemein-k-schuster": {
+   "qid": "Q66301"
+  },
+  "bvb-k-niko-kovac": {
+   "qid": "Q154305"
+  },
+  "bvb-k-robert-kovac": {
+   "qid": "Q271882"
+  },
+  "bvb-k-watzke": {
+   "qid": "Q1306609"
+  },
+  "bvb-k-cramer": {
+   "qid": "Q92202761"
+  },
+  "bvb-k-ricken": {
+   "qid": "Q506919"
+  },
+  "bvb-k-book": {
+   "qid": "Q1992232"
+  },
+  "bvb-k-kobel": {
+   "qid": "Q36184031"
+  },
+  "bvb-k-schlotterbeck": {
+   "qid": "Q62015814"
+  },
+  "bvb-k-anton": {
+   "qid": "Q23559699"
+  },
+  "bvb-k-ryerson": {
+   "qid": "Q28717698"
+  },
+  "bvb-k-riedl": {
+   "qid": "Q142440285"
+  },
+  "bvb-k-can": {
+   "qid": "Q27694"
+  },
+  "bvb-k-nmecha": {
+   "qid": "Q60889488"
+  },
+  "bvb-k-bellingham": {
+   "qid": "Q110483835"
+  },
+  "bvb-k-veerman": {
+   "qid": "Q27518278"
+  },
+  "bvb-k-karetsas": {
+   "qid": "Q121422699"
+  },
+  "bvb-k-nwaneri": {
+   "qid": "Q114027518"
+  },
+  "bvb-k-guirassy": {
+   "qid": "Q18637429"
+  },
+  "bvb-k-beier": {
+   "qid": "Q80314837"
+  },
+  "koeln-k-reutershahn": {
+   "qid": "Q101962"
+  },
+  "koeln-k-schwaebe": {
+   "qid": "Q3296081"
+  },
+  "koeln-k-zieler": {
+   "qid": "Q155049"
+  },
+  "koeln-k-simpson-pusey": {
+   "qid": "Q130740691"
+  },
+  "koeln-k-mensah": {
+   "qid": "Q25939340"
+  },
+  "koeln-k-sebulonsen": {
+   "qid": "Q97137124"
+  },
+  "koeln-k-krauss": {
+   "qid": "Q61680475"
+  },
+  "koeln-k-johannesson": {
+   "qid": "Q73404602"
+  },
+  "koeln-k-maina": {
+   "qid": "Q50746984"
+  },
+  "koeln-k-thielmann": {
+   "qid": "Q78494289"
+  },
+  "koeln-k-ache": {
+   "qid": "Q29441774"
+  },
+  "koeln-k-moore": {
+   "qid": "Q119700600"
+  },
+  "allgemein-k-martinez-novell": {
+   "qid": "Q119505783"
+  },
+  "bvb-k-fabio-silva": {
+   "qid": "Q66738004"
+  },
+  "koeln-k-wagner": {
+   "qid": "Q138763771"
+  },
+  "koeln-k-mckenna": {
+   "qid": "Q726364"
+  },
+  "koeln-k-kessler": {
+   "qid": "Q664703"
+  },
+  "koeln-k-steidten": {
+   "qid": "Q98120736"
+  },
+  "koeln-k-lochoshvili": {
+   "qid": "Q31355135"
+  },
+  "koeln-k-el-mala": {
+   "qid": "Q125549770"
+  }
+ }
+}

@@ -1,7 +1,7 @@
 // Service Worker: macht die App offline-fähig.
 // App-Dateien und Inhalte: aus dem Cache, im Hintergrund aktualisiert (beim nächsten Start sichtbar).
 // news.json: erst Netz, ohne Netz die letzte Kopie.
-const CACHE = 'fussball-lernen-v2';
+const CACHE = 'fussball-lernen-v3';
 const CORE = [
   './',
   'index.html',
@@ -19,6 +19,7 @@ const CORE = [
   'content/koepfe/allgemein.json',
   'content/koepfe/koeln.json',
   'content/koepfe/bvb.json',
+  'content/koepfe/fotos.json',
   'icons/icon.svg',
   'icons/icon-192.png',
   'icons/icon-512.png',
@@ -30,6 +31,12 @@ self.addEventListener('install', e => {
     const cache = await caches.open(CACHE);
     // einzeln laden, damit eine fehlende Datei nicht die ganze Installation verhindert
     await Promise.all(CORE.map(u => cache.add(new Request(u, { cache: 'reload' })).catch(() => {})));
+    // Fotos der Köpfe vorab laden, damit „Wer ist das?“ auch offline funktioniert
+    try {
+      const res = await cache.match('content/koepfe/fotos.json');
+      const photos = res ? Object.values((await res.json()).photos || {}) : [];
+      await Promise.all(photos.filter(p => p.src).map(p => cache.add(p.src).catch(() => {})));
+    } catch { /* ohne Fotos weiter */ }
     await self.skipWaiting();
   })());
 });

@@ -76,3 +76,18 @@ Daraus erzeugt die App automatisch Abfragekarten („Welche Rolle hat …?“, �
   ]
 }
 ```
+
+## Fotos der Köpfe
+
+`content/koepfe/fotos.json` → `{ "photos": { "<personen-id>": { … } } }`
+
+| Feld | Bedeutung |
+|---|---|
+| `qid` | Wikidata-ID der Person (von Hand geprüft) |
+| `file` | Dateiname auf Wikimedia Commons |
+| `src` | zugeschnittenes Bild in der App, `img/koepfe/<id>.jpg` (360 × 360) |
+| `author`, `license`, `licenseUrl`, `page` | Bildnachweis; nur CC0, Public Domain, CC BY, CC BY-SA |
+| `crop` | optional `{ "x", "y", "s" }`: Mittelpunkt und Kantenlänge des Ausschnitts (Anteile) |
+
+Aus jeder Person mit Foto entstehen zusätzlich die Karten `kp:<id>:foto` (Foto → Name) und
+`kp:<id>:gesicht` (Name → Foto, nur wenn der Bereich mindestens 4 Fotos hat).

@@ -1,6 +1,6 @@
 import * as store from './store.js';
 import { schedule, isDue, MASTERED, nextDueLabel } from './srs.js';
-import { C, AREAS, TIERS, GROUPS, loadContent, standLabel, lessonMinutes, roleLabel } from './content.js';
+import { C, AREAS, TIERS, GROUPS, loadContent, standLabel, lessonMinutes, roleLabel, credit } from './content.js';
 import { renderCard } from './quiz.js';
 import { esc, shuffle, el, toast, relTime } from './util.js';
 
@@ -20,6 +20,7 @@ const routes = {
   schwach: viewWeakPractice,
   koepfe: viewPeople,
   'koepfe-ueben': viewPeoplePractice,
+  bildnachweise: viewCredits,
   news: viewNews,
   profil: viewProfile,
 };
@@ -30,7 +31,7 @@ function route() {
   const [name, ...args] = (location.hash.replace(/^#\/?/, '') || 'heute').split('/');
   const fn = routes[name] || viewToday;
   document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('active', a.dataset.tab === name ||
-    (name === 'lektion' && a.dataset.tab === 'pfad') || (name === 'begriffe' && a.dataset.tab === 'smalltalk') || (name === 'koepfe-ueben' && a.dataset.tab === 'koepfe')));
+    (name === 'lektion' && a.dataset.tab === 'pfad') || (name === 'begriffe' && a.dataset.tab === 'smalltalk') || (['koepfe-ueben', 'bildnachweise'].includes(name) && a.dataset.tab === 'koepfe')));
   view.innerHTML = '';
   window.scrollTo(0, 0);
   fn(...args.map(decodeURIComponent));
@@ -121,9 +122,13 @@ function viewToday() {
 
     ${C.personCards.length ? (() => {
       const learnedP = C.people.filter(p => st.cards[`kp:${p.id}:rolle`]).length;
+      const faces = C.people.filter(p => p.photo && p.key).slice(0, 3);
+      const icon = faces.length >= 3
+        ? `<div class="face-stack">${faces.map(p => `<img src="${esc(p.photo.src)}" alt="">`).join('')}</div>`
+        : '<div class="icon-bubble">👥</div>';
       return `
       <a class="card tap" href="#/koepfe-ueben/alle">
-        <div class="row"><div class="icon-bubble">👥</div>
+        <div class="row">${icon}
           <div class="grow"><b>Köpfe kennen</b><div class="small muted">Trainer, Stars & Bosse – ${learnedP} von ${C.people.length} gelernt</div></div><div>›</div></div>
       </a>`; })() : ''}
 
@@ -400,6 +405,8 @@ function cardLabel(c) {
   if (c.type === 'term') return `Begriff: ${c.term}`;
   if (c.type === 'person-role') return `Rolle von ${c.person.name}`;
   if (c.type === 'person-who') return `Wer ist „${roleLabel(c.person)}“?`;
+  if (c.type === 'person-photo') return `Foto erkennen: ${c.person.name}`;
+  if (c.type === 'person-face') return `Gesicht zuordnen: ${c.person.name}`;
   return c.q || '';
 }
 
@@ -421,7 +428,32 @@ function viewWeakPractice() {
 // ---------------------------------------------------------------- Köpfe
 let peopleFilter = 'koeln';
 let peopleSearch = '';
+let peopleMode = 'liste'; // liste | galerie
 const initials = name => name.split(/\s+/).filter(Boolean).map(w => w[0]).slice(0, 2).join('').toUpperCase();
+const avatar = p => p.photo
+  ? `<button class="avatar photo" data-zoom="${esc(p.id)}" aria-label="Foto von ${esc(p.name)} vergrößern"><img src="${esc(p.photo.src)}" alt="" loading="lazy"></button>`
+  : `<div class="icon-bubble ${p.area} avatar">${p.number ? esc(p.number) : esc(initials(p.name))}</div>`;
+
+// Großes Foto mit Name, Rolle und Bildnachweis
+function showPhoto(p) {
+  const box = el(`
+    <div class="photo-modal" role="dialog" aria-label="${esc(p.name)}">
+      <div class="inner">
+        <img src="${esc(p.photo.src)}" alt="${esc(p.name)}">
+        <div class="pad">
+          <b>${esc(p.name)}</b>${p.number ? ` <span class="muted">#${esc(p.number)}</span>` : ''}
+          <div class="role">${esc(roleLabel(p))}</div>
+          <div class="small" style="margin-top:6px">${esc(p.fact)}</div>
+          <div class="credit"><a href="${esc(p.photo.page)}" target="_blank" rel="noopener">${esc(credit(p.photo))}</a></div>
+          <button class="btn block" style="margin-top:12px">Schließen</button>
+        </div>
+      </div>
+    </div>`);
+  const close = () => box.remove();
+  box.onclick = e => { if (e.target === box) close(); };
+  box.querySelector('button').onclick = close;
+  document.body.append(box);
+}
 
 function viewPeople() {
   const st = S();
@@ -433,19 +465,27 @@ function viewPeople() {
   const inArea = C.people.filter(p => p.area === peopleFilter);
   const learned = C.people.filter(p => p.area === peopleFilter && st.cards[`kp:${p.id}:rolle`]).length;
   const stand = C.peopleStand[peopleFilter];
+  const hasPhotos = C.people.some(p => p.photo);
   view.innerHTML = `
     <h1>Köpfe</h1>
-    <p class="muted small">Wer ist wer – Trainer, Verantwortliche und die wichtigsten Spieler. ⭐ = unbedingt kennen.</p>
+    <p class="muted small">Wer ist wer – Trainer, Verantwortliche und die wichtigsten Spieler. ⭐ = unbedingt kennen.${hasPhotos ? ' Tippe auf ein Foto, um es groß zu sehen.' : ''}</p>
     <div class="segmented">${filters.map(([k, n]) => `<button data-f="${k}" class="${k === peopleFilter ? 'active' : ''}">${esc(n)}</button>`).join('')}</div>
     <a class="card tap cta-card" href="#/koepfe-ueben/${peopleFilter}">
       <div class="row"><div class="icon-bubble ${peopleFilter}">👥</div>
         <div class="grow"><b>Köpfe üben</b><div class="small muted">${learned} von ${inArea.length} gelernt${stand ? ` · 🕒 ${esc(standLabel(peopleFilter))}` : ''}</div></div><div>›</div></div>
     </a>
-    <input type="search" class="search" placeholder="Name oder Rolle suchen …" value="${esc(peopleSearch)}" aria-label="Suchen">
+    ${hasPhotos ? `<div class="segmented mode">
+      <button data-m="liste" class="${peopleMode === 'liste' ? 'active' : ''}">📋 Liste</button>
+      <button data-m="galerie" class="${peopleMode === 'galerie' ? 'active' : ''}">🖼️ Gesichter-Test</button>
+    </div>` : ''}
+    ${peopleMode === 'liste' || !hasPhotos
+      ? `<input type="search" class="search" placeholder="Name oder Rolle suchen …" value="${esc(peopleSearch)}" aria-label="Suchen">`
+      : `<p class="small muted">Erkennst du sie? Tippe auf ein Gesicht, um Name und Rolle aufzudecken.</p>`}
     <div class="people-list"></div>
+    ${hasPhotos ? `<p class="small muted center"><a href="#/bildnachweise">Bildnachweise</a> – Fotos von Wikimedia Commons unter freien Lizenzen</p>` : ''}
   `;
   const list = view.querySelector('.people-list');
-  const draw = () => {
+  const drawList = () => {
     const q = peopleSearch.trim().toLowerCase();
     const ps = inArea.filter(p => !q || `${p.name} ${p.role} ${p.club || ''} ${p.nation || ''}`.toLowerCase().includes(q));
     list.innerHTML = Object.entries(GROUPS).map(([g, gName]) => {
@@ -457,7 +497,7 @@ function viewPeople() {
         return `
           <div class="card person ${p.area}">
             <div class="row" style="align-items:flex-start">
-              <div class="icon-bubble ${p.area} avatar">${p.number ? esc(p.number) : esc(initials(p.name))}</div>
+              ${avatar(p)}
               <div class="grow">
                 <div class="row" style="gap:6px"><b class="grow">${esc(p.name)}${p.key ? ' <span title="unbedingt kennen">⭐</span>' : ''}</b>
                   ${cs ? `<span class="small muted">${cs.s >= MASTERED ? '✓ sitzt' : '✓'}</span>` : ''}</div>
@@ -469,10 +509,45 @@ function viewPeople() {
           </div>`;
       }).join('');
     }).join('') || '<div class="card empty small">Keine Treffer.</div>';
+    list.querySelectorAll('[data-zoom]').forEach(b => b.onclick = () => showPhoto(C.people.find(p => p.id === b.dataset.zoom)));
   };
-  draw();
-  view.querySelector('.search').oninput = e => { peopleSearch = e.target.value; draw(); };
-  view.querySelectorAll('.segmented button').forEach(b => b.onclick = () => { peopleFilter = b.dataset.f; peopleSearch = ''; viewPeople(); });
+  // Gesichter-Test: Fotos ohne Namen, Antippen deckt auf
+  const drawGallery = () => {
+    const ps = shuffle(inArea.filter(p => p.photo));
+    list.innerHTML = `<div class="face-grid">${ps.map(p => `
+      <button class="face" data-id="${esc(p.id)}">
+        <img src="${esc(p.photo.src)}" alt="Wer ist das?" loading="lazy">
+        <span class="face-cap"><b>${esc(p.name)}</b><span>${esc(p.role)}</span></span>
+      </button>`).join('')}</div>`;
+    list.querySelectorAll('.face').forEach(b => b.onclick = () => {
+      if (b.classList.contains('open')) showPhoto(C.people.find(p => p.id === b.dataset.id));
+      else b.classList.add('open');
+    });
+  };
+  if (peopleMode === 'galerie' && hasPhotos) drawGallery(); else drawList();
+  const search = view.querySelector('.search');
+  if (search) search.oninput = e => { peopleSearch = e.target.value; drawList(); };
+  view.querySelectorAll('.segmented button[data-f]').forEach(b => b.onclick = () => { peopleFilter = b.dataset.f; peopleSearch = ''; viewPeople(); });
+  view.querySelectorAll('.segmented button[data-m]').forEach(b => b.onclick = () => { peopleMode = b.dataset.m; viewPeople(); });
+}
+
+function viewCredits() {
+  const ps = C.people.filter(p => p.photo);
+  view.innerHTML = `
+    <h1>Bildnachweise</h1>
+    <p class="small muted">Alle Fotos stammen von Wikimedia Commons und stehen unter freien Lizenzen.
+      Für die App wurden sie quadratisch zugeschnitten und verkleinert; die Ausschnitte stehen unter derselben Lizenz wie das Original.</p>
+    ${ps.map(p => `
+      <div class="card row credit-row">
+        <img src="${esc(p.photo.src)}" alt="" loading="lazy">
+        <div class="grow small">
+          <b>${esc(p.name)}</b><br>
+          Urheber: ${esc(p.photo.author)}<br>
+          Lizenz: ${p.photo.licenseUrl ? `<a href="${esc(p.photo.licenseUrl)}" target="_blank" rel="noopener">${esc(p.photo.license)}</a>` : esc(p.photo.license)}<br>
+          <a href="${esc(p.photo.page)}" target="_blank" rel="noopener">Original auf Wikimedia Commons</a>
+        </div>
+      </div>`).join('') || '<div class="card empty">Keine Fotos hinterlegt.</div>'}
+    <a class="btn block secondary" href="#/koepfe">Zurück zu den Köpfen</a>`;
 }
 
 function viewPeoplePractice(filter = 'alle') {
@@ -480,10 +555,12 @@ function viewPeoplePractice(filter = 'alle') {
   const pool = C.personCards.filter(c => filter === 'alle' || c.area === filter);
   const due = shuffle(pool.filter(c => isDue(st.cards[c.id])));
   const fresh = pool.filter(c => !st.cards[c.id]);
-  // neue Karten: erst die „unbedingt kennen“-Personen, erst Rolle, dann „Wer ist …?“
-  const rank = c => (c.key ? 0 : 2) + (c.type === 'person-role' ? 0 : 1);
+  // neue Karten: erst die „unbedingt kennen“-Personen; je Person erst „Wer ist das?“ (Foto),
+  // dann die Rolle, dann Name → Foto und zuletzt „Wer hat diese Rolle?“
+  const TYPE_RANK = { 'person-photo': 0, 'person-role': 1, 'person-face': 2, 'person-who': 3 };
+  const rank = c => (c.key ? 0 : 4) + (TYPE_RANK[c.type] ?? 3);
   const freshSorted = shuffle(fresh).sort((a, b) => rank(a) - rank(b));
-  const cards = [...due, ...freshSorted].slice(0, 10);
+  const cards = [...due, ...freshSorted].slice(0, 12);
   const back = filter === 'alle' ? '#/heute' : '#/koepfe';
   if (!cards.length) {
     view.innerHTML = `<h1>Köpfe üben</h1><div class="card empty">✅ Alle Köpfe gelernt und nichts fällig.<br><span class="small">Sie kommen in der Wiederholung wieder.</span></div>
