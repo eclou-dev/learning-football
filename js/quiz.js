@@ -1,6 +1,6 @@
 // Zeigt eine Abfragekarte an und meldet das Ergebnis: done(grade) mit 0 = falsch, 1 = richtig, 2 = leicht.
 import { esc, shuffle, el } from './util.js';
-import { C, AREAS, standLabel, roleLabel } from './content.js';
+import { C, AREAS, standLabel, roleLabel, credit } from './content.js';
 
 const TYPE_LABEL = {
   mc: 'Wähle die richtige Antwort',
@@ -11,26 +11,41 @@ const TYPE_LABEL = {
   flash: 'Weißt du es?',
   term: 'Smalltalk-Begriff',
   'person-role': 'Köpfe – welche Rolle?',
-  'person-who': 'Köpfe – wer ist das?',
+  'person-who': 'Köpfe – wer hat diese Rolle?',
+  'person-photo': 'Köpfe – wer ist das?',
+  'person-face': 'Köpfe – welches Gesicht?',
 };
 
 const pickDistinct = (values, exclude, n) => [...new Set(values)].filter(v => v !== exclude).slice(0, n);
 
 // Personen-Karten werden zu Multiple Choice; Ablenker kommen aus demselben Bereich, bevorzugt aus derselben Gruppe.
+// Fotos erscheinen in der Frage (Foto → Name, Rolle) oder als Antwortmöglichkeiten (Name → Foto)
+// und nach jeder Antwort in der Auflösung, damit sich Gesicht, Name und Rolle verbinden.
 function personToMc(card) {
   const p = card.person;
   const others = C.people.filter(o => o.id !== p.id && o.area === p.area);
   const sameGroup = shuffle(others.filter(o => o.group === p.group));
   const rest = shuffle(others.filter(o => o.group !== p.group));
   const fact = p.fact || '';
+  const base = { ...card, type: 'mc', answer: 0, personFb: p };
   if (card.type === 'person-role') {
     const right = roleLabel(p);
     const options = [right, ...pickDistinct([...rest, ...sameGroup].map(roleLabel), right, 3)];
-    return { ...card, type: 'mc', q: `Welche Rolle hat ${p.name}?`, options, answer: 0, explain: fact };
+    return { ...base, q: `Welche Rolle hat ${p.name}?`, img: p.photo?.src, imgAlt: p.name, options, explain: fact };
+  }
+  if (card.type === 'person-photo') {
+    const options = [p.name, ...pickDistinct([...sameGroup, ...rest].map(o => o.name), p.name, 3)];
+    return { ...base, q: 'Wer ist das?', img: p.photo.src, imgAlt: 'Foto einer gesuchten Person', options, explain: fact };
+  }
+  if (card.type === 'person-face') {
+    const withPhoto = [...sameGroup, ...rest].filter(o => o.photo).slice(0, 3);
+    const people = [p, ...withPhoto];
+    return { ...base, q: `Welches Foto zeigt ${p.name}?`, sub: roleLabel(p), options: people.map(o => o.name),
+      imgOptions: people.map(o => o.photo.src), explain: fact };
   }
   const where = p.club || AREAS[p.area]?.name || '';
   const options = [p.name, ...pickDistinct([...sameGroup, ...rest].map(o => o.name), p.name, 3)];
-  return { ...card, type: 'mc', q: `${where}: Wer ist „${p.role}“?`, options, answer: 0, explain: `${p.name}. ${fact}` };
+  return { ...base, q: `${where}: Wer ist „${p.role}“?`, options, explain: p.photo ? fact : `${p.name}. ${fact}` };
 }
 
 // Smalltalk-Begriffe werden zu Multiple-Choice-Karten mit Bedeutungen anderer Begriffe als Ablenker.
@@ -81,11 +96,19 @@ export function renderCard(root, original, done) {
   function feedback(correct, solutionHtml) {
     footer.classList.add('hidden');
     const explain = card.explain ? `<div>${esc(card.explain)}</div>` : '';
+    const p = card.personFb;
+    const who = p?.photo ? `
+      <div class="fb-person">
+        <img src="${esc(p.photo.src)}" alt="${esc(p.name)}">
+        <div><b>${esc(p.name)}</b><div class="small">${esc(roleLabel(p))}</div>
+          <div class="credit">${esc(credit(p.photo))}</div></div>
+      </div>` : '';
     const fb = el(`
       <div class="feedback ${correct ? 'ok' : 'bad'}" role="alert">
         <div class="inner">
           <div class="verdict">${correct ? '✓ Richtig!' : '✗ Leider falsch'}</div>
-          <div class="explain">${solutionHtml || ''}${explain}</div>
+          ${who}
+          <div class="explain">${who ? '' : solutionHtml || ''}${explain}</div>
           <div class="btn-row"></div>
         </div>
       </div>`);
@@ -107,10 +130,15 @@ export function renderCard(root, original, done) {
     const qHtml = card.type === 'cloze'
       ? esc(card.q).replace('___', '<span class="blank">&nbsp;?&nbsp;</span>')
       : esc(card.q);
-    root.innerHTML = `${head}<div class="q-text">${qHtml}</div><div class="options"></div>`;
+    const photo = card.img ? `<figure class="q-photo"><img src="${esc(card.img)}" alt="${esc(card.imgAlt || '')}"></figure>` : '';
+    const sub = card.sub ? `<div class="muted small q-sub">${esc(card.sub)}</div>` : '';
+    root.innerHTML = `${head}${photo}<div class="q-text">${qHtml}</div>${sub}
+      <div class="options${card.imgOptions ? ' photo-grid' : ''}"></div>`;
     const box = root.querySelector('.options');
     order.forEach(i => {
-      const b = el(`<button class="opt">${esc(card.options[i])}</button>`);
+      const b = card.imgOptions
+        ? el(`<button class="opt photo-opt" aria-label="Foto ${order.indexOf(i) + 1}"><img src="${esc(card.imgOptions[i])}" alt=""><span class="cap">${esc(card.options[i])}</span></button>`)
+        : el(`<button class="opt">${esc(card.options[i])}</button>`);
       b.onclick = () => {
         const correct = i === card.answer;
         box.querySelectorAll('.opt').forEach((x, k) => {
@@ -118,9 +146,10 @@ export function renderCard(root, original, done) {
           if (order[k] === card.answer) x.classList.add('correct');
         });
         if (!correct) b.classList.add('wrong');
+        box.classList.add('revealed'); // bei Foto-Antworten die Namen einblenden
         const blank = root.querySelector('.blank');
         if (blank) { blank.textContent = card.options[card.answer]; blank.classList.add('filled'); }
-        feedback(correct, correct ? '' : `<p><b>Richtig ist:</b> ${esc(card.options[card.answer])}</p>`);
+        feedback(correct, correct || card.imgOptions ? '' : `<p><b>Richtig ist:</b> ${esc(card.options[card.answer])}</p>`);
       };
       box.append(b);
     });

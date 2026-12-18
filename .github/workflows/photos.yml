@@ -1,0 +1,28 @@
+# Lädt die Rohfotos der Köpfe von Wikimedia Commons (läuft nur auf Knopfdruck).
+# Die Rohbilder landen in tools/.photo-cache/ auf dem gewählten Branch, damit sie
+# geprüft und mit tools/crop-photos.mjs zugeschnitten werden können. Danach wieder löschen.
+name: Fotos holen
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fotos und Lizenzen laden
+        run: node tools/fetch-photos.mjs download
+      - name: Kandidaten für Personen ohne Wikidata-Bild
+        run: node tools/fetch-photos.mjs candidates
+      - name: Rohbilder committen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git add -f tools/.photo-cache content/koepfe/fotos.json
+          git diff --cached --quiet || git commit -m "Rohfotos von Wikimedia Commons"
+          git push

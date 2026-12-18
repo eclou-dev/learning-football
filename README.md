@@ -17,6 +17,7 @@ Der Lernstand liegt nur im Speicher des Handys (Sicherung als Datei unter „For
 | Themen mischen | Wiederholungen kommen aus allen Bereichen gemischt |
 | Anwendung | Smalltalk-Bereich mit Fan-Begriffen (werden abgefragt), Gesprächssätzen und No-Gos |
 | Wer ist wer | Bereich „Köpfe“: Trainer, Führung und wichtigste Spieler mit Rolle; daraus entstehen automatisch Abfragekarten |
+| Bilder | Fotos der Köpfe: „Wer ist das?“ (Foto → Name), „Welches Foto zeigt …?“ (Name → Foto), Gesichter-Test, Foto in jeder Auflösung |
 
 ## Auf dem Handy installieren
 
@@ -46,6 +47,10 @@ Actions → „News aktualisieren“ → Run workflow.
 - Inhalte: `content/allgemein.json`, `content/koeln.json`, `content/bvb.json`
 - Köpfe (Wer ist wer): `content/koepfe/koeln.json`, `content/koepfe/bvb.json`, `content/koepfe/allgemein.json` –
   bei Trainerwechsel oder Transfer hier anpassen (Personen-`id` nie ändern)
+- Fotos: `content/koepfe/fotos.json` (Bildnachweise) und `img/koepfe/<id>.jpg`, nur frei lizenziert von Wikimedia Commons.
+  Neue Person: `NODE_USE_ENV_PROXY=1 node tools/fetch-photos.mjs resolve` (Treffer prüfen!), dann
+  `… fetch-photos.mjs download` und `node tools/crop-photos.mjs` (Ausschnitt über `crop` in fotos.json).
+  Ohne Foto funktioniert alles weiter, es fehlen nur die Foto-Fragen.
 - Format: [`content/SCHEMA.md`](content/SCHEMA.md)
 - Prüfen: `node tools/validate-content.mjs`
 - Zeitabhängige Lektionen (Kader, Trainer, Tabelle) sind mit `"volatile": true` markiert und zeigen „Stand …“.
@@ -63,5 +68,6 @@ js/srs.js                    Wiederholungsplan
 js/store.js                  Lernstand (localStorage)
 js/content.js                Inhalte laden, Lernplan
 sw.js, manifest.webmanifest  Offline-Fähigkeit und Installation
-tools/                       Inhalts-Prüfung, News-Abruf
+img/koepfe/                  Fotos der Köpfe (Bildnachweise in der App unter Köpfe → Bildnachweise)
+tools/                       Inhalts-Prüfung, News-Abruf, Fotos holen und zuschneiden
 ```

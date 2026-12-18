@@ -141,6 +141,29 @@ for (const file of peopleFiles) {
     GROUPS.map(g => [g, data.people.filter(p => p.group === g).length]).filter(x => x[1]).map(x => x.join(' ')).join(', '));
 }
 
+// Fotos: nur frei lizenziert, mit Urheber, Lizenz und Quelle; Datei muss vorhanden sein
+const FOTOS = join(root, 'content', 'koepfe', 'fotos.json');
+if (existsSync(FOTOS)) {
+  const fotos = JSON.parse(readFileSync(FOTOS, 'utf8')).photos || {};
+  const personIds = new Set(AREAS.flatMap(a => {
+    const fp = join(root, 'content', 'koepfe', `${a}.json`);
+    return existsSync(fp) ? JSON.parse(readFileSync(fp, 'utf8')).people.map(p => p.id) : [];
+  }));
+  const FREE = /^(cc0|public domain|pd|cc[ -]by(-sa)?([ -]\d(\.\d)?)?( [a-z-]+)?)$/i;
+  let n = 0;
+  for (const [id, ph] of Object.entries(fotos)) {
+    const w = `koepfe/fotos/${id}`;
+    if (!personIds.has(id)) err(w, 'keine Person mit dieser id');
+    if (!ph.src) continue;
+    n++;
+    if (!existsSync(join(root, ph.src))) err(w, `Datei fehlt: ${ph.src}`);
+    if (!isStr(ph.author)) err(w, 'author fehlt');
+    if (!FREE.test(ph.license || '')) err(w, `Lizenz nicht frei: ${ph.license}`);
+    if (!/^https:\/\/commons\.wikimedia\.org\//.test(ph.page || '')) err(w, 'page (Commons-Seite) fehlt');
+  }
+  summary.push(`koepfe/fotos: ${n} Fotos für ${personIds.size} Personen`);
+}
+
 summary.forEach(s => console.log('✓', s));
 warnings.forEach(w => console.log('⚠', w));
 errors.forEach(e => console.log('✗', e));

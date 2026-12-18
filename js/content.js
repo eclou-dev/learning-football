@@ -27,6 +27,7 @@ export const GROUPS = {
 };
 
 /** Rolle inkl. Verein (bei „Allgemein“ steht der Verein separat in club) */
+export const credit = ph => ph ? `Foto: ${ph.author} · ${ph.license}` : '';
 export const roleLabel = p => (p.club ? `${p.role} · ${p.club}` : p.role);
 
 export async function loadContent() {
@@ -50,6 +51,12 @@ export async function loadContent() {
     C.peopleStand[k] = people[i].stand;
     for (const p of people[i].people || []) C.people.push({ ...p, area: k });
   });
+  // Fotos (Wikimedia Commons, frei lizenziert) mit Bildnachweis
+  try {
+    const r = await fetch('content/koepfe/fotos.json', { cache: 'no-cache' });
+    const photos = r.ok ? (await r.json()).photos || {} : {};
+    for (const p of C.people) if (photos[p.id]?.src) p.photo = photos[p.id];
+  } catch { /* ohne Fotos weiter */ }
   buildPersonCards();
 
   for (const [area, data] of Object.entries(C.areas)) {
@@ -68,7 +75,8 @@ export async function loadContent() {
   return C;
 }
 
-// Aus jeder Person entstehen Karten: „Welche Rolle hat …?“ und – wenn die Rolle eindeutig ist – „Wer ist …?“
+// Aus jeder Person entstehen Karten: „Welche Rolle hat …?“ und – wenn die Rolle eindeutig ist – „Wer ist …?“.
+// Mit Foto zusätzlich: „Wer ist das?“ (Foto → Name) und „Welches Foto zeigt …?“ (Name → Foto).
 function buildPersonCards() {
   for (const area of Object.keys(AREAS)) {
     const ps = C.people.filter(p => p.area === area);
@@ -78,6 +86,11 @@ function buildPersonCards() {
       const base = { area, person: p, volatile: true, key: !!p.key };
       const cards = [{ ...base, id: `kp:${p.id}:rolle`, type: 'person-role' }];
       if (count[roleLabel(p)] === 1) cards.push({ ...base, id: `kp:${p.id}:wer`, type: 'person-who' });
+      if (p.photo) {
+        cards.push({ ...base, id: `kp:${p.id}:foto`, type: 'person-photo' });
+        // Name → Foto braucht mindestens drei weitere Fotos im selben Bereich
+        if (ps.filter(o => o.photo).length >= 4) cards.push({ ...base, id: `kp:${p.id}:gesicht`, type: 'person-face' });
+      }
       for (const c of cards) { C.cardById[c.id] = c; C.personCards.push(c); }
     }
   }
