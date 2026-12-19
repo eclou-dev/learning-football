@@ -327,3 +327,24 @@ select { padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line); 
 .photo-modal .inner { background: var(--surface); border-radius: 20px; overflow: hidden; width: min(100%, 380px); max-height: 92vh; overflow-y: auto; }
 .photo-modal img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
 .photo-modal .pad { padding: 14px 16px 16px; }
+
+/* ---------- Lieder ---------- */
+.song-text {
+  width: 100%; box-sizing: border-box; font: inherit; font-size: .95rem; line-height: 1.45;
+  padding: 12px; border: 1px solid var(--border, #d7dbde); border-radius: 12px;
+  background: var(--surface); color: var(--text); margin: 4px 0 8px; resize: vertical;
+}
+.lyrics { line-height: 1.55; font-size: 1.02rem; }
+.lyric-row { display: block; width: 100%; text-align: left; padding: 3px 0; }
+button.lyric-row { background: none; border: 0; color: var(--text); font: inherit; cursor: pointer; letter-spacing: .06em; }
+button.lyric-row.open { letter-spacing: normal; color: var(--ok, #1f6b46); }
+.stanza-break { height: 14px; }
+.gap {
+  display: inline-block; height: 1.2em; vertical-align: -0.2em; padding: 0 2px; margin: 0 1px;
+  border: 0; border-bottom: 2px solid var(--muted); background: var(--surface-2); border-radius: 4px;
+  font: inherit; color: var(--ok, #1f6b46); cursor: pointer;
+}
+.gap.open { background: none; border-bottom-color: transparent; height: auto; }
+.lyric-prev { font-size: 1.08rem; font-style: italic; margin: 10px 0 6px; padding-left: 10px; border-left: 3px solid var(--surface-2); }
+.lyric-initials { font-size: 1.15rem; letter-spacing: .08em; margin: 8px 0; color: var(--muted); }
+.lyric-line { font-size: 1.15rem; }

@@ -36,3 +36,8 @@ export function relTime(iso) {
   if (d < 14) return `vor ${d} ${d === 1 ? 'Tag' : 'Tagen'}`;
   return new Date(t).toLocaleDateString('de-DE');
 }
+
+// Anfangsbuchstaben einer Zeile: „Wir stehen zu dir,“ → „W s z d,“ (Satzzeichen bleiben stehen)
+export const initialsOf = line => line.split(/\s+/).filter(Boolean)
+  .map(w => { const m = w.match(/^([^\p{L}\p{N}]*)([\p{L}\p{N}]?)[\s\S]*?([^\p{L}\p{N}]*)$/u); return m ? m[1] + m[2] + m[3] : w; })
+  .join(' ');
