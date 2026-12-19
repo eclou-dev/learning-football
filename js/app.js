@@ -1,8 +1,8 @@
 import * as store from './store.js';
 import { schedule, isDue, MASTERED, nextDueLabel } from './srs.js';
-import { C, AREAS, TIERS, GROUPS, loadContent, standLabel, lessonMinutes, roleLabel, credit } from './content.js';
+import { C, AREAS, TIERS, GROUPS, loadContent, standLabel, lessonMinutes, roleLabel, credit, registerSongCards, songCards, songLines } from './content.js';
 import { renderCard } from './quiz.js';
-import { esc, shuffle, el, toast, relTime } from './util.js';
+import { esc, shuffle, el, toast, relTime, initialsOf } from './util.js';
 
 const view = document.getElementById('view');
 let cleanupFns = [];
@@ -21,6 +21,10 @@ const routes = {
   koepfe: viewPeople,
   'koepfe-ueben': viewPeoplePractice,
   bildnachweise: viewCredits,
+  lieder: viewSongs,
+  lied: viewSong,
+  'lied-bearbeiten': viewSongEdit,
+  'lied-ueben': viewSongPractice,
   news: viewNews,
   profil: viewProfile,
 };
@@ -31,7 +35,7 @@ function route() {
   const [name, ...args] = (location.hash.replace(/^#\/?/, '') || 'heute').split('/');
   const fn = routes[name] || viewToday;
   document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('active', a.dataset.tab === name ||
-    (name === 'lektion' && a.dataset.tab === 'pfad') || (name === 'begriffe' && a.dataset.tab === 'smalltalk') || (['koepfe-ueben', 'bildnachweise'].includes(name) && a.dataset.tab === 'koepfe')));
+    (name === 'lektion' && a.dataset.tab === 'pfad') || (['begriffe', 'lieder', 'lied', 'lied-bearbeiten', 'lied-ueben'].includes(name) && a.dataset.tab === 'smalltalk') || (['koepfe-ueben', 'bildnachweise'].includes(name) && a.dataset.tab === 'koepfe')));
   view.innerHTML = '';
   window.scrollTo(0, 0);
   fn(...args.map(decodeURIComponent));
@@ -48,7 +52,7 @@ const lessonMastery = l => {
   if (!cards.length) return 0;
   return cards.filter(c => (S().cards[c.id]?.s || 0) >= MASTERED).length / cards.length;
 };
-const areaChip = area => `<span class="chip ${area}">${esc(AREAS[area]?.short || area)}</span>`;
+const areaChip = area => area ? `<span class="chip ${area}">${esc(AREAS[area]?.short || area)}</span>` : '<span class="chip">🎵 Lied</span>';
 
 function lessonRow(l, { next = false } = {}) {
   const done = lessonDone(l);
@@ -353,6 +357,11 @@ function viewSmalltalk() {
         <div class="grow"><b>Begriffe üben</b><div class="small muted">${learned} von ${C.termCards.length} Begriffen gelernt</div></div><div>›</div></div>
     </a>
 
+    <a class="card tap" href="#/lieder">
+      <div class="row"><div class="icon-bubble">🎵</div>
+        <div class="grow"><b>Lieder lernen</b><div class="small muted">${S().songs?.length ? `${S().songs.length} ${S().songs.length === 1 ? 'Lied' : 'Lieder'} gespeichert` : 'Hymne und Fangesänge Zeile für Zeile auswendig lernen'}</div></div><div>›</div></div>
+    </a>
+
     <div class="section-title">Begriffe (${terms.length})</div>
     <div class="card">${terms.map(t => `
       <details class="term"><summary><span>${esc(t.term)}</span></summary>
@@ -405,6 +414,7 @@ function cardLabel(c) {
   if (c.type === 'term') return `Begriff: ${c.term}`;
   if (c.type === 'person-role') return `Rolle von ${c.person.name}`;
   if (c.type === 'person-who') return `Wer ist „${roleLabel(c.person)}“?`;
+  if (c.type === 'lyric') return `Liedzeile: ${c.title} – „${c.line}“`;
   if (c.type === 'person-photo') return `Foto erkennen: ${c.person.name}`;
   if (c.type === 'person-face') return `Gesicht zuordnen: ${c.person.name}`;
   return c.q || '';
@@ -580,6 +590,138 @@ function viewPeoplePractice(filter = 'alle') {
   });
 }
 
+// ---------------------------------------------------------------- Lieder
+// Liedtexte gibt die Nutzerin / der Nutzer selbst ein; sie bleiben nur auf diesem Gerät
+// (urheberrechtlich geschützte Texte gehören nicht in die öffentliche App).
+const songById = id => (S().songs || []).find(x => x.id === id);
+const songProgress = song => {
+  const cards = songCards(song);
+  const st = S();
+  return { total: cards.length, seen: cards.filter(c => st.cards[c.id]).length, sitzt: cards.filter(c => st.cards[c.id]?.s >= MASTERED).length };
+};
+
+function viewSongs() {
+  const songs = S().songs || [];
+  view.innerHTML = `
+    <h1>Lieder lernen</h1>
+    <p class="muted small">Füge den Text eines Lieds ein, zum Beispiel der FC-Hymne aus dem CD-Booklet oder von einer Liedtext-Seite.
+      Der Text bleibt nur auf diesem Handy und wird nirgends hochgeladen.</p>
+    ${songs.map(song => {
+      const pr = songProgress(song);
+      return `
+      <a class="card tap" href="#/lied/${esc(song.id)}">
+        <div class="row"><div class="icon-bubble">🎵</div>
+          <div class="grow"><b>${esc(song.title)}</b><div class="small muted">${pr.total} Zeilen · ${pr.sitzt} sitzen · ${pr.seen} geübt</div></div><div>›</div></div>
+      </a>`; }).join('') || '<div class="card empty small">Noch kein Lied gespeichert.</div>'}
+    <a class="btn block" href="#/lied-bearbeiten/neu">＋ Lied hinzufügen</a>
+    <a class="btn block secondary" href="#/smalltalk">Zurück</a>`;
+}
+
+function viewSongEdit(id) {
+  const song = id && id !== 'neu' ? songById(id) : null;
+  view.innerHTML = `
+    <h1>${song ? 'Lied bearbeiten' : 'Lied hinzufügen'}</h1>
+    <label class="small muted" for="song-title">Titel</label>
+    <input id="song-title" class="search" maxlength="80" placeholder="z. B. FC-Hymne" value="${esc(song?.title || '')}">
+    <label class="small muted" for="song-text">Text – eine Zeile pro Liedzeile, Leerzeile zwischen Strophen</label>
+    <textarea id="song-text" class="song-text" rows="14" placeholder="Text hier einfügen …">${esc(song?.text || '')}</textarea>
+    <p class="small muted">🔒 Wird nur auf diesem Gerät gespeichert (und in deiner Sicherungsdatei unter „Fortschritt“).</p>
+    <button class="btn block save">Speichern</button>
+    ${song ? '<button class="btn block danger del">Lied löschen</button>' : ''}
+    <a class="btn block secondary" href="${song ? `#/lied/${esc(song.id)}` : '#/lieder'}">Abbrechen</a>`;
+  const forget = sid => { const st = S(); for (const k of Object.keys(st.cards)) if (k.startsWith(`lied:${sid}:`)) delete st.cards[k]; };
+  view.querySelector('.save').onclick = () => {
+    const title = view.querySelector('#song-title').value.trim();
+    const text = view.querySelector('#song-text').value.replace(/\r/g, '').replace(/\n{3,}/g, '\n\n').trim();
+    if (!title || !text) { toast('Bitte Titel und Text eingeben'); return; }
+    const st = S();
+    st.songs ||= [];
+    if (song) {
+      if (song.text !== text) forget(song.id); // Zeilen haben sich geändert: Lernstand des Lieds neu beginnen
+      Object.assign(song, { title, text });
+    } else {
+      st.songs.push({ id: `s${Date.now().toString(36)}`, title, text, created: Date.now() });
+    }
+    store.save();
+    registerSongCards(st.songs);
+    toast('Gespeichert');
+    go(`#/lied/${song ? song.id : st.songs.at(-1).id}`);
+  };
+  view.querySelector('.del')?.addEventListener('click', () => {
+    if (!confirm(`„${song.title}“ und den Lernstand dazu löschen?`)) return;
+    const st = S();
+    forget(song.id);
+    st.songs = st.songs.filter(x => x.id !== song.id);
+    store.save();
+    registerSongCards(st.songs);
+    go('#/lieder');
+  });
+}
+
+let songMode = 'lesen';
+let gapLevel = 1;
+function viewSong(id) {
+  const song = songById(id);
+  if (!song) { go('#/lieder'); return; }
+  const lines = songLines(song);
+  const pr = songProgress(song);
+  const due = songCards(song).filter(c => isDue(S().cards[c.id])).length;
+  const MODES = [['lesen', '📖 Lesen'], ['buchstaben', '🔤 Anfangsbuchstaben'], ['luecken', '✏️ Lücken']];
+  view.innerHTML = `
+    <h1>${esc(song.title)}</h1>
+    <p class="small muted">${pr.total} Zeilen · ${pr.sitzt} sitzen · ${pr.seen} geübt${due ? ` · ${due} fällig` : ''}</p>
+    <a class="card tap cta-card" href="#/lied-ueben/${esc(song.id)}">
+      <div class="row"><div class="icon-bubble">🎤</div>
+        <div class="grow"><b>Zeile für Zeile üben</b><div class="small muted">Du siehst eine Zeile und sagst die nächste auswendig</div></div><div>›</div></div>
+    </a>
+    <div class="segmented">${MODES.map(([k, n]) => `<button data-m="${k}" class="${k === songMode ? 'active' : ''}">${n}</button>`).join('')}</div>
+    ${songMode === 'luecken' ? `<div class="segmented">${[[1, 'Leicht'], [2, 'Mittel'], [3, 'Ganze Zeilen']].map(([k, n]) => `<button data-g="${k}" class="${k === gapLevel ? 'active' : ''}">${n}</button>`).join('')}</div>` : ''}
+    <p class="small muted">${{ lesen: 'Lies laut mit – am besten zur Musik.', buchstaben: 'Nur die Anfangsbuchstaben: Tippe auf eine Zeile, um sie aufzudecken.', luecken: 'Tippe auf eine Lücke, um das Wort zu sehen.' }[songMode]}</p>
+    <div class="card lyrics ${songMode}"></div>
+    <a class="btn block secondary" href="#/lied-bearbeiten/${esc(song.id)}">Text bearbeiten</a>
+    <a class="btn block secondary" href="#/lieder">Alle Lieder</a>`;
+  const box = view.querySelector('.lyrics');
+  // Lücken: Stufe 1 jedes 4. Wort, Stufe 2 jedes 2. Wort, Stufe 3 ganze Zeile – versetzt je Zeile
+  const gapped = (line, li) => line.split(/\s+/).filter(Boolean).map((w, wi) => {
+    const hide = gapLevel === 3 || (wi + li) % (gapLevel === 1 ? 4 : 2) === 0;
+    return hide ? `<button class="gap" style="min-width:${Math.min(12, w.length) * 0.55}em" data-w="${esc(w)}"></button>` : esc(w);
+  }).join(' ');
+  box.innerHTML = lines.map((line, li) => {
+    if (!line) return '<div class="stanza-break"></div>';
+    if (songMode === 'buchstaben') return `<button class="lyric-row" data-full="${esc(line)}">${esc(initialsOf(line))}</button>`;
+    if (songMode === 'luecken') return `<div class="lyric-row">${gapped(line, li)}</div>`;
+    return `<div class="lyric-row">${esc(line)}</div>`;
+  }).join('');
+  box.querySelectorAll('button.lyric-row').forEach(b => b.onclick = () => {
+    const open = b.classList.toggle('open');
+    b.textContent = open ? b.dataset.full : initialsOf(b.dataset.full);
+  });
+  box.querySelectorAll('.gap').forEach(b => b.onclick = () => { b.textContent = b.dataset.w; b.classList.add('open'); });
+  view.querySelectorAll('.segmented button[data-m]').forEach(b => b.onclick = () => { songMode = b.dataset.m; viewSong(id); });
+  view.querySelectorAll('.segmented button[data-g]').forEach(b => b.onclick = () => { gapLevel = Number(b.dataset.g); viewSong(id); });
+}
+
+// Übung in Liedreihenfolge: erst fällige und neue Zeilen; wenn alles sitzt, das ganze Lied
+function viewSongPractice(id) {
+  const song = songById(id);
+  if (!song) { go('#/lieder'); return; }
+  const st = S();
+  const all = songCards(song);
+  const open = all.filter(c => !st.cards[c.id] || isDue(st.cards[c.id]));
+  const cards = open.length ? open : all;
+  if (!cards.length) { go(`#/lied/${id}`); return; }
+  runSession({
+    cards,
+    onFinish: res => resultScreen(res, {
+      title: song.title,
+      buttons: [
+        { label: 'Noch einmal', onClick: () => go(`#/lied-ueben/${id}`) },
+        { label: 'Zum Lied', cls: 'secondary', onClick: () => go(`#/lied/${id}`) },
+      ],
+    }),
+  });
+}
+
 // ---------------------------------------------------------------- News
 const NEWS_SOURCES = {
   koeln: [
@@ -716,13 +858,14 @@ function viewProfile() {
     if (!f) return;
     try {
       store.importData(await f.text());
+      registerSongCards(store.get().songs);
       toast('Lernstand zurückgespielt');
       viewProfile();
     } catch (e) { toast(`Fehler: ${e.message}`); }
   };
   view.querySelector('#reset').onclick = () => {
-    if (confirm('Wirklich den gesamten Lernstand löschen? Das kann nicht rückgängig gemacht werden.')) {
-      store.reset(); toast('Lernstand zurückgesetzt'); viewProfile();
+    if (confirm('Wirklich den gesamten Lernstand löschen – auch deine gespeicherten Liedtexte? Das kann nicht rückgängig gemacht werden.')) {
+      store.reset(); registerSongCards([]); toast('Lernstand zurückgesetzt'); viewProfile();
     }
   };
 }
@@ -732,6 +875,7 @@ async function start() {
   store.load();
   try {
     await loadContent();
+    registerSongCards(store.get().songs);
   } catch (e) {
     view.innerHTML = `<div class="empty">Inhalte konnten nicht geladen werden.<br>${esc(e.message)}</div>`;
     return;

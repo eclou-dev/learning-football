@@ -135,3 +135,25 @@ export function lessonMinutes(l) {
   const sec = (l.story?.length || 0) * 35 + (l.cards?.length || 0) * 20;
   return Math.max(2, Math.round(sec / 60));
 }
+
+// ---------------------------------------------------------------- Eigene Lieder
+// Jede Textzeile wird zu einer Karte „Wie geht es weiter?“ (vorherige Zeile als Hinweis).
+// Gleiche Zeilen (Refrain) zählen nur einmal. Leere Zeilen trennen Strophen und sind keine Karten.
+export const songLines = song => song.text.split(/\r?\n/).map(l => l.trim());
+
+export function registerSongCards(songs) {
+  for (const id of Object.keys(C.cardById)) if (id.startsWith('lied:')) delete C.cardById[id];
+  for (const song of songs || []) {
+    const lines = songLines(song);
+    const seen = new Set();
+    lines.forEach((line, i) => {
+      if (!line || seen.has(line)) return;
+      seen.add(line);
+      let k = i - 1;
+      while (k >= 0 && !lines[k]) k--;
+      const id = `lied:${song.id}:${i}`;
+      C.cardById[id] = { id, type: 'lyric', songId: song.id, title: song.title, idx: i, line, prev: k >= 0 ? lines[k] : '' };
+    });
+  }
+}
+export const songCards = song => Object.values(C.cardById).filter(c => c.type === 'lyric' && c.songId === song.id).sort((a, b) => a.idx - b.idx);

@@ -8,6 +8,7 @@ const fresh = () => ({
   lessons: {},   // lektionId -> { done, score, total }
   days: {},      // 'YYYY-MM-DD' -> { n, ok }
   settings: { goal: 30 },
+  songs: [],     // eigene Liedtexte: { id, title, text, created } – nur auf diesem Gerät
 });
 
 let state = fresh();

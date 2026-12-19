@@ -1,5 +1,5 @@
 // Zeigt eine Abfragekarte an und meldet das Ergebnis: done(grade) mit 0 = falsch, 1 = richtig, 2 = leicht.
-import { esc, shuffle, el } from './util.js';
+import { esc, shuffle, el, initialsOf } from './util.js';
 import { C, AREAS, standLabel, roleLabel, credit } from './content.js';
 
 const TYPE_LABEL = {
@@ -14,6 +14,7 @@ const TYPE_LABEL = {
   'person-who': 'Köpfe – wer hat diese Rolle?',
   'person-photo': 'Köpfe – wer ist das?',
   'person-face': 'Köpfe – welches Gesicht?',
+  lyric: 'Liedtext – wie geht es weiter?',
 };
 
 const pickDistinct = (values, exclude, n) => [...new Set(values)].filter(v => v !== exclude).slice(0, n);
@@ -262,6 +263,29 @@ export function renderCard(root, original, done) {
       ]);
     };
     setFooter([{ label: 'Antwort zeigen', onClick: reveal }]);
+  }
+
+  // ---------- Liedzeile (Selbsteinschätzung) ----------
+  else if (card.type === 'lyric') {
+    root.innerHTML = `${head}
+      <div class="small muted">🎵 ${esc(card.title)}</div>
+      <div class="lyric-prev">${card.prev ? `… ${esc(card.prev)}` : '<i>Wie beginnt das Lied?</i>'}</div>
+      <p class="small muted">Sprich die nächste Zeile laut oder im Kopf, dann deck sie auf.</p>
+      <div class="hint"></div><div class="ans"></div>`;
+    const reveal = () => {
+      root.querySelector('.hint').innerHTML = '';
+      root.querySelector('.ans').innerHTML = `<div class="flash-answer lyric-line">${esc(card.line)}</div>`;
+      setFooter([
+        { label: 'Nicht gewusst', cls: 'danger', onClick: () => finish(0) },
+        { label: 'Gewusst', onClick: () => finish(1) },
+        { label: 'Leicht', cls: 'secondary', onClick: () => finish(2) },
+      ]);
+    };
+    const hint = () => {
+      root.querySelector('.hint').innerHTML = `<div class="lyric-initials">${esc(initialsOf(card.line))}</div>`;
+      setFooter([{ label: 'Zeile zeigen', onClick: reveal }]);
+    };
+    setFooter([{ label: 'Tipp', cls: 'secondary', onClick: hint }, { label: 'Zeile zeigen', onClick: reveal }]);
   }
 
   else {

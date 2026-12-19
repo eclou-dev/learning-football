@@ -17,6 +17,7 @@ Der Lernstand liegt nur im Speicher des Handys (Sicherung als Datei unter „For
 | Themen mischen | Wiederholungen kommen aus allen Bereichen gemischt |
 | Anwendung | Smalltalk-Bereich mit Fan-Begriffen (werden abgefragt), Gesprächssätzen und No-Gos |
 | Wer ist wer | Bereich „Köpfe“: Trainer, Führung und wichtigste Spieler mit Rolle; daraus entstehen automatisch Abfragekarten |
+| Lieder | „Lieder lernen“ (im Smalltalk-Bereich): eigenen Liedtext einfügen, dann Lesen, Anfangsbuchstaben, Lücken in drei Stufen und Zeile für Zeile; die Zeilen laufen in die Wiederholung. Die Texte bleiben nur auf dem Gerät – geschützte Liedtexte gehören nicht in dieses öffentliche Repository |
 | Bilder | Fotos der Köpfe: „Wer ist das?“ (Foto → Name), „Welches Foto zeigt …?“ (Name → Foto), Gesichter-Test, Foto in jeder Auflösung |
 
 ## Auf dem Handy installieren
