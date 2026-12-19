@@ -25,4 +25,6 @@ jobs:
           git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
           git add -f tools/.photo-cache content/koepfe/fotos.json
           git diff --cached --quiet || git commit -m "Rohfotos von Wikimedia Commons"
-          git push
+          # falls der Branch während des Laufs weitergezogen ist: erst den neuen Stand holen
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
