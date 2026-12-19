@@ -71,7 +71,12 @@
    "author": "ManuluxWiki",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Vincent_Kompany_Bayern_Munich.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Vincent_Kompany_Bayern_Munich.jpg",
+   "crop": {
+    "x": 0.55,
+    "y": 0.17,
+    "s": 0.55
+   }
   },
   "allgemein-k-kane": {
    "qid": "Q969725",
@@ -156,12 +161,7 @@
   },
   "bvb-k-robert-kovac": {
    "qid": "Q271882",
-   "file": "Robert Kovac.jpg",
-   "src": "img/koepfe/bvb-k-robert-kovac.jpg",
-   "author": "Helmut S Otto",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "page": "https://commons.wikimedia.org/wiki/File:Robert_Kovac.jpg"
+   "skip": "altes Spielerfoto, heute kaum wiederzuerkennen"
   },
   "bvb-k-watzke": {
    "qid": "Q1306609",
@@ -170,7 +170,12 @@
    "author": "Martin Davidsen",
    "license": "CC BY 2.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Hans-Joachim_Watzke.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Hans-Joachim_Watzke.jpg",
+   "crop": {
+    "x": 0.48,
+    "y": 0.27,
+    "s": 0.62
+   }
   },
   "bvb-k-cramer": {
    "qid": "Q92202761"
@@ -200,7 +205,12 @@
    "author": "Sandro Halank, Wikimedia Commons",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank%E2%80%93090.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank%E2%80%93090.jpg",
+   "crop": {
+    "x": 0.5,
+    "y": 0.2,
+    "s": 0.55
+   }
   },
   "bvb-k-schlotterbeck": {
    "qid": "Q62015814",
@@ -209,7 +219,12 @@
    "author": "Sandro Halank, Wikimedia Commons",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank%E2%80%93069.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank%E2%80%93069.jpg",
+   "crop": {
+    "x": 0.5,
+    "y": 0.16,
+    "s": 0.6
+   }
   },
   "bvb-k-anton": {
    "qid": "Q23559699",
@@ -257,7 +272,12 @@
    "author": "Struway2",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Jobe_Bellingham_May_2022.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Jobe_Bellingham_May_2022.jpg",
+   "crop": {
+    "x": 0.53,
+    "y": 0.18,
+    "s": 0.45
+   }
   },
   "bvb-k-veerman": {
    "qid": "Q27518278",
@@ -287,7 +307,12 @@
    "author": "Jeollo von VfB-exklusiv.de",
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Serhou_guirassy.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Serhou_guirassy.jpg",
+   "crop": {
+    "x": 0.5,
+    "y": 0.3,
+    "s": 0.85
+   }
   },
   "bvb-k-beier": {
    "qid": "Q80314837",
@@ -314,7 +339,12 @@
    "author": "Sven Mandel",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2017083215403_2017-03-24_Fussball_U21_Deutschland_vs_England_-_Sven_-_1D_X_-_1034_-_DV3P7360_mod_-_Marvin_Schw%C3%A4be.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:2017083215403_2017-03-24_Fussball_U21_Deutschland_vs_England_-_Sven_-_1D_X_-_1034_-_DV3P7360_mod_-_Marvin_Schw%C3%A4be.jpg",
+   "crop": {
+    "x": 0.56,
+    "y": 0.1,
+    "s": 0.38
+   }
   },
   "koeln-k-zieler": {
    "qid": "Q155049",
@@ -323,7 +353,12 @@
    "author": "Илья Хохлов/Ilya Khokhlov/Ilja Chochłow",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Ron-Robert_Zieler_2011_Germany.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Ron-Robert_Zieler_2011_Germany.jpg",
+   "crop": {
+    "x": 0.5,
+    "y": 0.14,
+    "s": 0.55
+   }
   },
   "koeln-k-simpson-pusey": {
    "qid": "Q130740691"
@@ -348,12 +383,7 @@
   },
   "koeln-k-krauss": {
    "qid": "Q61680475",
-   "file": "2019-07-12 Fußball; Freundschaftsspiel RB Leipzig - FC Zürich 1DX 1042 by Stepro.jpg",
-   "src": "img/koepfe/koeln-k-krauss.jpg",
-   "author": "Steffen Prößdorf",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2019-07-12_Fu%C3%9Fball;_Freundschaftsspiel_RB_Leipzig_-_FC_Z%C3%BCrich_1DX_1042_by_Stepro.jpg"
+   "skip": "Spielszene von weit weg, Gesicht nicht zu erkennen"
   },
   "koeln-k-johannesson": {
    "qid": "Q73404602"
@@ -368,7 +398,12 @@
    "author": "Sandro Halank , Wikimedia Commons",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2021-08-08_FC_Carl_Zeiss_Jena_gegen_1._FC_K%C3%B6ln_(DFB-Pokal)_by_Sandro_Halank%E2%80%93178.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:2021-08-08_FC_Carl_Zeiss_Jena_gegen_1._FC_K%C3%B6ln_(DFB-Pokal)_by_Sandro_Halank%E2%80%93178.jpg",
+   "crop": {
+    "x": 0.5,
+    "y": 0.22,
+    "s": 0.75
+   }
   },
   "koeln-k-ache": {
    "qid": "Q29441774",
@@ -377,16 +412,16 @@
    "author": "MattesKoeln",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2024-03-30-AcheRagnar.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:2024-03-30-AcheRagnar.jpg",
+   "crop": {
+    "x": 0.5,
+    "y": 0.3,
+    "s": 0.85
+   }
   },
   "koeln-k-moore": {
    "qid": "Q119700600",
-   "file": "Mikey Moore with a fan.jpg",
-   "src": "img/koepfe/koeln-k-moore.jpg",
-   "author": "Timmy96",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "page": "https://commons.wikimedia.org/wiki/File:Mikey_Moore_with_a_fan.jpg"
+   "skip": "Foto zeigt ihn mit einem Fan – nicht eindeutig"
   },
   "allgemein-k-martinez-novell": {
    "qid": "Q119505783",
@@ -404,7 +439,12 @@
    "author": "Bex Walton",
    "license": "CC BY 2.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Fabio_Silva_(cropped).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Fabio_Silva_(cropped).jpg",
+   "crop": {
+    "x": 0.52,
+    "y": 0.12,
+    "s": 0.42
+   }
   },
   "koeln-k-wagner": {
    "qid": "Q138763771"
@@ -420,12 +460,7 @@
   },
   "koeln-k-kessler": {
    "qid": "Q664703",
-   "file": "Thomas Kessler goalkeeper 2007.jpg",
-   "src": "img/koepfe/koeln-k-kessler.jpg",
-   "author": "J. Hutsch",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Kessler_goalkeeper_2007.jpg"
+   "skip": "Foto von 2007, heute kaum wiederzuerkennen"
   },
   "koeln-k-steidten": {
    "qid": "Q98120736"
@@ -437,7 +472,12 @@
    "author": "Werner100359",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Wolfsberger_AC_(2022-02-20)_26_(cropped).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Wolfsberger_AC_(2022-02-20)_26_(cropped).jpg",
+   "crop": {
+    "x": 0.5,
+    "y": 0.3,
+    "s": 0.7
+   }
   },
   "koeln-k-el-mala": {
    "qid": "Q125549770"
