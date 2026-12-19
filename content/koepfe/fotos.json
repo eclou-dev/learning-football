@@ -65,109 +65,325 @@
    "page": "https://commons.wikimedia.org/wiki/File:FIFA_WC-qualification_2014_-_Austria_vs._Germany_2012-09-11_-_Per_Mertesacker_01_(cropped).JPG"
   },
   "allgemein-k-kompany": {
-   "qid": "Q201381"
+   "qid": "Q201381",
+   "file": "Vincent Kompany Bayern Munich.jpg",
+   "src": "img/koepfe/allgemein-k-kompany.jpg",
+   "author": "ManuluxWiki",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincent_Kompany_Bayern_Munich.jpg",
+   "crop": {
+    "x": 0.55,
+    "y": 0.17,
+    "s": 0.55
+   }
   },
   "allgemein-k-kane": {
-   "qid": "Q969725"
+   "qid": "Q969725",
+   "file": "Harry Kane England v Ghana 23 June 2026-219 (cropped).jpg",
+   "src": "img/koepfe/allgemein-k-kane.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-219_(cropped).jpg"
   },
   "allgemein-k-neuer": {
-   "qid": "Q107365"
+   "qid": "Q107365",
+   "file": "Manuel Neuer Ecuador v Germany 25 June 2026-148.jpg",
+   "src": "img/koepfe/allgemein-k-neuer.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg"
   },
   "allgemein-k-olise": {
-   "qid": "Q62050484"
+   "qid": "Q62050484",
+   "file": "Michael Olise France v Senegal 16 June 2026-307 (cropped).jpg",
+   "src": "img/koepfe/allgemein-k-olise.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Olise_France_v_Senegal_16_June_2026-307_(cropped).jpg"
   },
   "allgemein-k-musiala": {
-   "qid": "Q96072055"
+   "qid": "Q96072055",
+   "file": "Jamal Musiala Ecuador v Germany 25 June 2026-174 (cropped).jpg",
+   "src": "img/koepfe/allgemein-k-musiala.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_(cropped).jpg"
   },
   "allgemein-k-eberl": {
-   "qid": "Q872137"
+   "qid": "Q872137",
+   "file": "Max Eberl 2020 (cropped).jpg",
+   "src": "img/koepfe/allgemein-k-eberl.jpg",
+   "author": "Muffutz ( Diskussion )",
+   "license": "CC BY-SA 3.0 de",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Max_Eberl_2020_(cropped).jpg"
   },
   "allgemein-k-hoeness": {
-   "qid": "Q44340"
+   "qid": "Q44340",
+   "file": "Uli Hoeneß 2019.jpg",
+   "src": "img/koepfe/allgemein-k-hoeness.jpg",
+   "author": "Sven Mandel",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Uli_Hoene%C3%9F_2019.jpg"
   },
   "allgemein-k-schick": {
-   "qid": "Q16910257"
+   "qid": "Q16910257",
+   "file": "Patrik Schick 20180601 AUSCZE 3910 (cropped).jpg",
+   "src": "img/koepfe/allgemein-k-schick.jpg",
+   "author": "Ailura",
+   "license": "CC BY-SA 3.0 at",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrik_Schick_20180601_AUSCZE_3910_(cropped).jpg"
   },
   "allgemein-k-schuster": {
-   "qid": "Q66301"
+   "qid": "Q66301",
+   "file": "Julian Schuster - April 2016.jpg",
+   "src": "img/koepfe/allgemein-k-schuster.jpg",
+   "author": "James Steakley",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Julian_Schuster_-_April_2016.jpg"
   },
   "bvb-k-niko-kovac": {
-   "qid": "Q154305"
+   "qid": "Q154305",
+   "file": "2019147182952 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 0109 - B70I8408 (cropped).jpg",
+   "src": "img/koepfe/bvb-k-niko-kovac.jpg",
+   "author": "Sven Mandel",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2019147182952_2019-05-27_Fussball_1.FC_Kaiserslautern_vs_FC_Bayern_M%C3%BCnchen_-_Sven_-_1D_X_MK_II_-_0109_-_B70I8408_(cropped).jpg"
   },
   "bvb-k-robert-kovac": {
-   "qid": "Q271882"
+   "qid": "Q271882",
+   "skip": "altes Spielerfoto, heute kaum wiederzuerkennen"
   },
   "bvb-k-watzke": {
-   "qid": "Q1306609"
+   "qid": "Q1306609",
+   "file": "Hans-Joachim Watzke.jpg",
+   "src": "img/koepfe/bvb-k-watzke.jpg",
+   "author": "Martin Davidsen",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans-Joachim_Watzke.jpg",
+   "crop": {
+    "x": 0.48,
+    "y": 0.27,
+    "s": 0.62
+   }
   },
   "bvb-k-cramer": {
    "qid": "Q92202761"
   },
   "bvb-k-ricken": {
-   "qid": "Q506919"
+   "qid": "Q506919",
+   "file": "10. Tag der Legenden 2014 55.JPG",
+   "src": "img/koepfe/bvb-k-ricken.jpg",
+   "author": "Die Bildermacherei Cuxhaven, Kerstin Tietje",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:10._Tag_der_Legenden_2014_55.JPG"
   },
   "bvb-k-book": {
-   "qid": "Q1992232"
+   "qid": "Q1992232",
+   "file": "Nils-Ole Book in October 2026, match against Sabah 02.jpg",
+   "src": "img/koepfe/bvb-k-book.jpg",
+   "author": "Aykhan Zayedzadeh",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nils-Ole_Book_in_October_2026,_match_against_Sabah_02.jpg"
   },
   "bvb-k-kobel": {
-   "qid": "Q36184031"
+   "qid": "Q36184031",
+   "file": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–090.jpg",
+   "src": "img/koepfe/bvb-k-kobel.jpg",
+   "author": "Sandro Halank, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank%E2%80%93090.jpg",
+   "crop": {
+    "x": 0.5,
+    "y": 0.2,
+    "s": 0.55
+   }
   },
   "bvb-k-schlotterbeck": {
-   "qid": "Q62015814"
+   "qid": "Q62015814",
+   "file": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–069.jpg",
+   "src": "img/koepfe/bvb-k-schlotterbeck.jpg",
+   "author": "Sandro Halank, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank%E2%80%93069.jpg",
+   "crop": {
+    "x": 0.5,
+    "y": 0.16,
+    "s": 0.6
+   }
   },
   "bvb-k-anton": {
-   "qid": "Q23559699"
+   "qid": "Q23559699",
+   "file": "Waldemar Anton Ecuador v Germany 25 June 2026-062.jpg",
+   "src": "img/koepfe/bvb-k-anton.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Waldemar_Anton_Ecuador_v_Germany_25_June_2026-062.jpg"
   },
   "bvb-k-ryerson": {
-   "qid": "Q28717698"
+   "qid": "Q28717698",
+   "file": "Julian Ryerson Morocco v Norway 7 June 2026-200 (cropped).jpg",
+   "src": "img/koepfe/bvb-k-ryerson.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Julian_Ryerson_Morocco_v_Norway_7_June_2026-200_(cropped).jpg"
   },
   "bvb-k-riedl": {
    "qid": "Q142440285"
   },
   "bvb-k-can": {
-   "qid": "Q27694"
+   "qid": "Q27694",
+   "file": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–148 (cropped).jpg",
+   "src": "img/koepfe/bvb-k-can.jpg",
+   "author": "Sandro Halank, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank%E2%80%93148_(cropped).jpg"
   },
   "bvb-k-nmecha": {
-   "qid": "Q60889488"
+   "qid": "Q60889488",
+   "file": "Felix Nmecha Ecuador v Germany 25 June 2026-150.jpg",
+   "src": "img/koepfe/bvb-k-nmecha.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Felix_Nmecha_Ecuador_v_Germany_25_June_2026-150.jpg"
   },
   "bvb-k-bellingham": {
-   "qid": "Q110483835"
+   "qid": "Q110483835",
+   "file": "Jobe Bellingham May 2022.jpg",
+   "src": "img/koepfe/bvb-k-bellingham.jpg",
+   "author": "Struway2",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jobe_Bellingham_May_2022.jpg",
+   "crop": {
+    "x": 0.53,
+    "y": 0.18,
+    "s": 0.45
+   }
   },
   "bvb-k-veerman": {
-   "qid": "Q27518278"
+   "qid": "Q27518278",
+   "file": "Joey Veerman sc Heerenveen.png",
+   "src": "img/koepfe/bvb-k-veerman.jpg",
+   "author": "VVV-Venlo",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Joey_Veerman_sc_Heerenveen.png"
   },
   "bvb-k-karetsas": {
    "qid": "Q121422699"
   },
   "bvb-k-nwaneri": {
-   "qid": "Q114027518"
+   "qid": "Q114027518",
+   "file": "Ethan Nwaneri.png",
+   "src": "img/koepfe/bvb-k-nwaneri.jpg",
+   "author": "WorldWide1z",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ethan_Nwaneri.png"
   },
   "bvb-k-guirassy": {
-   "qid": "Q18637429"
+   "qid": "Q18637429",
+   "file": "Serhou guirassy.jpg",
+   "src": "img/koepfe/bvb-k-guirassy.jpg",
+   "author": "Jeollo von VfB-exklusiv.de",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Serhou_guirassy.jpg",
+   "crop": {
+    "x": 0.5,
+    "y": 0.3,
+    "s": 0.85
+   }
   },
   "bvb-k-beier": {
-   "qid": "Q80314837"
+   "qid": "Q80314837",
+   "file": "Maximilian Beier Ecuador v Germany 25 June 2026-152.jpg",
+   "src": "img/koepfe/bvb-k-beier.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Maximilian_Beier_Ecuador_v_Germany_25_June_2026-152.jpg"
   },
   "koeln-k-reutershahn": {
-   "qid": "Q101962"
+   "qid": "Q101962",
+   "file": "Armin reutershahn.jpg",
+   "src": "img/koepfe/koeln-k-reutershahn.jpg",
+   "author": "jeollo von http://www.vfb-exklusiv.de",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Armin_reutershahn.jpg"
   },
   "koeln-k-schwaebe": {
-   "qid": "Q3296081"
+   "qid": "Q3296081",
+   "file": "2017083215403 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 1034 - DV3P7360 mod - Marvin Schwäbe.jpg",
+   "src": "img/koepfe/koeln-k-schwaebe.jpg",
+   "author": "Sven Mandel",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2017083215403_2017-03-24_Fussball_U21_Deutschland_vs_England_-_Sven_-_1D_X_-_1034_-_DV3P7360_mod_-_Marvin_Schw%C3%A4be.jpg",
+   "crop": {
+    "x": 0.56,
+    "y": 0.1,
+    "s": 0.38
+   }
   },
   "koeln-k-zieler": {
-   "qid": "Q155049"
+   "qid": "Q155049",
+   "file": "Ron-Robert Zieler 2011 Germany.jpg",
+   "src": "img/koepfe/koeln-k-zieler.jpg",
+   "author": "Илья Хохлов/Ilya Khokhlov/Ilja Chochłow",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ron-Robert_Zieler_2011_Germany.jpg",
+   "crop": {
+    "x": 0.5,
+    "y": 0.14,
+    "s": 0.55
+   }
   },
   "koeln-k-simpson-pusey": {
    "qid": "Q130740691"
   },
   "koeln-k-mensah": {
-   "qid": "Q25939340"
+   "qid": "Q25939340",
+   "file": "Gideon Mensah England v Ghana 23 June 2026-011.jpg",
+   "src": "img/koepfe/koeln-k-mensah.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gideon_Mensah_England_v_Ghana_23_June_2026-011.jpg"
   },
   "koeln-k-sebulonsen": {
-   "qid": "Q97137124"
+   "qid": "Q97137124",
+   "file": "Sebulonsen (2022).jpg",
+   "src": "img/koepfe/koeln-k-sebulonsen.jpg",
+   "author": "3point.dk",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebulonsen_(2022).jpg"
   },
   "koeln-k-krauss": {
-   "qid": "Q61680475"
+   "qid": "Q61680475",
+   "skip": "Spielszene von weit weg, Gesicht nicht zu erkennen"
   },
   "koeln-k-johannesson": {
    "qid": "Q73404602"
@@ -176,34 +392,92 @@
    "qid": "Q50746984"
   },
   "koeln-k-thielmann": {
-   "qid": "Q78494289"
+   "qid": "Q78494289",
+   "file": "2021-08-08 FC Carl Zeiss Jena gegen 1. FC Köln (DFB-Pokal) by Sandro Halank–178.jpg",
+   "src": "img/koepfe/koeln-k-thielmann.jpg",
+   "author": "Sandro Halank , Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-08-08_FC_Carl_Zeiss_Jena_gegen_1._FC_K%C3%B6ln_(DFB-Pokal)_by_Sandro_Halank%E2%80%93178.jpg",
+   "crop": {
+    "x": 0.5,
+    "y": 0.22,
+    "s": 0.75
+   }
   },
   "koeln-k-ache": {
-   "qid": "Q29441774"
+   "qid": "Q29441774",
+   "file": "2024-03-30-AcheRagnar.jpg",
+   "src": "img/koepfe/koeln-k-ache.jpg",
+   "author": "MattesKoeln",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2024-03-30-AcheRagnar.jpg",
+   "crop": {
+    "x": 0.5,
+    "y": 0.3,
+    "s": 0.85
+   }
   },
   "koeln-k-moore": {
-   "qid": "Q119700600"
+   "qid": "Q119700600",
+   "skip": "Foto zeigt ihn mit einem Fan – nicht eindeutig"
   },
   "allgemein-k-martinez-novell": {
-   "qid": "Q119505783"
+   "qid": "Q119505783",
+   "file": "RC Lens - Toulouse FC (24-09-2023) 69.jpg",
+   "src": "img/koepfe/allgemein-k-martinez-novell.jpg",
+   "author": "Supporterhéninois",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:RC_Lens_-_Toulouse_FC_(24-09-2023)_69.jpg"
   },
   "bvb-k-fabio-silva": {
-   "qid": "Q66738004"
+   "qid": "Q66738004",
+   "file": "Fabio Silva (cropped).jpg",
+   "src": "img/koepfe/bvb-k-fabio-silva.jpg",
+   "author": "Bex Walton",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabio_Silva_(cropped).jpg",
+   "crop": {
+    "x": 0.52,
+    "y": 0.12,
+    "s": 0.42
+   }
   },
   "koeln-k-wagner": {
    "qid": "Q138763771"
   },
   "koeln-k-mckenna": {
-   "qid": "Q726364"
+   "qid": "Q726364",
+   "file": "McKenna2010.png",
+   "src": "img/koepfe/koeln-k-mckenna.jpg",
+   "author": "Mr.CMBurns",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:McKenna2010.png"
   },
   "koeln-k-kessler": {
-   "qid": "Q664703"
+   "qid": "Q664703",
+   "skip": "Foto von 2007, heute kaum wiederzuerkennen"
   },
   "koeln-k-steidten": {
    "qid": "Q98120736"
   },
   "koeln-k-lochoshvili": {
-   "qid": "Q31355135"
+   "qid": "Q31355135",
+   "file": "FC Red Bull Salzburg gegen Wolfsberger AC (2022-02-20) 26 (cropped).jpg",
+   "src": "img/koepfe/koeln-k-lochoshvili.jpg",
+   "author": "Werner100359",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Wolfsberger_AC_(2022-02-20)_26_(cropped).jpg",
+   "crop": {
+    "x": 0.5,
+    "y": 0.3,
+    "s": 0.7
+   }
   },
   "koeln-k-el-mala": {
    "qid": "Q125549770"

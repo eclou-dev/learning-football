@@ -1,7 +1,7 @@
 // Service Worker: macht die App offline-fähig.
 // App-Dateien und Inhalte: aus dem Cache, im Hintergrund aktualisiert (beim nächsten Start sichtbar).
 // news.json: erst Netz, ohne Netz die letzte Kopie.
-const CACHE = 'fussball-lernen-v3';
+const CACHE = 'fussball-lernen-v4';
 const CORE = [
   './',
   'index.html',

@@ -51,6 +51,7 @@ function loadPeople() {
   }
   return people;
 }
+// Einträge mit "skip" (Begründung) wurden von Hand aussortiert und werden nicht erneut geladen.
 const loadFotos = () => existsSync(FOTOS) ? JSON.parse(readFileSync(FOTOS, 'utf8')) : { photos: {} };
 const saveFotos = d => writeFileSync(FOTOS, JSON.stringify(d, null, 1) + '\n');
 
@@ -104,7 +105,7 @@ async function resolve() {
 async function download() {
   const fotos = loadFotos();
   mkdirSync(CACHE, { recursive: true });
-  const todo = Object.entries(fotos.photos).filter(([id, f]) => f.qid && !(f.src && existsSync(join(CACHE, `${id}.jpg`))));
+  const todo = Object.entries(fotos.photos).filter(([id, f]) => f.qid && !f.skip && !(f.src && existsSync(join(CACHE, `${id}.jpg`))));
   const chunks = (a, n) => Array.from({ length: Math.ceil(a.length / n) }, (_, i) => a.slice(i * n, i * n + n));
 
   for (const part of chunks(todo.filter(([, f]) => !f.file), 50)) {
